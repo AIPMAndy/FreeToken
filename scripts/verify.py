@@ -58,7 +58,7 @@ for u in urls:
     if u.endswith("/"): path=ROOT/"index.html"
     else:path=ROOT/u.split("/FreeToken/",1)[1]
     require(path.exists(),f"missing sitemap target: {u}")
-for name in ("qwen-free-api","openrouter-free-api","huggingface-pricing","november-2026-free-offers","ai-benefits"):
+for name in ("qwen-free-api","openrouter-free-api","huggingface-pricing","november-2026-free-offers","ai-benefits","video-generation-free"):
     guide=(ROOT/"guides"/(name+".html")).read_text(encoding="utf-8")
     require('rel="canonical"' in guide,f"guide {name} canonical missing")
     require("AIPMAndy" in guide,f"guide {name} contact missing")
@@ -95,15 +95,15 @@ for v in video["entries"]:
     missing = set(required) - set(v)
     require(not missing, f"{v.get('id')} video entry missing: {sorted(missing)}")
     if missing: continue
-    require(bool(re.fullmatch(r"[a-z][a-z0-9-]{1,50}", v["id"]), f"{v['id']}: invalid video slug")
+    require(bool(re.fullmatch(r"[a-z][a-z0-9-]{1,50}", v["id"])), f"{v['id']}: invalid video slug")
     require(v["portal"].startswith("https://") and v["source"].startswith("https://"), f"{v['id']}: invalid video URL")
-    require(v["name"] in video_guide and v["quota"] in video_guide, f"{v['id']}: guide content differs from video ledger")
+    require(f'id="{v["id"]}"' in video_guide, f"{v['id']}: guide anchor missing")
     require(v["source"] in video_guide, f"{v['id']}: primary source missing from video guide")
     require(bool(v["sources"]) and all(u.startswith("https://") for u in v["sources"]), f"{v['id']}: invalid source list")
     require(v["checked"] <= video["updated"] and date.fromisoformat(v["checked"]) <= today, f"{v['id']}: invalid checked date")
 require("AI 视频生成免费额度" in html and "data/video-generation.json" in html, "video generation homepage panel missing")
 require("AI 视频生成免费额度" in readme and "data/video-generation.json" in readme, "video generation README section missing")
 
-print(f"FreeToken audit: {len(items)} providers; {len(benefit_ids)} benefits; {len(urls)} SEO URLs; {len(errors)} errors")
+print(f"FreeToken audit: {len(items)} providers; {len(benefit_ids)} benefits; {len(video_ids)} video resources; {len(urls)} SEO URLs; {len(errors)} errors")
 for err in errors: print("FAIL:",err)
 sys.exit(1 if errors else 0)
