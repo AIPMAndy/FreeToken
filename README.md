@@ -106,7 +106,7 @@
 | [Runware Startup](https://runware.ai/startup-program) | 申请最高 $1,000 免费 Credits | 需真实产品/MVP、公司域名邮箱及审核 |
 | [Google Flow](https://labs.google/fx/tools/flow) | 每天 50 Credits | 地区限制；每日不结转，免费高峰期可能暂停生成 |
 | [Dreamina](https://dreamina.capcut.com/ai-tool/home) | 美国免费账号每天 120 Credits | 其他地区额度不同；图像与视频共用积分 |
-| [PixVerse](https://app.pixverse.ai/) | 60 初始 + 每天 30 Credits | 免费档最高 540p、带水印、每日清零 |
+| [PixVerse](https://app.pixverse.ai/) | 60 初始 + Basic 每天 30 Credits；帮助中心称免费日积分最高可达 60 | 免费档最高 540p、带水印、每日清零；单条超过 60 Credits 会绕过免费日积分 |
 | [Replicate](https://replicate.com/collections/try-for-free) | 指定视频模型限量免费试跑 | 不是永久免费，免费次数用完需购买 Credits |
 | [Google Vids](https://vids.google.com/) | 个人账号每月 60 秒 AI 视频 | 个人账号功能和地区可能受限 |
 | [Adobe Firefly](https://firefly.adobe.com/) | 每日限量免费图片/视频/音频生成 | 官方未公布统一免费视频条数 |
