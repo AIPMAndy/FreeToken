@@ -16,6 +16,9 @@
 - [AI 免费额度与会员福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html): 六个平台 33 项权益，区分免费、订阅附赠、限时、资格专享、待核和停服。
 - [AI 权益数据](https://aipmandy.github.io/FreeToken/data/ai-benefits.json): 结构化来源、条件、查阅日期及领取步骤。
 
+- [AI 视频生成免费额度大全](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html): 免费 API、网页 Credits、每月免费成片、限量试跑与申请制赠金，标注地区和限制
+- [视频生成额度 JSON](https://aipmandy.github.io/FreeToken/data/video-generation.json): 11 项视频生成资源的额度、来源、限制和核验日期
+
 ## Website
 
 - [GitHub Pages](https://aipmandy.github.io/FreeToken/): 在线版（GitHub Pages）
