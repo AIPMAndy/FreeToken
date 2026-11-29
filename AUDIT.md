@@ -64,3 +64,12 @@
 - 官方公开说明与媒体/社区证据分层；账号内未验领、活动截止不明及小豆赠额不作确定承诺。GitHub Models 标为失效；不将会员附赠 API 和免费产品积分混作通用 Token。
 - 更新首页入口、README、生态目录、llms.txt、sitemap；扩展原有自动审查以检查新增台账与 HTML 顺序、来源、分类及 README 一致性。
 - 未执行真实账户领取、充值或超额扣款测试；页面发布由原有 Pages 工作流验收，最终以部署状态及访问结果为准。
+
+
+## 2026-11-29｜AI 视频生成免费额度专题
+
+- 新增独立台账 data/video-generation.json 与专题页 guides/video-generation-free.html，覆盖 11 项资源；不把视频 Credits、秒数和月度成片数并入普通 LLM Token 主表。
+- 官方来源包括智谱 API 定价与模型概览、阿里云百炼模型价格、Runware Startup Program、Google Flow 帮助中心、Dreamina、PixVerse、Replicate、Google Vids、Adobe Firefly、HeyGen 和 Runway。
+- 专题明确标注地区限制、额度重置、积分过期、免费次数上限、水印、输出分辨率、商用许可和申请审核；Runware $1,000 为最高申请额度，不保证获批全额。
+- 新增首页入口、README、llms.txt、sitemap 与自动核验；公开政策核对不代表个人账号已领取或真实生成测试。
+- Runware API 低价示例单独标记为付费参考价，不冒充免费额度。
