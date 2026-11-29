@@ -79,7 +79,7 @@
       "quota": "无订阅账号每天获得 50 Flow Credits。Veo 3.1 Lite 的 4/6/8 秒视频每次 10 Credits；Omni Flash 1.2 最长 10 秒，360p 为 1 Credit/秒、720p 为 3 Credits/秒。",
       "use_case": "短视频镜头、文生视频、图像/参考素材驱动的视频生成。",
       "steps": "确认所在国家/地区在 Google Flow 支持名单 → 登录 Google 账号 → 打开 Flow → 在模型选择和生成设置中查看本次任务消耗 → 先用短片测试。",
-      "limits": "每日额度从首次生成后触发刷新，未使用积分不结转。免费用户在 UTC 14:00–17:00 左右高峰期可能无法生成；中国大陆未列入官方支持地区名单，VPN 不会让不支持地区获得访问资格。模型和积分价格会调整，以产品内显示为准。",
+      "limits": "每日额度从首次生成后触发刷新，未使用积分不结转。免费用户在 UTC 14:00–17:00 左右高峰期可能无法生成；中国大陆未列入官方当前支持地区名单，访问资格以官方名单为准。模型和积分价格会调整，以产品内显示为准。",
       "model_ids": [
         "Veo 3.1 Lite",
         "Gemini Omni Flash 1.2"
@@ -123,10 +123,10 @@
       "access_type": "网页端",
       "quota_type": "初始积分 + 每日免费积分",
       "region": "海外/按地区",
-      "quota": "Basic 免费档列出 60 初始 Credits + 每天 30 Credits；每日积分在 UTC 00:00 后首次登录时发放，当天结束后清零。",
+      "quota": "Basic 免费档列出 60 初始 Credits + 每天 30 Credits；官方帮助中心另说明免费每日积分最高可达 60，具体取决于账号/奖励。每日积分在 UTC 00:00 后首次登录时发放，当天结束后清零。",
       "use_case": "短视频特效、社交媒体动效、快速测试镜头和运动效果。",
       "steps": "注册 PixVerse → 登录 Basic 免费档 → 进入生成页查看当前任务积分成本 → 优先使用不超过 60 Credits 的任务以消耗每日免费额度。",
-      "limits": "Basic 输出最高 540p、带水印、最多 2 个并发生成。积分不结转；若单个视频所需积分超过 60，系统可能跳过每日免费额度并扣除付费积分，生成前务必核对本次消耗。",
+      "limits": "Basic 输出最高 540p、带水印、最多 2 个并发生成。每日免费积分不结转；帮助中心说明免费每日积分最多可达 60，奖励中心活动可能影响实际余额。若单个视频所需积分超过 60，系统会跳过免费每日积分并扣除付费积分；提交前核对当前余额和单次成本。",
       "model_ids": [
         "PixVerse models"
       ],
@@ -252,22 +252,28 @@
   ],
   "low_cost_paid_fallbacks": [
     {
-      "name": "Vidu Q2 Turbo",
-      "price": "Runware 官方价格示例：首帧图生视频、720p、5 秒约 $0.11/条。",
-      "source": "https://runware.ai/video-generation-api",
-      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
-    },
-    {
-      "name": "LTX-2",
-      "price": "Runware 官方价格示例：文生视频、1080p、5 秒约 $0.15/条。",
-      "source": "https://runware.ai/video-generation-api",
-      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
-    },
-    {
       "name": "Seedance 1.0 Pro Fast",
-      "price": "Runware 官方价格示例：首帧图生视频、1080p、5 秒约 $0.16/条。",
+      "price": "Runware 官方当前示例：480p、5 秒约 $0.031/条。",
       "source": "https://runware.ai/video-generation-api",
-      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
+      "note": "付费参考价，不是免费额度；不同分辨率/模型版本价格不同。"
+    },
+    {
+      "name": "Vidu Q2 Turbo",
+      "price": "Runware 官方当前示例：720p、4 秒约 $0.083/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；不同分辨率/模型版本价格不同。"
+    },
+    {
+      "name": "Vidu Q3",
+      "price": "Runware 官方当前示例：360p、5 秒约 $0.163/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；不同分辨率/模型版本价格不同。"
+    },
+    {
+      "name": "PixVerse V5.6",
+      "price": "Runware 官方当前示例：1080p、带音频、5 秒约 $0.354/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；不同分辨率/模型版本价格不同。"
     }
   ]
 }
