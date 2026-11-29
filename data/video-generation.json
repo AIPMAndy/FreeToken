@@ -1,0 +1,273 @@
+{
+  "updated": "2026-11-29",
+  "policy": "视频 API 免费模型、秒数额度、网页 Credits、每月成片数、一次性试跑和申请制赠金不可直接比较。verified 表示官方公开页面已核对，不代表登录用户账号实测或完成领取。",
+  "entries": [
+    {
+      "id": "zhipu-cogvideox-flash",
+      "name": "智谱 CogVideoX-Flash",
+      "access_type": "API",
+      "quota_type": "官方免费模型",
+      "region": "国内",
+      "quota": "官方模型概览将 CogVideoX-Flash 标为“免费视频生成模型”，官方 API 定价表将其单价列为“免费”；模型 ID 为 cogvideox-flash，支持文本与图像输入。",
+      "use_case": "国内直连 API，适合先做零成本的文生视频、图生视频测试。",
+      "steps": "注册 BigModel → 创建 API Key → 在模型列表确认 cogvideox-flash 当前可用 → 按官方异步视频生成 API 提交任务并查询结果。",
+      "limits": "免费不等于不限速。官方没有在公开价格页给出统一的每日调用量或并发承诺；当前可用状态、速率限制和接口参数以模型概览及控制台为准。",
+      "model_ids": [
+        "cogvideox-flash"
+      ],
+      "portal": "https://open.bigmodel.cn/",
+      "source": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "sources": [
+        "https://docs.bigmodel.cn/cn/guide/start/pricing",
+        "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+        "https://docs.bigmodel.cn/cn/guide/models/free/cogvideox-flash"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "alibaba-happyhorse",
+      "name": "阿里云百炼 HappyHorse 1.1",
+      "access_type": "API",
+      "quota_type": "地域限定免费额度",
+      "region": "国内",
+      "quota": "华北2（北京）地域：happyhorse-1.1-t2v、happyhorse-1.1-i2v、happyhorse-1.1-r2v 各有 10 秒免费额度；额度有效期 90 天。",
+      "use_case": "国内 API 自动化生成；分别覆盖文生视频、首帧图生视频、参考图生视频。",
+      "steps": "登录阿里云百炼 → 将地域切换到华北2（北京）→ 在模型调用/免费额度页确认三种模型余额 → 创建 API Key → 按官方文档提交异步视频任务。",
+      "limits": "免费额度仅限华北2（北京），其他地域没有这项免费额度。有效期按开通百炼、模型发布或申请通过等规则计算；超额按成功生成秒数及分辨率计费。失败请求不收费，也不消耗免费额度。",
+      "model_ids": [
+        "happyhorse-1.1-t2v",
+        "happyhorse-1.1-i2v",
+        "happyhorse-1.1-r2v"
+      ],
+      "portal": "https://bailian.console.aliyun.com/",
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/model-pricing",
+        "https://help.aliyun.com/zh/model-studio/token-plan-video-generation"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "runware-startup-credits",
+      "name": "Runware Startup Program",
+      "access_type": "API",
+      "quota_type": "申请制免费 Credits",
+      "region": "海外",
+      "quota": "Starter 档可申请最高 $1,000 免费 Credits，无需预存款；审批金额按 $100 档位发放，获批 Credits 不过期。",
+      "use_case": "适合有真实 AI 产品/MVP、希望通过一个 API 调用多家视频模型的团队。",
+      "steps": "进入 Startup Program → 选择 Starter → 使用公司域名邮箱和真实官网提交申请 → 说明现有产品、用户/使用证据、视频推理场景及计划集成时间 → 等待审核邮件。",
+      "limits": "不是注册即送，也不保证获批 $1,000。官方主要看真实产品或可信 MVP、AI 推理是否为核心能力、公司域名邮箱与可访问官网，以及近期集成计划；Starter 面向 bootstrapped/pre-seed 阶段。",
+      "model_ids": [],
+      "portal": "https://runware.ai/startup-program",
+      "source": "https://runware.ai/startup-program",
+      "sources": [
+        "https://runware.ai/startup-program",
+        "https://runware.ai/docs/models",
+        "https://runware.ai/video-generation-api"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "google-flow",
+      "name": "Google Flow",
+      "access_type": "网页端",
+      "quota_type": "每日免费积分",
+      "region": "海外/按地区",
+      "quota": "无订阅账号每天获得 50 Flow Credits。Veo 3.1 Lite 的 4/6/8 秒视频每次 10 Credits；Omni Flash 1.2 最长 10 秒，360p 为 1 Credit/秒、720p 为 3 Credits/秒。",
+      "use_case": "短视频镜头、文生视频、图像/参考素材驱动的视频生成。",
+      "steps": "确认所在国家/地区在 Google Flow 支持名单 → 登录 Google 账号 → 打开 Flow → 在模型选择和生成设置中查看本次任务消耗 → 先用短片测试。",
+      "limits": "每日额度从首次生成后触发刷新，未使用积分不结转。免费用户在 UTC 14:00–17:00 左右高峰期可能无法生成；中国大陆未列入官方支持地区名单，VPN 不会让不支持地区获得访问资格。模型和积分价格会调整，以产品内显示为准。",
+      "model_ids": [
+        "Veo 3.1 Lite",
+        "Gemini Omni Flash 1.2"
+      ],
+      "portal": "https://labs.google/fx/tools/flow",
+      "source": "https://support.google.com/flow/answer/16526234",
+      "sources": [
+        "https://support.google.com/flow/answer/16526234",
+        "https://support.google.com/flow/answer/16353544",
+        "https://labs.google/fx/tools/flow"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "dreamina",
+      "name": "Dreamina / 即梦国际版",
+      "access_type": "网页端",
+      "quota_type": "地区限定每日积分",
+      "region": "海外/按地区",
+      "quota": "美国免费账号官方列出每天 120 Credits；其他地区分配不同。积分可用于符合条件的图片和视频工作流，图片与视频共用可用额度。",
+      "use_case": "Seedance 系列、图生视频、参考素材驱动的视频创作。",
+      "steps": "登录 Dreamina → 进入 AI Video → 选择账号可用的模型和模式 → 提交前查看界面显示的积分成本及可导出规格。",
+      "limits": "120 Credits 是美国账号额度，不应套用到所有地区。积分消耗取决于模型、时长、分辨率、模式和附加功能；每日额度不等于固定视频条数。部分模型或导出能力可能要求订阅；重试通常会再次消耗积分。",
+      "model_ids": [
+        "Dreamina Seedance 2.5",
+        "Dreamina Seedance 2.0"
+      ],
+      "portal": "https://dreamina.capcut.com/ai-tool/home",
+      "source": "https://dreamina.capcut.com/ai-image/dreamina-daily-credits-for-image-and-video",
+      "sources": [
+        "https://dreamina.capcut.com/ai-image/dreamina-daily-credits-for-image-and-video",
+        "https://dreamina.capcut.com/ai-video/free-image-to-video-generator-credits-faq"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "pixverse",
+      "name": "PixVerse Basic",
+      "access_type": "网页端",
+      "quota_type": "初始积分 + 每日免费积分",
+      "region": "海外/按地区",
+      "quota": "Basic 免费档列出 60 初始 Credits + 每天 30 Credits；每日积分在 UTC 00:00 后首次登录时发放，当天结束后清零。",
+      "use_case": "短视频特效、社交媒体动效、快速测试镜头和运动效果。",
+      "steps": "注册 PixVerse → 登录 Basic 免费档 → 进入生成页查看当前任务积分成本 → 优先使用不超过 60 Credits 的任务以消耗每日免费额度。",
+      "limits": "Basic 输出最高 540p、带水印、最多 2 个并发生成。积分不结转；若单个视频所需积分超过 60，系统可能跳过每日免费额度并扣除付费积分，生成前务必核对本次消耗。",
+      "model_ids": [
+        "PixVerse models"
+      ],
+      "portal": "https://app.pixverse.ai/",
+      "source": "https://app.pixverse.ai/subscribe",
+      "sources": [
+        "https://app.pixverse.ai/subscribe",
+        "https://pixverse.ai/en/help-center/credits"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "replicate-free-video",
+      "name": "Replicate Try for Free",
+      "access_type": "API/网页端",
+      "quota_type": "限量免费试跑",
+      "region": "海外",
+      "quota": "官方 Try for Free 集合包含 minimax/video-01、luma/reframe-video、topazlabs/video-upscale 等视频相关模型；部分模型可在未购买 Credits 时进行有限次数试跑。",
+      "use_case": "通过统一 API 快速比较视频模型，验证输入输出和集成流程。",
+      "steps": "注册 Replicate → 打开 Try for Free 集合 → 选择视频模型 → 先确认模型卡、免费试跑提示及输入参数 → 少量测试。",
+      "limits": "不是永久免费，也没有统一固定免费次数；达到模型免费试跑上限后需要购买 Credits。topazlabs/video-upscale 属于视频增强，不是从文本生成视频。商用许可按各模型卡分别确认。",
+      "model_ids": [
+        "minimax/video-01",
+        "luma/reframe-video",
+        "topazlabs/video-upscale"
+      ],
+      "portal": "https://replicate.com/collections/try-for-free",
+      "source": "https://replicate.com/collections/try-for-free",
+      "sources": [
+        "https://replicate.com/collections/try-for-free"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "google-vids",
+      "name": "Google Vids",
+      "access_type": "网页端",
+      "quota_type": "个人账号月度视频额度",
+      "region": "海外/按地区",
+      "quota": "个人 Google 账号每月可生成 60 秒 AI 视频片段、每月 6 次 AI Avatar；个人账号另有每月 50 AI Credits，按月重置且不结转。",
+      "use_case": "把 AI 生成镜头、旁白和演示内容组装成完整视频；适合说明类和办公类内容。",
+      "steps": "登录符合条件的个人 Google 账号 → 打开 Google Vids → 查看 AI 视频片段和 Avatar 可用额度 → 在 Vids 内创建和编辑。",
+      "limits": "个人账号可能有视频编辑功能限制；AI 视频秒数、Avatar 次数和其他 AI Credits 是不同计量单位。功能可用性按账号、地区及 Google 当前政策变化。",
+      "model_ids": [],
+      "portal": "https://vids.google.com/",
+      "source": "https://support.google.com/docs/answer/15609411",
+      "sources": [
+        "https://support.google.com/docs/answer/15609411"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "access_type": "网页端",
+      "quota_type": "每日限量免费生成",
+      "region": "海外/按地区",
+      "quota": "Firefly Free 官方计划提供每日有限次数的图片、视频和音频生成；官方没有公布适用于所有账号的固定免费视频条数。",
+      "use_case": "Adobe 工作流中的文生视频、图生视频和后续编辑。",
+      "steps": "登录 Adobe 账号 → 打开 Firefly → 选择 Video 工作流 → 查看账号当前可用模型、免费生成次数和导出条件。",
+      "limits": "免费生成数量、模型和功能会变化；不要将某些 Creative Cloud 计划的临时赠送次数当作所有 Free 用户的统一额度。合作模型需单独核对其使用条款。",
+      "model_ids": [
+        "Adobe Firefly Video Model",
+        "selected partner models"
+      ],
+      "portal": "https://firefly.adobe.com/",
+      "source": "https://www.adobe.com/products/firefly/plans.html",
+      "sources": [
+        "https://www.adobe.com/products/firefly/plans.html",
+        "https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen Free",
+      "access_type": "网页端",
+      "quota_type": "每月免费成片",
+      "region": "海外/按地区",
+      "quota": "官方价格页列出每月 3 条免费视频，每条最长 1 分钟，带水印；帮助中心提示不同地区可能为每月 1–3 条。",
+      "use_case": "数字人讲解、口播、产品介绍、培训和多语言 presenter 视频。",
+      "steps": "注册 HeyGen → 选择 Free → 创建 Avatar/Video Agent 视频 → 生成前确认本地区额度、时长和水印规则。",
+      "limits": "地区可能影响免费条数；免费导出带水印。它主要解决数字人讲解，不等同于开放式电影镜头/场景生成 API。",
+      "model_ids": [
+        "Avatar 6",
+        "Video Agent"
+      ],
+      "portal": "https://www.heygen.com/",
+      "source": "https://www.heygen.com/pricing",
+      "sources": [
+        "https://www.heygen.com/pricing",
+        "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-subscriptions-explained"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "runway-free",
+      "name": "Runway Free",
+      "access_type": "网页端",
+      "quota_type": "一次性免费积分",
+      "region": "海外/按地区",
+      "quota": "免费计划提供 125 Credits 一次性额度和 5GB 素材存储；Credits 不过期，但用完不刷新。",
+      "use_case": "一次性评估 Runway 的视频模型和创作工作流。",
+      "steps": "注册 Runway → 查看 Free 计划当前开放的模型 → 选择支持的生成工具 → 提交前确认 Credits 消耗和水印。",
+      "limits": "免费模型集合会变化；Free 计划生成的视频带 Runway 水印；积分一次性发放、用完不补，不能把它当每日免费额度。",
+      "model_ids": [
+        "Free plan models vary"
+      ],
+      "portal": "https://runway.com/",
+      "source": "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+      "sources": [
+        "https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details",
+        "https://runway.com/pricing"
+      ],
+      "verified": true,
+      "checked": "2026-11-29"
+    }
+  ],
+  "low_cost_paid_fallbacks": [
+    {
+      "name": "Vidu Q2 Turbo",
+      "price": "Runware 官方价格示例：首帧图生视频、720p、5 秒约 $0.11/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
+    },
+    {
+      "name": "LTX-2",
+      "price": "Runware 官方价格示例：文生视频、1080p、5 秒约 $0.15/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
+    },
+    {
+      "name": "Seedance 1.0 Pro Fast",
+      "price": "Runware 官方价格示例：首帧图生视频、1080p、5 秒约 $0.16/条。",
+      "source": "https://runware.ai/video-generation-api",
+      "note": "付费参考价，不是免费额度；最终按模型、输入模式和账单为准。"
+    }
+  ]
+}
