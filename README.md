@@ -16,7 +16,7 @@
 
 **这是什么？**FreeToken｜免费 AI API Token 获取指南（2026）：免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026
 
-**包含什么？**主要模块：目录、免费 AI API 资源总表、2026-11-18 新增｜限时免费 Token 与其他权益、更多免费 API 开源项目 / 云服务 / 数据服务、2026-10-22 已核验政策变化、怎么选平台。
+**包含什么？**主要模块：AI 视频生成免费额度、免费 AI API 资源总表、AI 会员福利、限时免费 Token、更多免费 API 开源项目 / 云服务 / 数据服务及领取指南。
 
 **要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
 
@@ -28,7 +28,7 @@
 
 **官方网站：[FreeToken 可搜索资源库](https://aipmandy.github.io/FreeToken/)** · **作者：[AI酋长Andy](https://metaver.vip/)** · **微信：`AIPMAndy`（备注 FreeToken）**
 
-收集 **Gemini、OpenRouter、Groq、Cloudflare Workers AI、Hugging Face、Cohere、DeepSeek、Qwen、智谱 GLM、NVIDIA、硅基流动** 等平台的 AI API 获取方式。每条说明免费资格、申请入口、官方来源、限制和核验日期。
+收集 **Gemini、OpenRouter、Groq、Cloudflare Workers AI、Hugging Face、Cohere、DeepSeek、Qwen、智谱 GLM、NVIDIA、硅基流动** 等平台的 AI API 获取方式，并独立整理视频生成免费模型、Credits 和试用额度。每条说明免费资格、申请入口、官方来源、限制和核验日期。
 
 > ⚠️ **免费网页聊天 ≠ 免费 API。试用体验金 ≠ 永久免费。** 免费策略会因账号、国家/地区、模型、计费方式而变化。本站绝不分发共享 API Key，也不保证任何固定权益长期有效。
 
@@ -41,6 +41,7 @@
 ## 目录
 
 - [AI 免费额度与会员附赠福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html)
+- [AI 视频生成免费额度大全](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html)：免费 API、每日 Credits、月度成片、限量试跑与申请制赠金
 - [免费 AI API 资源总表](#免费-ai-api-资源总表)
 - [更多免费 API 开源项目 / 云服务 / 数据服务](#更多免费-api-开源项目--云服务--数据服务)
 - [怎么选平台](#怎么选平台)
@@ -91,6 +92,27 @@
 | GitHub | 免费层 | [Codespaces AI 开发云电脑](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-codespaces) | 个人 Free 每月120核小时、15GB月度存储；双核理论60小时。 | 官方公开文档 |
 | GitHub | 资格专享 | [Student Developer Pack](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-student) | 认证学生可查看 Copilot、云服务、Notion教育AI 等合作福利。 | 官方公开文档 |
 | GitHub | 已失效 | [GitHub Models API](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-models-retired) | 2026-07-30 已全面停用，包括模型目录、推理接口、Playground及BYOK。 | 官方公开文档 |
+
+## 2026-11-29 新增｜AI 视频生成免费额度
+
+[打开视频生成免费额度专题](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html) · [结构化数据](data/video-generation.json)
+
+本专题独立收录智谱 CogVideoX-Flash、阿里云 HappyHorse、Runware Startup Program、Google Flow、Dreamina、PixVerse、Replicate、Google Vids、Adobe Firefly、HeyGen、Runway 等 11 项资源。**API 免费模型、视频秒数、网页 Credits、每月成片和申请制赠金分开标注，不混入普通文本 Token 主表。** 公开官方页面核对，不代表个人账号已领取或实测。
+
+| 平台 | 免费资源 | 关键限制 |
+|---|---|---|
+| [智谱 CogVideoX-Flash](https://docs.bigmodel.cn/cn/guide/models/free/cogvideox-flash) | 官方免费 API 模型，支持文本/图像输入 | 速率和当前可用状态以控制台为准 |
+| [阿里云 HappyHorse 1.1](https://help.aliyun.com/zh/model-studio/model-pricing) | 北京地域文生/图生/参考生各 10 秒 | 仅华北2（北京），90 天有效 |
+| [Runware Startup](https://runware.ai/startup-program) | 申请最高 $1,000 免费 Credits | 需真实产品/MVP、公司域名邮箱及审核 |
+| [Google Flow](https://labs.google/fx/tools/flow) | 每天 50 Credits | 地区限制；每日不结转，免费高峰期可能暂停生成 |
+| [Dreamina](https://dreamina.capcut.com/ai-tool/home) | 美国免费账号每天 120 Credits | 其他地区额度不同；图像与视频共用积分 |
+| [PixVerse](https://app.pixverse.ai/) | 60 初始 + 每天 30 Credits | 免费档最高 540p、带水印、每日清零 |
+| [Replicate](https://replicate.com/collections/try-for-free) | 指定视频模型限量免费试跑 | 不是永久免费，免费次数用完需购买 Credits |
+| [Google Vids](https://vids.google.com/) | 个人账号每月 60 秒 AI 视频 | 个人账号功能和地区可能受限 |
+| [HeyGen](https://www.heygen.com/pricing) | 每月最多 3 条数字人视频 | 最长 1 分钟，带水印，地区可能为 1–3 条 |
+| [Runway](https://runway.com/) | 一次性 125 Credits | 不刷新，免费输出带水印 |
+
+> [完整额度、领取步骤、地区限制、低价备选和官方来源](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html)。Credits 不是统一计价单位，不能跨平台直接比较。
 
 ## 免费 AI API 资源总表
 
