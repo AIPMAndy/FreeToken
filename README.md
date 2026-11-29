@@ -109,6 +109,7 @@
 | [PixVerse](https://app.pixverse.ai/) | 60 初始 + 每天 30 Credits | 免费档最高 540p、带水印、每日清零 |
 | [Replicate](https://replicate.com/collections/try-for-free) | 指定视频模型限量免费试跑 | 不是永久免费，免费次数用完需购买 Credits |
 | [Google Vids](https://vids.google.com/) | 个人账号每月 60 秒 AI 视频 | 个人账号功能和地区可能受限 |
+| [Adobe Firefly](https://firefly.adobe.com/) | 每日限量免费图片/视频/音频生成 | 官方未公布统一免费视频条数 |
 | [HeyGen](https://www.heygen.com/pricing) | 每月最多 3 条数字人视频 | 最长 1 分钟，带水印，地区可能为 1–3 条 |
 | [Runway](https://runway.com/) | 一次性 125 Credits | 不刷新，免费输出带水印 |
 
