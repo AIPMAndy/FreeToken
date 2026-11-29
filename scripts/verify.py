@@ -52,7 +52,7 @@ require("<div class=\"grid\" id=\"card-list\">0 额度" not in html, "JS string 
 require("</div><p id=\"empty\" 计算额度" not in html, "JS string replacement damaged dollar amounts")
 root = ET.fromstring(sitemap)
 urls=[x.text for x in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-expected={"https://aipmandy.github.io/FreeToken/","https://aipmandy.github.io/FreeToken/ecosystem.html",*("https://aipmandy.github.io/FreeToken/guides/"+n+".html" for n in ("qwen-free-api","openrouter-free-api","huggingface-pricing","november-2026-free-offers","ai-benefits"))}
+expected={"https://aipmandy.github.io/FreeToken/","https://aipmandy.github.io/FreeToken/ecosystem.html",*("https://aipmandy.github.io/FreeToken/guides/"+n+".html" for n in ("qwen-free-api","openrouter-free-api","huggingface-pricing","november-2026-free-offers","ai-benefits","video-generation-free"))}
 require(set(urls)==expected,"sitemap coverage mismatch")
 for u in urls:
     if u.endswith("/"): path=ROOT/"index.html"
@@ -73,6 +73,7 @@ benefit_ids = [x["id"] for x in benefits["entries"]]
 require(len(benefit_ids) > 0 and len(set(benefit_ids)) == len(benefit_ids), "duplicate/empty benefit IDs")
 require(re.findall(r'<article class="benefit" id="([^"]+)"', benefit_html) == benefit_ids, "benefit HTML order mismatch")
 require("guides/ai-benefits.html" in html and "guides/ai-benefits.html" in readme, "benefit guide missing navigation")
+require("guides/video-generation-free.html" in html and "guides/video-generation-free.html" in readme, "video generation guide missing navigation")
 for b in benefits["entries"]:
     require(b["type"] in ("免费层","会员附赠","限时活动","账号待核","资格专享","已失效"), f"{b['id']}: benefit type")
     require(b["source"].startswith("https://") and b["portal"].startswith("https://"), f"{b['id']}: missing source/portal")
@@ -81,6 +82,27 @@ for b in benefits["entries"]:
     require(b["source"].replace("&", "&amp;") in benefit_html, f"{b['id']}: benefit source missing")
     require(b["name"] in readme, f"{b['id']}: README benefit missing")
     require(bool(b["evidence"] and b["steps"] and b["limits"]), f"{b['id']}: missing benefit evidence or conditions")
+
+
+# Video-generation allowances are separate from text/API token quotas.
+video = json.loads((ROOT / "data/video-generation.json").read_text(encoding="utf-8"))
+video_guide = (ROOT / "guides/video-generation-free.html").read_text(encoding="utf-8")
+video_ids = [x["id"] for x in video["entries"]]
+require(len(video_ids) >= 8 and len(set(video_ids)) == len(video_ids), "video-generation entries empty/duplicate")
+require(date.fromisoformat(video["updated"]) <= today, "future-dated video-generation ledger")
+for v in video["entries"]:
+    required = ("id","name","access_type","quota_type","region","quota","use_case","steps","limits","portal","source","sources","verified","checked")
+    missing = set(required) - set(v)
+    require(not missing, f"{v.get('id')} video entry missing: {sorted(missing)}")
+    if missing: continue
+    require(bool(re.fullmatch(r"[a-z][a-z0-9-]{1,50}", v["id"]), f"{v['id']}: invalid video slug")
+    require(v["portal"].startswith("https://") and v["source"].startswith("https://"), f"{v['id']}: invalid video URL")
+    require(v["name"] in video_guide and v["quota"] in video_guide, f"{v['id']}: guide content differs from video ledger")
+    require(v["source"] in video_guide, f"{v['id']}: primary source missing from video guide")
+    require(bool(v["sources"]) and all(u.startswith("https://") for u in v["sources"]), f"{v['id']}: invalid source list")
+    require(v["checked"] <= video["updated"] and date.fromisoformat(v["checked"]) <= today, f"{v['id']}: invalid checked date")
+require("AI 视频生成免费额度" in html and "data/video-generation.json" in html, "video generation homepage panel missing")
+require("AI 视频生成免费额度" in readme and "data/video-generation.json" in readme, "video generation README section missing")
 
 print(f"FreeToken audit: {len(items)} providers; {len(benefit_ids)} benefits; {len(urls)} SEO URLs; {len(errors)} errors")
 for err in errors: print("FAIL:",err)
