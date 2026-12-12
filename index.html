@@ -1,229 +1,495 @@
 <!doctype html>
-<html lang="zh-CN"><head><!-- andy-seo-extra --><meta property="og:locale" content="zh_CN"><meta property="og:site_name" content="FreeToken｜免费 AI API Token 获取指南"><meta property="og:image" content="https://aipmandy.github.io/FreeToken/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:site" content="@AIPMAndy"><meta name="twitter:creator" content="@AIPMAndy"><meta name="twitter:title" content="FreeToken｜免费 AI API Token 资源库 2026：Gemini、OpenRouter、Groq、DeepSeek、Qwen"><meta name="twitter:description" content="FreeToken 整理免费 AI API Key 与 Token 获取指南，涵盖 Gemini、OpenRouter、Groq、Cloudflare、DeepSeek、Qwen。官方核验、额度限制、使用步骤，一站查询。"><meta name="twitter:image" content="https://aipmandy.github.io/FreeToken/og.png"><!-- /andy-seo-extra -->
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FreeToken｜免费 AI API 与视频生成额度大全</title>
-<meta name="description" content="FreeToken 整理免费 AI API、视频生成免费额度与 AI Credits，涵盖智谱 CogVideoX-Flash、阿里云 HappyHorse、Runware、Google Flow、Dreamina、PixVerse 等，附官方来源、地区限制和领取步骤。">
-<meta name="robots" content="index,follow,max-snippet:-1"><meta name="author" content="AI酋长Andy">
-<link rel="canonical" href="https://aipmandy.github.io/FreeToken/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111319'/%3E%3Ctext x='32' y='43' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EF%3C/text%3E%3C/svg%3E">
-<meta property="og:type" content="website"><meta property="og:title" content="FreeToken｜免费 AI API Token 资源库">
-<meta property="og:description" content="免费 AI API、视频生成免费额度与 Credits：智谱、阿里云、Runware、Google Flow、Dreamina、PixVerse 等，附官方来源和限制。">
-<meta property="og:url" content="https://aipmandy.github.io/FreeToken/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#f6f7f9">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"FreeToken 免费 AI API Token 资源库","url":"https://aipmandy.github.io/FreeToken/","inLanguage":"zh-CN","description":"查询免费 AI API、视频生成免费额度、网页 Credits、试用 Token 和模型服务，并附官方来源、地区限制及有效期。","dateModified":"2026-11-29","publisher":{"@type":"Person","name":"AI酋长Andy","url":"https://metaver.vip/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"七牛云 Conatus 限时免费 API","url":"https://aipmandy.github.io/FreeToken/#qiniu-conatus"},{"@type":"ListItem","position":2,"name":"微信小程序成长计划 / CloudBase","url":"https://aipmandy.github.io/FreeToken/#wechat-cloudbase"},{"@type":"ListItem","position":3,"name":"Google Gemini API","url":"https://aipmandy.github.io/FreeToken/#gemini"},{"@type":"ListItem","position":4,"name":"OpenRouter 免费模型","url":"https://aipmandy.github.io/FreeToken/#openrouter"},{"@type":"ListItem","position":5,"name":"GroqCloud 免费计划","url":"https://aipmandy.github.io/FreeToken/#groq"},{"@type":"ListItem","position":6,"name":"Cloudflare Workers AI","url":"https://aipmandy.github.io/FreeToken/#cloudflare"},{"@type":"ListItem","position":7,"name":"硅基流动 SiliconFlow","url":"https://aipmandy.github.io/FreeToken/#siliconflow"},{"@type":"ListItem","position":8,"name":"阿里云百炼 / Qwen","url":"https://aipmandy.github.io/FreeToken/#qwen"},{"@type":"ListItem","position":9,"name":"Cohere Evaluation API","url":"https://aipmandy.github.io/FreeToken/#cohere"},{"@type":"ListItem","position":10,"name":"Cerebras Inference","url":"https://aipmandy.github.io/FreeToken/#cerebras"},{"@type":"ListItem","position":11,"name":"Hugging Face Inference Providers","url":"https://aipmandy.github.io/FreeToken/#huggingface"},{"@type":"ListItem","position":12,"name":"DeepSeek 官方 API","url":"https://aipmandy.github.io/FreeToken/#deepseek"},{"@type":"ListItem","position":13,"name":"智谱 GLM API","url":"https://aipmandy.github.io/FreeToken/#zhipu"},{"@type":"ListItem","position":14,"name":"NVIDIA Build / NIM","url":"https://aipmandy.github.io/FreeToken/#nvidia"},{"@type":"ListItem","position":15,"name":"OpenAI API","url":"https://aipmandy.github.io/FreeToken/#openai"},{"@type":"ListItem","position":16,"name":"Mistral API","url":"https://aipmandy.github.io/FreeToken/#mistral"},{"@type":"ListItem","position":17,"name":"Kimi / Moonshot API","url":"https://aipmandy.github.io/FreeToken/#moonshot"},{"@type":"ListItem","position":18,"name":"xAI Grok API","url":"https://aipmandy.github.io/FreeToken/#xai"}]}}</script>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="FreeToken · AI API free tiers and video credits">FreeToken · 免费 AI API 与视频额度查询</title>
+<meta name="description" content="按平台、地区和额度类型查询 AI API，查看申请步骤、限速和官方依据。会员附赠、视频积分和限时活动分开列出。">
+<meta name="theme-color" content="#0c131b">
+<meta name="author" content="Andy">
+<link rel="canonical" href="https://aipmandy.github.io/FreeToken/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FreeToken · 免费 AI API 与视频额度查询">
+<meta property="og:site_name" content="FreeToken">
+<meta property="og:url" content="https://aipmandy.github.io/FreeToken/">
+<meta property="og:description" content="按平台、地区和额度类型查询 AI API，查看申请步骤、限速和官方依据。会员附赠、视频积分和限时活动分开列出。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://aipmandy.github.io/FreeToken/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FreeToken · 免费 AI API 与视频额度查询">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aipmandy.github.io/FreeToken/share.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"FreeToken 免费 AI API Token 资源库","url":"https://aipmandy.github.io/FreeToken/","inLanguage":"zh-CN","description":"查询免费 AI API、视频生成免费额度、网页 Credits、试用 Token 和模型服务，并附官方来源、地区限制及有效期。","dateModified":"2026-11-29","publisher":{"@type":"Person","name":"AI酋长Andy","url":"https://metaver.vip/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"七牛云 Conatus 限时免费 API","url":"https://aipmandy.github.io/FreeToken/#qiniu-conatus"},{"@type":"ListItem","position":2,"name":"微信小程序成长计划 / CloudBase","url":"https://aipmandy.github.io/FreeToken/#wechat-cloudbase"},{"@type":"ListItem","position":3,"name":"Google Gemini API","url":"https://aipmandy.github.io/FreeToken/#gemini"},{"@type":"ListItem","position":4,"name":"OpenRouter 免费模型","url":"https://aipmandy.github.io/FreeToken/#openrouter"},{"@type":"ListItem","position":5,"name":"GroqCloud 免费计划","url":"https://aipmandy.github.io/FreeToken/#groq"},{"@type":"ListItem","position":6,"name":"Cloudflare Workers AI","url":"https://aipmandy.github.io/FreeToken/#cloudflare"},{"@type":"ListItem","position":7,"name":"硅基流动 SiliconFlow","url":"https://aipmandy.github.io/FreeToken/#siliconflow"},{"@type":"ListItem","position":8,"name":"阿里云百炼 / Qwen","url":"https://aipmandy.github.io/FreeToken/#qwen"},{"@type":"ListItem","position":9,"name":"Cohere Evaluation API","url":"https://aipmandy.github.io/FreeToken/#cohere"},{"@type":"ListItem","position":10,"name":"Cerebras Inference","url":"https://aipmandy.github.io/FreeToken/#cerebras"},{"@type":"ListItem","position":11,"name":"Hugging Face Inference Providers","url":"https://aipmandy.github.io/FreeToken/#huggingface"},{"@type":"ListItem","position":12,"name":"DeepSeek 官方 API","url":"https://aipmandy.github.io/FreeToken/#deepseek"},{"@type":"ListItem","position":13,"name":"智谱 GLM API","url":"https://aipmandy.github.io/FreeToken/#zhipu"},{"@type":"ListItem","position":14,"name":"NVIDIA Build / NIM","url":"https://aipmandy.github.io/FreeToken/#nvidia"},{"@type":"ListItem","position":15,"name":"OpenAI API","url":"https://aipmandy.github.io/FreeToken/#openai"},{"@type":"ListItem","position":16,"name":"Mistral API","url":"https://aipmandy.github.io/FreeToken/#mistral"},{"@type":"ListItem","position":17,"name":"Kimi / Moonshot API","url":"https://aipmandy.github.io/FreeToken/#moonshot"},{"@type":"ListItem","position":18,"name":"xAI Grok API","url":"https://aipmandy.github.io/FreeToken/#xai"}]}}</script><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111319'/%3E%3Ctext x='32' y='43' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EF%3C/text%3E%3C/svg%3E">
 <style>
-:root{color-scheme:light;--ink:#14151a;--muted:#6b6d76;--bg:#f6f7f9;--stroke:#e7e8ed;--blue:#376cf6;--blue-faint:#edf2ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-.skip{position:absolute;top:-90px;left:12px;padding:10px;background:#fff;z-index:100}.skip:focus{top:12px}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(250,251,253,.87);border-bottom:1px solid var(--stroke)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}.brand{font-size:20px;font-weight:800;letter-spacing:-.8px}.brand .dot{color:var(--blue)}
-.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:600}.navlinks a:hover{color:var(--blue)}
-.hero{padding:92px 0 46px;background:radial-gradient(ellipse at 80% 10%,#dfe8ff 0%,transparent 46%),linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
-.eyebrow{font-size:12px;letter-spacing:.2em;font-weight:800;color:var(--blue)}
-h1{font-size:clamp(41px,6.2vw,76px);letter-spacing:-.07em;line-height:1.16;margin:18px 0 22px;font-weight:800}
-h1 em{font-style:normal;background:linear-gradient(110deg,#284ada,#7b64e9);background-clip:text;-webkit-background-clip:text;color:transparent}
-.lead{font-size:clamp(16px,2vw,19px);color:#5e616d;max-width:770px;line-height:1.95}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
-.btn{border-radius:14px;padding:12px 20px;font-weight:700;font-size:14px;border:1px solid #dadde7;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
-.btn.primary{background:#111317;color:white;border-color:#111317}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(20,30,60,.09)}
-.note{color:#747987;font-size:12px}.metrics{display:flex;gap:28px;flex-wrap:wrap;padding:28px 0 4px}.metrics strong{font-size:24px;letter-spacing:-1px}.metrics small{display:block;color:#858995;font-size:12px}
-.section{padding:42px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}.section-head h2{font-size:clamp(26px,3vw,37px);letter-spacing:-.045em;margin:0}.section-head p{font-size:13px;color:var(--muted);margin:6px 0 0}
-.controls{display:grid;grid-template-columns:minmax(200px,1fr) 190px 190px;gap:12px;margin-bottom:17px}.controls input,.controls select{width:100%;padding:15px 16px;border:1px solid #dedfe5;border-radius:15px;background:#fff;color:var(--ink);outline:0}.controls input:focus,.controls select:focus{border-color:#7897fa;box-shadow:0 0 0 3px #dee7ff}
-.filterchips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.chip{border:1px solid #e0e2e8;background:white;color:#555a64;border-radius:100px;padding:9px 15px;font-size:12px}.chip[aria-pressed="true"]{background:#1f2535;color:white;border-color:#1f2535}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}[hidden]{display:none!important}.resource{display:flex;flex-direction:column;background:white;border:1px solid var(--stroke);border-radius:23px;padding:23px;min-width:0;box-shadow:0 6px 28px rgba(33,38,53,.025);scroll-margin-top:85px}
-.resource-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.service-mark{background:#f0f3fd;color:#3358b7;border-radius:13px;width:42px;height:42px;display:grid;place-items:center;font-size:19px;font-weight:800}
-.type{font-size:11px;border-radius:100px;padding:5px 9px;white-space:nowrap}.type.good{background:#eaf8f1;color:#23714e}.type.pending{background:#fff4e6;color:#9a621a}
-.resource h3{font-size:20px;line-height:1.3;letter-spacing:-.03em;margin:19px 0 10px}.blurb{color:#626571;font-size:13px;min-height:64px;margin:0 0 14px}
-.meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.meta span{background:#f5f6f8;color:#6d707a;border-radius:7px;padding:3px 8px;font-size:11px}
-.quota{font-weight:700;font-size:13px;padding:15px;background:#f6f8fd;border:1px solid #e8ecf7;border-radius:13px;line-height:1.7}
-details{margin-top:13px;border-top:1px solid #eef0f3;padding-top:11px;font-size:12px;color:#626671}details summary{cursor:pointer;font-weight:700;color:#3f4b63}details p{margin:8px 0}
-.resource-actions{display:flex;gap:14px;margin-top:auto;padding-top:20px;flex-wrap:wrap}.resource-actions a{font-weight:700;font-size:12px;color:var(--blue)}.resource-actions a:hover{text-decoration:underline}
-.empty{padding:38px;border-radius:18px;background:white;border:1px dashed #d7daea;text-align:center;color:#707480}
-.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.guide{background:#fff;border:1px solid var(--stroke);padding:25px;border-radius:22px}.guide h3{font-size:19px;margin:3px 0 10px}.guide p,.guide li{font-size:13px;color:#636772}.guide ol{padding-left:20px}
-pre{overflow:auto;font-size:12px;background:#171b25;color:#edf2ff;border-radius:15px;padding:20px;line-height:1.8}
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:10px}.faq details{border:1px solid var(--stroke);border-radius:15px;background:white;padding:18px;margin:0;font-size:14px}.faq summary{color:var(--ink)}.faq p{line-height:1.8}
-.cta{padding:35px;border-radius:28px;background:#151923;color:white;display:flex;justify-content:space-between;gap:24px;align-items:center}.cta h2{margin:3px 0 9px;font-size:27px;letter-spacing:-.05em}.cta p{margin:0;color:#c0c5d3;font-size:14px}.cta .btn{background:white;color:#111;border:0}
-footer{padding:38px 0 52px;color:#858996;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#555e75}
-@media(max-width:930px){.grid{grid-template-columns:repeat(2,1fr)}.guides{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}.faq{grid-template-columns:1fr}}
-@media(max-width:640px){.wrap{width:min(100% - 28px,1160px)}.nav{min-height:60px}.navlinks{gap:12px;font-size:11px}.hero{padding:70px 0 30px}.metrics{gap:20px}.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr;gap:8px}.controls input{grid-column:1/-1}.controls select{padding:12px 8px;font-size:12px}.section{padding:28px 0}.cta{display:block;padding:27px}.cta .btn{margin-top:18px}h1{letter-spacing:-.06em}.resource{padding:20px}.blurb{min-height:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+*{box-sizing:border-box}
+:root{color-scheme:light;--mono:"SFMono-Regular",Menlo,Consolas,monospace;--serif:"Iowan Old Style",Georgia,"Songti SC","STSong","Noto Serif SC",serif}
+body{margin:0;font:16px/1.6 "Avenir Next","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+h1,h2,h3,p,ol,ul,dl,dd,figure,blockquote{margin:0}
+h1,h2,h3{line-height:1.22;text-wrap:balance}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:transparent;border-radius:8px;min-width:0}
+button,select,summary{cursor:pointer}button{min-height:42px;padding:7px 14px;font-size:14px;font-weight:600}
+button:disabled{cursor:default;opacity:.58}
+a{color:inherit;text-decoration:none;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+svg,img{max-width:100%}
 [hidden]{display:none!important}
+.wrap{width:min(var(--max,1140px),90%);margin-inline:auto}
+.skip{position:fixed;top:-120px;left:8px;z-index:10;padding:12px;background:var(--ink);color:var(--bg)}
+.skip:focus{top:10px}
+.language{min-width:46px;font:600 14px/1.2 var(--mono);padding:7px 10px;border-radius:100px}
+.language:hover,.share:hover,.idline button:hover{background:var(--ink);color:var(--bg)}
+.connect,.idline,.out{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.connect{justify-content:space-between;font-size:14px;padding:28px 0;gap:18px;border-top:1px solid var(--line);color:var(--ink)}
+.idline code{font:bold 15px var(--mono);user-select:all;-webkit-user-select:all}
+.idline button,.share{font-size:13px;padding-inline:10px}
+.out{column-gap:20px}.out a{padding:11px 0}
+#copy-status:not(:empty){position:fixed;left:50%;transform:translateX(-50%);bottom:max(18px,env(safe-area-inset-bottom));z-index:30;background:var(--ink);color:var(--bg);width:max-content;max-width:90%;padding:12px 18px;box-shadow:0 6px 16px #0002;border-radius:10px;font-size:15px}
+#copy-status input{display:block;margin:10px 0 12px;width:100%;font-size:16px;padding:7px 10px;background:var(--bg);color:var(--ink)}
+#copy-status button{min-height:44px;border-color:currentColor}
+#copy-status :focus-visible{outline-color:var(--bg)}
+@media(max-width:580px){button,input,select{min-height:44px}select,input{font-size:16px}.out{column-gap:14px}.wrap{width:calc(100% - 32px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+:root{color-scheme:dark;--ink:#f1f7f9;--bg:#0c131b;--line:#2b3946;--panel:#131e29;--mint:#6df6c0;--muted:#a6b8c6;--max:1150px}
+header,.brand,.controls,.controls label,.fast,.line,.tags{display:flex;gap:18px;align-items:center}
+header{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;gap:30px}
+.brand{font-size:23px;font-weight:800;gap:10px;margin-right:auto;letter-spacing:-.8px}
+.brand i{font:900 24px var(--mono);background:var(--mint);border-radius:9px;width:34px;display:grid;place-items:center;transform:skew(-9deg);color:var(--bg)}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:52px 0 28px}
+h1{font-size:clamp(38px,4.35vw,64px);letter-spacing:-.045em;margin-bottom:12px}
+em{font-style:normal;color:var(--mint)}
+.hero p,.meter,.tags,small,#result-count,footer,.fast a{color:var(--muted)}
+.meter{font:13px var(--mono);white-space:nowrap}
+.meter div{display:flex;height:47px;align-items:end;gap:5px;margin-bottom:10px}
+.meter i{flex:1;background:#536373;border-radius:2px}
+.meter i:nth-child(-n+11){background:var(--mint)}
+.controls{gap:10px}
+.controls label,.controls select{padding:0 18px;background:var(--panel);border:1px solid #435565;border-radius:12px;height:58px}
+.controls label{flex:1;min-width:0;gap:10px}.controls input{flex:1;border:none;outline:none;padding:0}
+.controls label:focus-within{box-shadow:0 0 0 2px var(--mint)}.controls svg{color:var(--mint)}
+.controls select{width:20%;min-width:150px}
+kbd{font:15px var(--mono);padding:4px 10px;border:1px solid #495d6e;border-radius:6px;color:var(--muted)}
+input::placeholder{color:var(--muted)}
+.fast{gap:9px;margin:16px 0 32px;flex-wrap:wrap}
+.fast button{color:#b4c6d2;border-radius:50px;font-size:13px}
+.fast button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:var(--bg)}
+button:hover,.resource:hover{border-color:#6a869e}
+.fast a{margin-left:auto;font-size:14px}
+.line{gap:12px;padding:10px 0}
+#result-count{margin-right:auto;font:14px var(--mono)}
+h2{font-size:24px;letter-spacing:-.03em}
+#card-list{display:flex;flex-direction:column;gap:10px}
+.resource{display:grid;grid-template-columns:27% minmax(0,1fr) auto;align-items:start;gap:28px;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--panel);scroll-margin:14px}
+.resource:target{outline:2px solid var(--mint)}
+.resource.expired{order:2}.expired .tags b{color:#ffc5bc}
+.tags{font-size:12px;gap:8px}
+.tags b{color:#f5cd85;padding:2px 8px;background:#ffffff0b;border-radius:5px}
+[data-kind=free] .tags b,[data-kind=mixed] .tags b{color:var(--mint)}
+.identity h3{font-size:20px;margin:10px 0 6px}
+small{font:12px var(--mono)}
+.terms{line-height:1.7;font-size:15px;color:#d3dfe7}
+details{margin-top:12px;color:var(--muted)}summary,.dest a:last-child,#start a,main section:not(#resources)>a{font-size:14px;color:var(--mint)}
+details p{margin-top:10px}
+html:lang(en) .terms p[lang=zh-CN]{display:none}
+.dest{display:grid;gap:14px;text-align:center;font-size:14px;align-self:center}
+.dest a:first-child{padding:10px 14px;border:1px solid #425667;border-radius:8px}
+#empty{padding:30px 0}main section:not(#resources){border-top:1px solid var(--line);padding:40px 0}
+main section:not(#resources) p{margin:15px 0;color:var(--muted)}
+.guides{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 24px}
+.guides a{background:var(--panel);padding:16px;border-radius:10px}
+pre{overflow:auto;line-height:1.85;padding:16px;background:#070e16;border-radius:10px;color:var(--mint)}
+footer{padding-top:18px;font-size:14px}.connect{margin-top:20px}
+@media(max-width:870px){header{gap:14px}header>a:nth-of-type(n+4),.meter{display:none}.resource{gap:18px;padding:20px}.controls select{padding:0 8px}h2{font-size:20px}}
+@media(max-width:680px){.hero{margin:28px 0 20px}.hero p{font-size:14px}header{padding:10px 0;font-size:13px}.brand{font-size:19px;gap:6px}.brand i{width:27px;font-size:19px}
+h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.controls label{grid-column:1/-1;height:52px;padding:0 12px}.controls select{width:100%;min-width:0;height:46px;font-size:14px}kbd{display:none}.controls input{font-size:16px}
+.fast{gap:6px;margin:12px 0}.fast button,.line button{padding:5px 9px;font-size:12px}.fast a{margin:0;padding:6px;font-size:13px}
+.line{gap:7px;flex-wrap:wrap}#result-count{font-size:12px}
+.resource{display:block;padding:17px}.identity{position:relative}.identity h3{font-size:19px}.terms{font-size:14px}
+.dest{display:flex;align-items:center;gap:24px;margin-top:14px}
+.guides{grid-template-columns:1fr}summary{padding:5px 0}}
+@media(max-width:450px){header{gap:9px;font-size:12px}.brand{font-size:17px}}
+@media(max-width:360px){header>a:nth-of-type(2){display:none}.line h2{font-size:17px}}
+
+
+@media(max-width:790px){
+  header a{min-height:44px;display:inline-flex;align-items:center;gap:5px}
+  header nav a{justify-content:center;min-width:44px}
+}
+@media(max-width:680px){
+  .controls select{font-size:16px;padding-inline:5px}
+  .fast button{min-width:44px}
+  .fast a,.dest a:last-child{display:inline-flex;align-items:center;gap:4px;min-height:44px}
+  .fast{margin-bottom:6px}
+  .resource summary,#start summary{min-height:44px;padding-block:11px}
+  .identity small{font-size:12px;font-variant-numeric:tabular-nums;display:block;margin:0 0 6px}
+  .tags{flex-wrap:wrap}
+  header a{min-width:44px;justify-content:center}
+  #start details{margin-top:4px}
+  .terms details{margin-top:6px}
+  .dest{margin-top:8px}
+}
+@media(max-width:460px){
+  .fast{display:grid;grid-template-columns:repeat(3,1fr)}
+  .fast a{justify-content:center}
+  .fast button{padding-inline:3px}
+  .fast a{padding-inline:0}
+}
 </style>
-<link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeToken/llms.txt" title="llms.txt">
-</head><body><a class="skip" href="#resources">跳转到资源列表</a>
-<header><nav class="wrap nav" aria-label="主导航"><a class="brand" href="https://aipmandy.github.io/FreeToken/">FreeToken<span class="dot">.</span></a><div class="navlinks"><a href="#resources">API 资源</a><a href="guides/ai-benefits.html">AI 会员福利</a><a href="guides/video-generation-free.html">视频额度</a><a href="#start">上手指南</a><a href="ecosystem.html">生态目录</a><a href="https://github.com/AIPMAndy/FreeToken" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">Andy 官网 ↗</a></div></nav></header>
-<main>
-<section class="hero"><div class="wrap"><div class="eyebrow">FREE AI API + VIDEO CREDITS · 2026 / VIDEO ALLOWANCES VERIFIED NOV 29</div>
-<h1>找免费 AI API，<br><em>先看事实。</em></h1><section id="ai-benefits" aria-label="AI 免费额度与会员福利" style="margin:24px auto;padding:22px;border:1px solid #dfe3ea;border-radius:18px;background:var(--panel,#fff)"><h2 style="margin-top:0">新专题｜AI 免费额度与会员福利</h2><p>6 个平台 · 33 项权益与核查提示：ChatGPT、Google AI、豆包工作、小豆、WorkBuddy、GitHub。包含 API 赠金、GPU、云电脑、免费积分和托管。</p><p><a href="guides/ai-benefits.html" style="color:var(--blue);font-weight:700">打开可搜索权益目录 →</a> · <a href="data/ai-benefits.json" style="color:var(--blue)">JSON 数据</a></p><p class="note">2026-11-28 新增；会员附赠与零门槛免费分开标注，活动及媒体实测不可视为永久权益。</p></section>
-<p class="lead">FreeToken 收集免费 AI API Token、视频生成免费额度、API Key 获取方法和开发者权益。区分「官方免费层」「试用体验金」「需要重新核验」，把来源、限速、风险和操作步骤放在同一个地方。</p>
-<div class="hero-actions"><a class="btn primary" href="#resources">查找免费 API →</a><a class="btn" href="#offers">本月限时福利 →</a><a class="btn" href="https://github.com/AIPMAndy/FreeToken" target="_blank" rel="noopener noreferrer">查看开源项目 ↗</a></div>
-<p class="note">限时权益核验：2026-11-18 · 视频额度核验：2026-11-29 · 旧条目保留原核验日期 · 非账号实测 · 额度可能因地区、资格和模型变化 · 本站不收集 API Key</p>
-<div class="metrics"><div><strong>18</strong><small>核心平台</small></div><div><strong>11</strong><small>官方资料已核对</small></div><div><strong>7</strong><small>需要账号核验</small></div><div><strong>31</strong><small>扩展生态资源</small></div></div>
-</div></section>
-<section class="section wrap" id="offers"><div class="section-head"><div><h2>🎁 11月限时福利｜官方规则核对</h2><p>截至 2026-11-18 核验。先看有效期和适用范围，再决定要不要领；下列并不全是通用 API Token。</p></div></div>
-<div class="guides">
-<article class="guide"><h3>① 七牛云 · 每日 1 亿 Token</h3><p>实名即可参与，模型仅 qiniu/conatus-free；2026-11-30 结束，免充值基础档每天重置。</p><a href="#qiniu-conatus" style="color:var(--blue);font-weight:700">查看官方活动与领取步骤 ↗</a></article>
-<article class="guide"><h3>② 微信小程序 · 10 亿 Token</h3><p>另送 10 万张生图。仅小程序/云开发指定场景，礼包 6 个月有效，报名截至 2026-12-31。</p><a href="#wechat-cloudbase" style="color:var(--blue);font-weight:700">查看申请条件 ↗</a></article>
-<article class="guide"><h3>③ 华为云码道 · 新人 4,000 积分</h3><p>个人体验版 0 元，每月 500 套餐积分。限码道代码智能体产品，不是开放 API Token。</p><a href="https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html" style="color:var(--blue);font-weight:700">核对官方积分政策 ↗</a></article>
-<article class="guide"><h3>④ Fireworks · 模型训练限免</h3><p>Muse Glimmer 30B 的 SFT/DPO/RL 训练限免到 2026-11-30；推理及评估依然单独计费。</p><a href="https://fireworks.ai/blog/train-muse-glimmer-for-free" style="color:var(--blue);font-weight:700">查看官方活动 ↗</a></article>
-</div><p class="note">以上均是公开政策核对，不等于已在你的账号完成领取。活动结束后请以官方页面为准。 <a href="guides/november-2026-free-offers.html" style="color:var(--blue);font-weight:700">查看完整核查与避坑指南 →</a></p></section>
-
-<section class="section wrap" id="video-generation"><div class="section-head"><div><h2>🎬 AI 视频生成免费额度</h2><p>独立区分免费 API、每日积分、每月视频和申请制 Credits。2026-11-29 核对官方公开规则。</p></div></div>
-<div class="guides">
-<article class="guide"><h3>① 智谱 CogVideoX-Flash</h3><p>官方免费的视频生成 API，支持文本和图像输入；先确认当前模型可用及速率限制。</p><a href="guides/video-generation-free.html#zhipu-cogvideox-flash" style="color:var(--blue);font-weight:700">查看 API 接入 ↗</a></article>
-<article class="guide"><h3>② 阿里云 HappyHorse</h3><p>华北2（北京）文生、图生、参考生视频各有 10 秒免费额度，90 天有效。</p><a href="guides/video-generation-free.html#alibaba-happyhorse" style="color:var(--blue);font-weight:700">查看领取条件 ↗</a></article>
-<article class="guide"><h3>③ Runware Startup</h3><p>符合条件的团队可申请最高 $1,000 免费 Credits，无需预存款，额度需审核。</p><a href="guides/video-generation-free.html#runware-startup-credits" style="color:var(--blue);font-weight:700">查看申请要求 ↗</a></article>
-<article class="guide"><h3>④ 每日网页积分</h3><p>Google Flow、Dreamina、PixVerse：额度按地区、模型和生成参数变化。</p><a href="guides/video-generation-free.html#google-flow" style="color:var(--blue);font-weight:700">查看完整视频额度目录 ↗</a></article>
-</div><p class="note">视频 Credits 不是普通文本 Token，也不是跨平台通用货币。<a href="guides/video-generation-free.html" style="color:var(--blue);font-weight:700">打开完整领取指南</a> · <a href="data/video-generation.json" style="color:var(--blue)">JSON 数据</a></p></section>
-
-<section class="section wrap" id="resources"><div class="section-head"><div><h2>免费 AI API 资源</h2><p>先筛选，再看领取步骤。“官方已核对”仅确认公开政策，并非实测领取；Hugging Face 普通 Free 用户目前不赠送每月推理积分。</p></div><small class="note" id="result-count" aria-live="polite"></small></div>
-<div class="controls"><label><span class="sr-only" style="position:absolute;left:-9999px">搜索资源</span><input id="search" type="search" placeholder="搜索：Gemini、DeepSeek、免费 API、语音……" aria-label="搜索平台与关键词"></label>
-<select id="region" aria-label="按平台地区筛选"><option value="all">全部地区</option><option value="国内">国内</option><option value="海外">海外</option><option value="聚合">API 聚合</option><option value="云服务">云服务</option></select>
-<select id="status" aria-label="按资源类型筛选"><option value="all">全部类型</option><option value="free">官方免费层</option><option value="trial">试用 / 体验金</option><option value="mixed">部分模型免费</option><option value="paid">暂无免费积分</option><option value="check">需账号核验</option></select></div>
-<div class="filterchips" role="group" aria-label="快速筛选"><button class="chip" data-fast="all" aria-pressed="true">全部资源</button><button class="chip" data-fast="free" aria-pressed="false">可用免费层</button><button class="chip" data-fast="国内" aria-pressed="false">国内平台</button><button class="chip" data-fast="check" aria-pressed="false">待核验</button><button class="chip" data-fast="paid" aria-pressed="false">已取消免费</button></div>
-<div class="grid" id="card-list">
+</head>
+<body>
+<a href="#resources" class="skip"><span data-en="Skip to filters">跳转到筛选</span></a>
+<header class="wrap"><a class="brand" href="#top"><i aria-hidden="true">/</i> FreeToken</a><a href="#ai-benefits"><span data-en="Benefits">会员权益</span></a><a href="#video-generation"><span data-en="Video">视频额度</span></a><a href="#start"><span data-en="Guides">上手指南</span></a><a href="ecosystem.html"><span data-en="Ecosystem (ZH)">生态目录</span></a><button type="button" class="language" id="language" aria-label="EN · Switch to English" lang="en">EN</button></header>
+<main class="wrap" id="top">
+<section id="resources"><div class="hero">
+<div><h1><span data-en="AI API">免费 AI API</span> <em><span data-en="free tiers">额度查询</span></em></h1>
+<p><span data-en="Check limits by model and region. Eligibility depends on your account.">按模型和地区查额度。公开政策不代表你的账号已获批。</span></p></div>
+<div class="meter"><div aria-hidden="true"><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i></div>
+<span data-en="11 policies reviewed · 7 to check">11 项已核对公开政策 · 7 项待核验</span></div></div>
+<div class="controls"><label><svg aria-hidden="true" width="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg>
+<input id="search" type="search" aria-label="搜索模型或平台" data-label="Find a model or provider" placeholder="模型或平台，如 Gemini" data-placeholder="Model or provider…"><kbd>/</kbd></label>
+<select id="region" aria-label="地区" data-label="Region"><option value="all" data-en="All regions">全部地区</option><option value="国内" data-en="China">国内</option><option value="海外" data-en="International">海外</option><option value="聚合" data-en="Aggregator">聚合</option><option value="云服务" data-en="Cloud">云服务</option></select>
+<select id="status" aria-label="额度类型" data-label="Allowance type"><option value="all" data-en="All types">全部类型</option><option value="free" data-en="Free tier">免费层</option><option value="trial" data-en="Trial or offer">试用 / 活动</option><option value="paid" data-en="No free credits">无免费积分</option><option value="check" data-en="Check account">待核验</option><option value="mixed" data-en="Select models">部分模型免费</option></select></div>
+<div class="fast"><button data-fast="all" aria-pressed="true"><span data-en="All">全部资源</span></button><button data-fast="free"><span data-en="Free tiers">免费层</span></button><button data-fast="国内"><span data-en="China">国内平台</span></button><button data-fast="check"><span data-en="Unconfirmed">待核验</span></button><button data-fast="paid"><span data-en="No credits">无免费积分</span></button>
+<a href="#offers"><span data-en="Past offers">活动存档</span> ↓</a></div>
+<div class="line"><h2><span data-en="Providers">平台目录</span></h2><span id="result-count" role="status"></span><button id="clear"><span data-en="Reset">重置</span></button><button class="share" type="button" data-copy="link"><span data-en="Copy link">复制链接</span></button></div>
+<div id="card-list">
 <!-- FREETOKEN_CARDS_START -->
-<article class="resource" id="qiniu-conatus" data-keywords="七牛云 conatus 限时免费 api 七牛云 qiniu conatus 1亿 token 免费api 限时 2026 11月 1m 官方限时 api 福利；0 元实名即可参与基础档，只支持 qiniu/conatus-free 模型。 qiniu/conatus-free" data-kind="trial" data-region="国内" aria-labelledby="title-qiniu-conatus">
-<div class="resource-top"><span class="service-mark">七</span><span class="type good">官方活动 · 2026-11-18 核对</span></div>
-<h3 id="title-qiniu-conatus">七牛云 Conatus 限时免费 API</h3><p class="blurb">官方限时 API 福利；0 元实名即可参与基础档，只支持 qiniu/conatus-free 模型。</p>
-<div class="meta"><span>国内</span><span>官方限时 API</span><span>qiniu/conatus-free</span><span>截止 2026-11-30</span></div>
-<div class="quota">实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>打开七牛云官方活动页 → 登录并完成实名认证 → 在控制台创建 API Key → 选择 qiniu/conatus-free → 检查每日免费额度。</p><p><strong>限制：</strong>基础档不需要充值；免费额度每天北京时间 00:00 重置、不结转；用尽直接拒绝调用，不自动扣余额；不提供生产 SLA。充值升级额度属于付费条件，不是无门槛免费。</p><p><strong>证据：</strong>2026-11-18 已核对官方公开活动政策（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://www.qiniu.com/ai/model/qiniu/conatus-free" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://www.qiniu.com/ai/free-models/conatus-2026" target="_blank" rel="noopener noreferrer">查看官方活动规则 ↗</a></div></article>
-<article class="resource" id="wechat-cloudbase" data-keywords="微信小程序成长计划 / cloudbase 腾讯 微信小程序成长计划 cloudbase 10亿 token 10万张图 免费 云开发 有效期6个月 只适用于微信小程序和云开发服务端指定模型，不能当作通用 openai api 免费额度。 " data-kind="trial" data-region="云服务" aria-labelledby="title-wechat-cloudbase">
-<div class="resource-top"><span class="service-mark">微</span><span class="type good">官方活动 · 2026-11-18 核对</span></div>
-<h3 id="title-wechat-cloudbase">微信小程序成长计划 / CloudBase</h3><p class="blurb">只适用于微信小程序和云开发服务端指定模型，不能当作通用 OpenAI API 免费额度。</p>
-<div class="meta"><span>云服务</span><span>仅小程序和云开发</span><span>报名至 2026-12-31</span></div>
-<div class="quota">符合报名条件的小程序可申领 10 亿 Token + 10 万张生图资源包，领取后 6 个月有效；二期报名截至 2026-12-31。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>准备并实名认证小程序 → 微信公众平台「行业能力 / 小程序成长计划」报名 → 关联云开发环境 → 在支持的调用场景使用赠送资源包。</p><p><strong>限制：</strong>按小程序主体/环境及活动资格审核；赠额仅在小程序、云开发服务端与控制台等允许范围抵扣；普通外部服务端调用不可默认抵扣；模型支持与下线日以 CloudBase 文档为准。</p><p><strong>证据：</strong>2026-11-18 已核对官方公开活动政策（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://mp.weixin.qq.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://docs.cloudbase.net/ai/ai-inspire-plan" target="_blank" rel="noopener noreferrer">查看官方活动规则 ↗</a></div></article>
-<article class="resource" id="gemini" data-keywords="google gemini api gemini google ai studio 2.5 flash 免费 token 多模态 api 适合入门的官方免费 ai api；不是全部 gemini 型号都免费。 gemini-2.5-flash-lite" data-kind="free" data-region="海外" aria-labelledby="title-gemini">
-<div class="resource-top"><span class="service-mark">G</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-gemini">Google Gemini API</h3><p class="blurb">适合入门的官方免费 AI API；不是全部 Gemini 型号都免费。</p>
-<div class="meta"><span>海外</span><span>官方免费层</span><span>gemini-2.5-flash-lite</span></div>
-<div class="quota">Gemini 2.5 Flash / Flash-Lite 等部分模型有免费输入输出 Token；实时 RPM/TPM/RPD 按项目和模型显示。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>登录 AI Studio，查看当前模型价格和 Rate Limits，创建 API Key 后小量测试。</p><p><strong>限制：</strong>免费层部分内容可用于产品改进；可用地区、模型、项目限制不同。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="openrouter" data-keywords="openrouter 免费模型 openrouter 免费 free llm api openai compatible 统一 api 接口，筛选带 :free 的模型；失败请求也可能计入日限额。 " data-kind="free" data-region="聚合" aria-labelledby="title-openrouter">
-<div class="resource-top"><span class="service-mark">O</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-openrouter">OpenRouter 免费模型</h3><p class="blurb">统一 API 接口，筛选带 :free 的模型；失败请求也可能计入日限额。</p>
-<div class="meta"><span>聚合</span><span>官方免费层</span></div>
-<div class="quota">免费模型 20 RPM、50 请求/日；账户累计购买至少 $10 额度后上限可至 1,000 请求/日。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>注册并创建 Key → 在模型目录选 :free 型号 → 用当前模型 ID 发请求。</p><p><strong>限制：</strong>免费模型供应与稳定性变化；负余额可能导致免费模型无法访问。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="groq" data-keywords="groqcloud 免费计划 groq api 免费 gpt oss 20b whisper 限速 适合低延迟文本推理及部分语音任务，限额按模型区别。 openai/gpt-oss-20b" data-kind="free" data-region="海外" aria-labelledby="title-groq">
-<div class="resource-top"><span class="service-mark">G</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-groq">GroqCloud 免费计划</h3><p class="blurb">适合低延迟文本推理及部分语音任务，限额按模型区别。</p>
-<div class="meta"><span>海外</span><span>官方免费层</span><span>openai/gpt-oss-20b</span></div>
-<div class="quota">openai/gpt-oss-20b：30 RPM、1,000 RPD、8,000 TPM（官方 Free Plan 示例）。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>注册 Groq Console → 创建 Key → 查账号 Limits → 选正在提供的模型。</p><p><strong>限制：</strong>RPM、RPD、TPM、TPD 分别限制；不要把示例限额理解成所有型号。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://console.groq.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="cloudflare" data-keywords="cloudflare workers ai cloudflare workers ai 免费 neurons tokens 适合边缘部署、embedding 和部分推理场景。 " data-kind="free" data-region="云服务" aria-labelledby="title-cloudflare">
-<div class="resource-top"><span class="service-mark">C</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-cloudflare">Cloudflare Workers AI</h3><p class="blurb">适合边缘部署、Embedding 和部分推理场景。</p>
-<div class="meta"><span>云服务</span><span>官方免费层</span></div>
-<div class="quota">每天免费 10,000 Neurons；不是每天 10,000 次请求。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>开通 Workers → 进入 Workers AI → 看所选模型价格和 Neurons 消耗 → 监控用量。</p><p><strong>限制：</strong>部分模型要求付费方式；免费额度于 UTC 00:00 重置。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="siliconflow" data-keywords="硅基流动 siliconflow 硅基流动 免费 api embedding 中文 模型 国内可访问的模型 api 聚合平台，免费资格必须精确到模型。 tencent/hunyuan-mt-7b" data-kind="mixed" data-region="国内" aria-labelledby="title-siliconflow">
-<div class="resource-top"><span class="service-mark">硅</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-siliconflow">硅基流动 SiliconFlow</h3><p class="blurb">国内可访问的模型 API 聚合平台，免费资格必须精确到模型。</p>
-<div class="meta"><span>国内</span><span>部分模型免费</span><span>tencent/Hunyuan-MT-7B</span></div>
-<div class="quota">公开价格页：tencent/Hunyuan-MT-7B、BAAI/bge-m3 等指定模型标记“免费”。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>登录硅基流动 → 查看具体模型 ID 的实时价格 → 创建 Key → 测试账单。</p><p><strong>限制：</strong>其他 DeepSeek、Qwen、GLM 模型可能收费；同名 Pro 版本也可能收费。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://cloud.siliconflow.cn/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://siliconflow.cn/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="qwen" data-keywords="阿里云百炼 / qwen 通义千问 qwen 百炼 免费 api 新人 90天 100万 token 已由官方确认新人额度规则，适合中文大模型体验。 qwen-max" data-kind="trial" data-region="国内" aria-labelledby="title-qwen">
-<div class="resource-top"><span class="service-mark">阿</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-qwen">阿里云百炼 / Qwen</h3><p class="blurb">已由官方确认新人额度规则，适合中文大模型体验。</p>
-<div class="meta"><span>国内</span><span>试用 / 新人额度</span><span>qwen-max</span></div>
-<div class="quota">新人各模型通常赠送 100 万 Token，限华北2（北京）地域，通常 90 天有效；以模型详情为准。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>首次开通北京地域百炼 → 查看免费额度 → 对已实名账号开启“免费额度用完即停” → 取 Key 测试。</p><p><strong>限制：</strong>实名用户默认可能在额度用完后转按量收费；Batch 等不在免费额度范围。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://bailian.console.aliyun.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="cohere" data-keywords="cohere evaluation api cohere trial eval rerank embedding 免费 适合 chat、embedding、rerank 的开发与功能评估。 " data-kind="trial" data-region="海外" aria-labelledby="title-cohere">
-<div class="resource-top"><span class="service-mark">C</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-cohere">Cohere Evaluation API</h3><p class="blurb">适合 Chat、Embedding、Rerank 的开发与功能评估。</p>
-<div class="meta"><span>海外</span><span>试用 / 新人额度</span></div>
-<div class="quota">Evaluation Key 免费测试；试用密钥每月合计限制 1,000 次 API 调用。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>创建 Cohere Evaluation Key → 选择端点 → 查端点/模型限速。</p><p><strong>限制：</strong>测试密钥不适合直接假定生产级可用；Rerank、Chat 速率不同。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://dashboard.cohere.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://docs.cohere.com/v2/docs/rate-limits" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="cerebras" data-keywords="cerebras inference cerebras 免费额度 $5 credits ai inference 高速推理的开发评估试用，属于有限期促销额度。 " data-kind="trial" data-region="海外" aria-labelledby="title-cerebras">
-<div class="resource-top"><span class="service-mark">C</span><span class="type good">已核对官方资料</span></div>
-<h3 id="title-cerebras">Cerebras Inference</h3><p class="blurb">高速推理的开发评估试用，属于有限期促销额度。</p>
-<div class="meta"><span>海外</span><span>试用 / 新人额度</span></div>
-<div class="quota">官方宣传：提供有效支付方式可得一次性 $5 试用金，激活后 30 天失效。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>注册 Cerebras Cloud → 确认账户符合推广条款及支付方式要求 → 监控余额。</p><p><strong>限制：</strong>付费方式必需；资格可能受地区和账号限制；不意味着永久免费。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://cloud.cerebras.ai/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://www.cerebras.ai/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="huggingface" data-keywords="hugging face inference providers hugging face 免费额度 取消 inference credits 2026 年免费政策已变，不应再宣传“free 用户每月送 $0.10”。 " data-kind="paid" data-region="海外" aria-labelledby="title-huggingface">
-<div class="resource-top"><span class="service-mark">H</span><span class="type pending">官方已核对 · 非免费</span></div>
-<h3 id="title-huggingface">Hugging Face Inference Providers</h3><p class="blurb">2026 年免费政策已变，不应再宣传“Free 用户每月送 $0.10”。</p>
-<div class="meta"><span>海外</span><span>无普适免费额度</span></div>
-<div class="quota">官网现行政策：普通 Free 用户每月赠送积分为 0；PRO 订阅包含每月 $2 计算额度。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>查看 HF 账单说明；Free 用户需要购买计算额度才能走受支持的推理路由。</p><p><strong>限制：</strong>PRO 的 $2 不是“所有用户免费”；BYOK 费用由上游提供商单独计费。</p><p><strong>证据：</strong>2026-10-22 已核对公开官方资料（未经账号实测）</p></details>
-<div class="resource-actions"><a href="https://huggingface.co/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://huggingface.co/docs/inference-providers/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="deepseek" data-keywords="deepseek 官方 api deepseek api 免费 token 注册 免费网页版与开发者 api 属于不同服务。 " data-kind="check" data-region="国内" aria-labelledby="title-deepseek">
-<div class="resource-top"><span class="service-mark">D</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-deepseek">DeepSeek 官方 API</h3><p class="blurb">免费网页版与开发者 API 属于不同服务。</p>
-<div class="meta"><span>国内</span><span>待核验</span></div>
-<div class="quota">按模型价格表或实际账单计费；原“注册必送 500 万 Token”缺少持续适用的官方证据。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>开通 Platform → 查模型价格、余额、官方文档 → 设置费用预警。</p><p><strong>限制：</strong>暂不能把固定注册送额度写成现行承诺。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://platform.deepseek.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="zhipu" data-keywords="智谱 glm api glm 智谱 免费模型 api tokens glm 模型丰富，但网页版使用权不等于 api 额度。 " data-kind="check" data-region="国内" aria-labelledby="title-zhipu">
-<div class="resource-top"><span class="service-mark">智</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-zhipu">智谱 GLM API</h3><p class="blurb">GLM 模型丰富，但网页版使用权不等于 API 额度。</p>
-<div class="meta"><span>国内</span><span>待核验</span></div>
-<div class="quota">部分历史活动或免费模型可能存在，暂无可统一适用的实时赠额核验结论。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>登录开放平台 → 查看模型价格、账号资源包与有效期 → 测试。</p><p><strong>限制：</strong>具体模型、实名要求与限额需账号内核对。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://open.bigmodel.cn/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://open.bigmodel.cn/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="nvidia" data-keywords="nvidia build / nim nvidia h100 免费 api nim deepseek 模型试用与独立租用 h100 gpu 不是同一权益。 " data-kind="check" data-region="海外" aria-labelledby="title-nvidia">
-<div class="resource-top"><span class="service-mark">N</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-nvidia">NVIDIA Build / NIM</h3><p class="blurb">模型试用与独立租用 H100 GPU 不是同一权益。</p>
-<div class="meta"><span>海外</span><span>待核验</span></div>
-<div class="quota">可查看模型 API 试用；无法确认所有账号“免费一年、每天 5 万次”。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>在 NVIDIA Build 选模型 → 核对申请条件、地区和剩余额度。</p><p><strong>限制：</strong>不能宣称永久免费硬件算力或固定 12 个月 API。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="openai" data-keywords="openai api openai chatgpt 免费 api gpt token chatgpt 的免费消息不等于 platform 开发接口免费额度。 " data-kind="check" data-region="海外" aria-labelledby="title-openai">
-<div class="resource-top"><span class="service-mark">O</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-openai">OpenAI API</h3><p class="blurb">ChatGPT 的免费消息不等于 Platform 开发接口免费额度。</p>
-<div class="meta"><span>海外</span><span>待核验</span></div>
-<div class="quota">API 按独立计费账户管理；不保证所有新账号注册送 $5。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>登录 Platform → 先查 Billing/Usage → 设置预算 → 创建 API Key。</p><p><strong>限制：</strong>公开分享 Key 会造成账单风险；活动资格只以账户实际权益为准。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="mistral" data-keywords="mistral api mistral free api trial 适合欧洲系模型和多语言应用；不能把全部模型标成免费。 " data-kind="check" data-region="海外" aria-labelledby="title-mistral">
-<div class="resource-top"><span class="service-mark">M</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-mistral">Mistral API</h3><p class="blurb">适合欧洲系模型和多语言应用；不能把全部模型标成免费。</p>
-<div class="meta"><span>海外</span><span>待核验</span></div>
-<div class="quota">官方有按模型的公开定价；免费试用资格请以当前账号 Console 为准。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>进入 Mistral Console → 查模型定价 → 检查试用计划 → 申请 Key。</p><p><strong>限制：</strong>企业生产与实验权益可能不同。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://console.mistral.ai/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://docs.mistral.ai/inference/pricing" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="moonshot" data-keywords="kimi / moonshot api kimi moonshot 免费 api token kimi 开放平台提供大模型推理与其他工具能力。 " data-kind="check" data-region="国内" aria-labelledby="title-moonshot">
-<div class="resource-top"><span class="service-mark">K</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-moonshot">Kimi / Moonshot API</h3><p class="blurb">Kimi 开放平台提供大模型推理与其他工具能力。</p>
-<div class="meta"><span>国内</span><span>待核验</span></div>
-<div class="quota">官方价格随模型更新；旧“注册送 15 元”尚未找到可长期适用的公开说明。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>进入 Kimi 平台 → 查看计费、活动及控制台账户赠金。</p><p><strong>限制：</strong>Kimi 网页聊天套餐不等于开放平台赠额。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://platform.kimi.com/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://platform.kimi.com/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
-<article class="resource" id="xai" data-keywords="xai grok api grok xai 免费 api credits grok api 与 x 会员订阅分开计费。 " data-kind="check" data-region="海外" aria-labelledby="title-xai">
-<div class="resource-top"><span class="service-mark">x</span><span class="type pending">需核对账号额度</span></div>
-<h3 id="title-xai">xAI Grok API</h3><p class="blurb">Grok API 与 X 会员订阅分开计费。</p>
-<div class="meta"><span>海外</span><span>待核验</span></div>
-<div class="quota">账户赠金和活动资格需以当前官方 Console 为准。</div><details><summary>领取方法、限制与来源</summary><p><strong>步骤：</strong>注册 xAI Console → 查看计费和型号 → 创建受控 API Key。</p><p><strong>限制：</strong>X Premium / Grok 订阅不代表自动获得开发者 API 免费调用。</p><p><strong>证据：</strong>未能确认现行固定免费资格；需要登录官方控制台核实</p></details>
-<div class="resource-actions"><a href="https://console.x.ai/" target="_blank" rel="noopener noreferrer">进入官方平台 ↗</a><a href="https://docs.x.ai/" target="_blank" rel="noopener noreferrer">查看官方资料 ↗</a></div></article>
+<article class="resource" id="qiniu-conatus" data-kind="trial" data-region="国内" data-keywords="七牛云 Qiniu Conatus 1亿 token 免费API 限时 2026 11月 1M qiniu/conatus-free 官方限时 API 福利；0 元实名即可参与基础档，只支持 qiniu/conatus-free 模型。" data-until="2026-11-30">
+ <div class="identity"><div class="tags"><b><span data-en="Ended">已结束</span></b> <span data-en="China">国内</span></div><h3><span data-en="Qiniu Conatus">七牛云 Conatus 限时免费 API</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-11-18</small></div>
+ <div class="terms"><p class="quota"><span data-en="Ended 30 Nov 2026. Verified accounts had 100M tokens per day, or 1B after a qualifying top-up above ¥100.">实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">官方限时 API 福利；0 元实名即可参与基础档，只支持 qiniu/conatus-free 模型。</p><p><span data-en="This event covered qiniu/conatus-free only. Check the official event page before testing. Daily credits did not roll over.">打开七牛云官方活动页 → 登录并完成实名认证 → 在控制台创建 API Key → 选择 qiniu/conatus-free → 检查每日免费额度。</span></p><p lang="zh-CN">基础档不需要充值；免费额度每天北京时间 00:00 重置、不结转；用尽直接拒绝调用，不自动扣余额；不提供生产 SLA。充值升级额度属于付费条件，不是无门槛免费。</p></details></div>
+ <div class="dest"><a href="https://www.qiniu.com/ai/model/qiniu/conatus-free" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://www.qiniu.com/ai/free-models/conatus-2026" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="wechat-cloudbase" data-kind="trial" data-region="云服务" data-keywords="腾讯 微信小程序成长计划 CloudBase 10亿 Token 10万张图 免费 云开发 有效期6个月  只适用于微信小程序和云开发服务端指定模型，不能当作通用 OpenAI API 免费额度。" data-until="2026-12-31">
+ <div class="identity"><div class="tags"><b><span data-en="Trial or offer">试用 / 活动</span></b> <span data-en="Cloud">云服务</span></div><h3><span data-en="WeChat Mini Programs / CloudBase">微信小程序成长计划 / CloudBase</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-11-18</small></div>
+ <div class="terms"><p class="quota"><span data-en="Eligible mini programs could apply for 1B tokens and 100,000 images for six months. Phase 2 closes 31 Dec 2026.">符合报名条件的小程序可申领 10 亿 Token + 10 万张生图资源包，领取后 6 个月有效；二期报名截至 2026-12-31。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">只适用于微信小程序和云开发服务端指定模型，不能当作通用 OpenAI API 免费额度。</p><p><span data-en="Verify your mini program, apply through the growth plan and link your cloud environment. Check which models and server-side calls qualify.">准备并实名认证小程序 → 微信公众平台「行业能力 / 小程序成长计划」报名 → 关联云开发环境 → 在支持的调用场景使用赠送资源包。</span></p><p lang="zh-CN">按小程序主体/环境及活动资格审核；赠额仅在小程序、云开发服务端与控制台等允许范围抵扣；普通外部服务端调用不可默认抵扣；模型支持与下线日以 CloudBase 文档为准。</p></details></div>
+ <div class="dest"><a href="https://mp.weixin.qq.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://docs.cloudbase.net/ai/ai-inspire-plan" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="gemini" data-kind="free" data-region="海外" data-keywords="Gemini Google AI Studio 2.5 Flash 免费 token 多模态 API gemini-2.5-flash-lite 适合入门的官方免费 AI API；不是全部 Gemini 型号都免费。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Free tier">免费层</span></b> <span data-en="International">海外</span></div><h3><span data-en="Google Gemini API">Google Gemini API</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Select models including Gemini 2.5 Flash and Flash-Lite have free inputs and outputs. Limits vary by project.">Gemini 2.5 Flash / Flash-Lite 等部分模型有免费输入输出 Token；实时 RPM/TPM/RPD 按项目和模型显示。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">适合入门的官方免费 AI API；不是全部 Gemini 型号都免费。</p><p><span data-en="Check pricing and rate limits in AI Studio before a small test. Availability varies by region. Free-tier content may be used for product improvement.">登录 AI Studio，查看当前模型价格和 Rate Limits，创建 API Key 后小量测试。</span></p><p lang="zh-CN">免费层部分内容可用于产品改进；可用地区、模型、项目限制不同。</p></details></div>
+ <div class="dest"><a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="openrouter" data-kind="free" data-region="聚合" data-keywords="OpenRouter 免费 free LLM API OpenAI compatible  统一 API 接口，筛选带 :free 的模型；失败请求也可能计入日限额。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Free tier">免费层</span></b> <span data-en="Aggregator">聚合</span></div><h3><span data-en="OpenRouter free models">OpenRouter 免费模型</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="20 requests per minute and 50 a day. Accounts with at least $10 in credit purchases may get up to 1,000 a day.">免费模型 20 RPM、50 请求/日；账户累计购买至少 $10 额度后上限可至 1,000 请求/日。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">统一 API 接口，筛选带 :free 的模型；失败请求也可能计入日限额。</p><p><span data-en="Use the current model ID ending in :free. Failed requests may count. A negative balance can block access.">注册并创建 Key → 在模型目录选 :free 型号 → 用当前模型 ID 发请求。</span></p><p lang="zh-CN">免费模型供应与稳定性变化；负余额可能导致免费模型无法访问。</p></details></div>
+ <div class="dest"><a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="groq" data-kind="free" data-region="海外" data-keywords="Groq API 免费 gpt oss 20b whisper 限速 openai/gpt-oss-20b 适合低延迟文本推理及部分语音任务，限额按模型区别。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Free tier">免费层</span></b> <span data-en="International">海外</span></div><h3><span data-en="GroqCloud Free Plan">GroqCloud 免费计划</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Example for openai/gpt-oss-20b only — 30 RPM, 1,000 RPD and 8,000 TPM.">openai/gpt-oss-20b：30 RPM、1,000 RPD、8,000 TPM（官方 Free Plan 示例）。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">适合低延迟文本推理及部分语音任务，限额按模型区别。</p><p><span data-en="Create a key in Groq Console and check Limits by model. Daily and per-minute caps apply separately.">注册 Groq Console → 创建 Key → 查账号 Limits → 选正在提供的模型。</span></p><p lang="zh-CN">RPM、RPD、TPM、TPD 分别限制；不要把示例限额理解成所有型号。</p></details></div>
+ <div class="dest"><a href="https://console.groq.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="cloudflare" data-kind="free" data-region="云服务" data-keywords="Cloudflare Workers AI 免费 Neurons tokens  适合边缘部署、Embedding 和部分推理场景。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Free tier">免费层</span></b> <span data-en="Cloud">云服务</span></div><h3><span data-en="Cloudflare Workers AI">Cloudflare Workers AI</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="10,000 Neurons per day. One request can use multiple Neurons.">每天免费 10,000 Neurons；不是每天 10,000 次请求。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">适合边缘部署、Embedding 和部分推理场景。</p><p><span data-en="Check the model cost in Workers AI and monitor usage. The allowance resets at midnight UTC. Some models require billing.">开通 Workers → 进入 Workers AI → 看所选模型价格和 Neurons 消耗 → 监控用量。</span></p><p lang="zh-CN">部分模型要求付费方式；免费额度于 UTC 00:00 重置。</p></details></div>
+ <div class="dest"><a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="siliconflow" data-kind="mixed" data-region="国内" data-keywords="硅基流动 免费 API embedding 中文 模型 tencent/Hunyuan-MT-7B 国内可访问的模型 API 聚合平台，免费资格必须精确到模型。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Select models">部分模型免费</span></b> <span data-en="China">国内</span></div><h3><span data-en="SiliconFlow">硅基流动 SiliconFlow</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Select models such as tencent/Hunyuan-MT-7B and BAAI/bge-m3 are listed as free.">公开价格页：tencent/Hunyuan-MT-7B、BAAI/bge-m3 等指定模型标记“免费”。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">国内可访问的模型 API 聚合平台，免费资格必须精确到模型。</p><p><span data-en="Check the current price for the exact model ID, test and review the bill. Pro variants may be paid.">登录硅基流动 → 查看具体模型 ID 的实时价格 → 创建 Key → 测试账单。</span></p><p lang="zh-CN">其他 DeepSeek、Qwen、GLM 模型可能收费；同名 Pro 版本也可能收费。</p></details></div>
+ <div class="dest"><a href="https://cloud.siliconflow.cn/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://siliconflow.cn/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="qwen" data-kind="trial" data-region="国内" data-keywords="通义千问 Qwen 百炼 免费 API 新人 90天 100万 token qwen-max 已由官方确认新人额度规则，适合中文大模型体验。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Trial or offer">试用 / 活动</span></b> <span data-en="China">国内</span></div><h3><span data-en="Alibaba Cloud / Qwen">阿里云百炼 / Qwen</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Typically 1M tokens per eligible model for new users in Beijing, valid for 90 days. Check the specific model.">新人各模型通常赠送 100 万 Token，限华北2（北京）地域，通常 90 天有效；以模型详情为准。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">已由官方确认新人额度规则，适合中文大模型体验。</p><p><span data-en="Select Beijing and check the allowance. Enable the stop option to avoid usage charges after exhaustion. Batch requests may be excluded.">首次开通北京地域百炼 → 查看免费额度 → 对已实名账号开启“免费额度用完即停” → 取 Key 测试。</span></p><p lang="zh-CN">实名用户默认可能在额度用完后转按量收费；Batch 等不在免费额度范围。</p></details></div>
+ <div class="dest"><a href="https://bailian.console.aliyun.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="cohere" data-kind="trial" data-region="海外" data-keywords="Cohere Trial Eval Rerank embedding 免费  适合 Chat、Embedding、Rerank 的开发与功能评估。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Trial or offer">试用 / 活动</span></b> <span data-en="International">海外</span></div><h3><span data-en="Cohere Evaluation API">Cohere Evaluation API</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Evaluation keys share a monthly limit of 1,000 calls.">Evaluation Key 免费测试；试用密钥每月合计限制 1,000 次 API 调用。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">适合 Chat、Embedding、Rerank 的开发与功能评估。</p><p><span data-en="Create an evaluation key and check each endpoint. Chat and Rerank limits differ. Test access may be unsuitable for production.">创建 Cohere Evaluation Key → 选择端点 → 查端点/模型限速。</span></p><p lang="zh-CN">测试密钥不适合直接假定生产级可用；Rerank、Chat 速率不同。</p></details></div>
+ <div class="dest"><a href="https://dashboard.cohere.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://docs.cohere.com/v2/docs/rate-limits" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="cerebras" data-kind="trial" data-region="海外" data-keywords="Cerebras 免费额度 $5 credits AI inference  高速推理的开发评估试用，属于有限期促销额度。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Trial or offer">试用 / 活动</span></b> <span data-en="International">海外</span></div><h3><span data-en="Cerebras Inference">Cerebras Inference</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="One-time $5 trial with a valid payment method. Expires after 30 days.">官方宣传：提供有效支付方式可得一次性 $5 试用金，激活后 30 天失效。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">高速推理的开发评估试用，属于有限期促销额度。</p><p><span data-en="Check account and regional eligibility in Cerebras Cloud and monitor the balance. A payment method is required.">注册 Cerebras Cloud → 确认账户符合推广条款及支付方式要求 → 监控余额。</span></p><p lang="zh-CN">付费方式必需；资格可能受地区和账号限制；不意味着永久免费。</p></details></div>
+ <div class="dest"><a href="https://cloud.cerebras.ai/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://www.cerebras.ai/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="huggingface" data-kind="paid" data-region="海外" data-keywords="Hugging Face 免费额度 取消 inference credits  2026 年免费政策已变，不应再宣传“Free 用户每月送 $0.10”。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="No free credits">无免费积分</span></b> <span data-en="International">海外</span></div><h3><span data-en="Hugging Face Inference Providers">Hugging Face Inference Providers</span></h3>
+ <small><span data-en="Reviewed">政策核对</span> 2026-10-22</small></div>
+ <div class="terms"><p class="quota"><span data-en="Free accounts receive 0 monthly credits. PRO includes $2 a month.">官网现行政策：普通 Free 用户每月赠送积分为 0；PRO 订阅包含每月 $2 计算额度。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">2026 年免费政策已变，不应再宣传“Free 用户每月送 $0.10”。</p><p><span data-en="Check the billing guide. Free accounts need purchased credits for supported routes. Bring-your-own-key requests are billed by the provider.">查看 HF 账单说明；Free 用户需要购买计算额度才能走受支持的推理路由。</span></p><p lang="zh-CN">PRO 的 $2 不是“所有用户免费”；BYOK 费用由上游提供商单独计费。</p></details></div>
+ <div class="dest"><a href="https://huggingface.co/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://huggingface.co/docs/inference-providers/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="deepseek" data-kind="check" data-region="国内" data-keywords="DeepSeek API 免费 token 注册  免费网页版与开发者 API 属于不同服务。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="China">国内</span></div><h3><span data-en="DeepSeek API">DeepSeek 官方 API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Model pricing applies. A continuing 5M-token signup bonus is unconfirmed.">按模型价格表或实际账单计费；原“注册必送 500 万 Token”缺少持续适用的官方证据。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">免费网页版与开发者 API 属于不同服务。</p><p><span data-en="Check the price and remaining balance on Platform. Set spending alerts before calling a model.">开通 Platform → 查模型价格、余额、官方文档 → 设置费用预警。</span></p><p lang="zh-CN">暂不能把固定注册送额度写成现行承诺。</p></details></div>
+ <div class="dest"><a href="https://platform.deepseek.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="zhipu" data-kind="check" data-region="国内" data-keywords="GLM 智谱 免费模型 api tokens  GLM 模型丰富，但网页版使用权不等于 API 额度。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="China">国内</span></div><h3><span data-en="Zhipu GLM API">智谱 GLM API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Past offers do not establish a current allowance for all users.">部分历史活动或免费模型可能存在，暂无可统一适用的实时赠额核验结论。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">GLM 模型丰富，但网页版使用权不等于 API 额度。</p><p><span data-en="Check specific models, credit expiry and verification requirements on the platform.">登录开放平台 → 查看模型价格、账号资源包与有效期 → 测试。</span></p><p lang="zh-CN">具体模型、实名要求与限额需账号内核对。</p></details></div>
+ <div class="dest"><a href="https://open.bigmodel.cn/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://open.bigmodel.cn/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="nvidia" data-kind="check" data-region="海外" data-keywords="NVIDIA H100 免费 API NIM DeepSeek  模型试用与独立租用 H100 GPU 不是同一权益。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="International">海外</span></div><h3><span data-en="NVIDIA Build / NIM">NVIDIA Build / NIM</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Model trials may be available. No universal one-year or 50,000 daily request offer is confirmed.">可查看模型 API 试用；无法确认所有账号“免费一年、每天 5 万次”。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">模型试用与独立租用 H100 GPU 不是同一权益。</p><p><span data-en="Choose a model on Build and check regional terms, application rules and balance.">在 NVIDIA Build 选模型 → 核对申请条件、地区和剩余额度。</span></p><p lang="zh-CN">不能宣称永久免费硬件算力或固定 12 个月 API。</p></details></div>
+ <div class="dest"><a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="openai" data-kind="check" data-region="海外" data-keywords="OpenAI ChatGPT 免费 API GPT token  ChatGPT 的免费消息不等于 Platform 开发接口免费额度。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="International">海外</span></div><h3><span data-en="OpenAI API">OpenAI API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Billed separately. A $5 signup credit is not guaranteed.">API 按独立计费账户管理；不保证所有新账号注册送 $5。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">ChatGPT 的免费消息不等于 Platform 开发接口免费额度。</p><p><span data-en="Check Billing and Usage on Platform and set a budget before creating a key. Keep keys private.">登录 Platform → 先查 Billing/Usage → 设置预算 → 创建 API Key。</span></p><p lang="zh-CN">公开分享 Key 会造成账单风险；活动资格只以账户实际权益为准。</p></details></div>
+ <div class="dest"><a href="https://platform.openai.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://platform.openai.com/docs/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="mistral" data-kind="check" data-region="海外" data-keywords="Mistral free API trial  适合欧洲系模型和多语言应用；不能把全部模型标成免费。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="International">海外</span></div><h3><span data-en="Mistral API">Mistral API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Model prices are published. Check trial eligibility in your account.">官方有按模型的公开定价；免费试用资格请以当前账号 Console 为准。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">适合欧洲系模型和多语言应用；不能把全部模型标成免费。</p><p><span data-en="Check pricing and the trial plan in Console before requesting a key. Production access can differ.">进入 Mistral Console → 查模型定价 → 检查试用计划 → 申请 Key。</span></p><p lang="zh-CN">企业生产与实验权益可能不同。</p></details></div>
+ <div class="dest"><a href="https://console.mistral.ai/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://docs.mistral.ai/inference/pricing" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="moonshot" data-kind="check" data-region="国内" data-keywords="Kimi Moonshot 免费 API Token  Kimi 开放平台提供大模型推理与其他工具能力。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="China">国内</span></div><h3><span data-en="Kimi / Moonshot API">Kimi / Moonshot API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Check current model prices. A standing ¥15 signup credit is unconfirmed.">官方价格随模型更新；旧“注册送 15 元”尚未找到可长期适用的公开说明。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">Kimi 开放平台提供大模型推理与其他工具能力。</p><p><span data-en="Review offers and credit balances on Platform. Kimi chat plans and API credits are separate.">进入 Kimi 平台 → 查看计费、活动及控制台账户赠金。</span></p><p lang="zh-CN">Kimi 网页聊天套餐不等于开放平台赠额。</p></details></div>
+ <div class="dest"><a href="https://platform.kimi.com/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://platform.kimi.com/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
+<article class="resource" id="xai" data-kind="check" data-region="海外" data-keywords="Grok xAI 免费 API credits  Grok API 与 X 会员订阅分开计费。" data-until="">
+ <div class="identity"><div class="tags"><b><span data-en="Check account">待核验</span></b> <span data-en="International">海外</span></div><h3><span data-en="xAI Grok API">xAI Grok API</span></h3>
+ <small><span data-en="Sign-in required">需登录确认</span></small></div>
+ <div class="terms"><p class="quota"><span data-en="Credits and promotions depend on the account.">账户赠金和活动资格需以当前官方 Console 为准。</span></p>
+ <details><summary><span data-en="Steps and limits">步骤和限制</span></summary><p lang="zh-CN">Grok API 与 X 会员订阅分开计费。</p><p><span data-en="Review billing and models in xAI Console before creating a restricted key. X Premium does not imply free API calls.">注册 xAI Console → 查看计费和型号 → 创建受控 API Key。</span></p><p lang="zh-CN">X Premium / Grok 订阅不代表自动获得开发者 API 免费调用。</p></details></div>
+ <div class="dest"><a href="https://console.x.ai/" target="_blank" rel="noopener noreferrer"><span data-en="Platform">进入平台</span> ↗</a>
+ <a href="https://docs.x.ai/" target="_blank" rel="noopener noreferrer"><span data-en="Source">官方依据</span> ↗</a></div>
+</article>
 <!-- FREETOKEN_CARDS_END -->
-</div><p id="empty" class="empty" hidden>没有找到匹配资源，试试更短的关键词或清除筛选。</p>
+</div><p id="empty" role="status" hidden><span data-en="No matches. Reset filters and try a model name.">没有匹配项。重置筛选后，试试只输入模型名。</span></p>
 </section>
-<section class="section wrap" id="start"><div class="section-head"><div><h2>三步开始使用</h2><p>先走官方渠道，避免共享密钥、代充和未知反向代理。</p></div></div>
-<div class="guides"><article class="guide"><h3>01 · 获取官方 Key</h3><p>从资源卡片的「进入平台」注册。检查价格页、地区限制、账单要求后再创建密钥。</p></article>
-<article class="guide"><h3>02 · 确认模型和额度</h3><p>相同平台下，不同模型的免费资格可能不同。以账号实际控制台的 RPM、TPM、RPD 为准。</p></article>
-<article class="guide"><h3>03 · 安全试调用</h3><p>使用环境变量传递 Key；限制账单额度，遇到 429 应遵守 Retry-After。生产环境要有付费降级方案。</p></article></div>
-<div class="guides" style="margin-top:15px"><article class="guide"><h3>阿里云百炼新人领取教程</h3><p>北京地域、90 天有效、已实名建议开启用完即停。</p><a href="guides/qwen-free-api.html" style="color:var(--blue);font-weight:700">查看保姆级步骤 ↗</a></article><article class="guide"><h3>OpenRouter :free 调用教程</h3><p>账号免费请求次数、模型挑选及 429 的正确处理。</p><a href="guides/openrouter-free-api.html" style="color:var(--blue);font-weight:700">查看实用指南 ↗</a></article><article class="guide"><h3>Hugging Face 还免费吗？</h3><p>2026 新政策：Free 用户无每月 Inference 赠送积分。</p><a href="guides/huggingface-pricing.html" style="color:var(--blue);font-weight:700">查看最新说明 ↗</a></article></div>
-<h3 style="margin:32px 0 12px">OpenRouter 免费模型请求示例</h3>
-<pre><code>export OPENROUTER_API_KEY="你的密钥"
+<section id="ai-benefits"><h2><span data-en="Membership benefits">AI 会员权益</span></h2><p><span data-en="33 notes across six platforms covering API credits, GPUs, virtual desktops and points. Plan benefits require an eligible subscription.">6 个平台的 33 条权益与核查记录，含 API 赠金、GPU、云电脑和积分。会员附赠需要对应套餐。</span></p>
+<a href="guides/ai-benefits.html"><span data-en="Search benefits (Chinese records)">搜索权益</span> →</a> · <a href="data/ai-benefits.json">JSON<span data-en=" (Chinese)"></span></a></section>
+<section id="video-generation"><h2><span data-en="Video generation credits">AI 视频生成免费额度</span></h2>
+<p><span data-en="Reviewed 29 Nov 2026. These guides are in Chinese. Video seconds, daily points and developer credits vary by platform.">2026-11-29 核对，按平台区分视频时长、每日积分和开发者赠金。</span></p>
+<div class="guides">
+<a href="guides/video-generation-free.html#zhipu-cogvideox-flash">CogVideoX-Flash · <span data-en="Video API">视频接口</span> ↗</a>
+<a href="guides/video-generation-free.html#alibaba-happyhorse">HappyHorse · <span data-en="Beijing">北京地域</span> ↗</a>
+<a href="guides/video-generation-free.html#runware-startup-credits">Runware · <span data-en="Startup credits">创业团队申请</span> ↗</a>
+<a href="guides/video-generation-free.html#google-flow">Flow / Dreamina / PixVerse ↗</a></div>
+<a href="guides/video-generation-free.html"><span data-en="Browse video credits (Chinese)">查看视频目录</span> →</a> · <a href="data/video-generation.json">JSON<span data-en=" (Chinese)"></span></a></section>
+<section id="offers"><h2><span data-en="November 2026 archive">2026 年 11 月活动存档</span></h2>
+<p><span data-en="The Qiniu and Fireworks offers ended on 30 November. Check provider terms for other dates and conditions.">七牛云与 Fireworks 活动已于 11 月 30 日结束。其他资格和期限以官方说明为准。</span></p>
+<div class="guides"><a href="#qiniu-conatus"><span data-en="Qiniu · 100M tokens per day (ended)">七牛云 · 每日 1 亿 Token（已结束）</span></a>
+<a href="#wechat-cloudbase"><span data-en="WeChat Mini Programs · 1B tokens">微信小程序 · 10 亿 Token</span></a>
+<a href="https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"><span data-en="Huawei CodeArts · 4,000 welcome points">华为云码道 · 新人 4,000 积分</span> ↗</a>
+<a href="https://fireworks.ai/blog/train-muse-glimmer-for-free">Fireworks · <span data-en="Training offer (ended)">训练限免（已结束）</span> ↗</a></div>
+<a href="guides/november-2026-free-offers.html"><span data-en="November offer guide (Chinese)">查看 11 月活动指南</span> →</a></section>
+<section id="start"><h2><span data-en="Your first request">首次调用</span></h2>
+<p><span data-en="Check pricing, region, billing and model rate limits before creating a key. Set a budget, use environment variables and respect Retry-After on a 429 response.">先查官方价格、地区和账单要求，再创建密钥。核对模型的 RPM、TPM 和每日上限。用环境变量传入密钥，限制预算，遇到 429 请按 Retry-After 等待。</span></p>
+<div class="guides"><a href="guides/qwen-free-api.html"><span data-en="Qwen setup (Chinese)">百炼新人指南</span> ↗</a><a href="guides/openrouter-free-api.html">OpenRouter :free <span data-en="(Chinese) "></span>↗</a><a href="guides/huggingface-pricing.html">Hugging Face <span data-en="(Chinese) "></span>↗</a><a href="ecosystem.html"><span data-en="31 ecosystem resources (Chinese)">31 个扩展资源</span> ↗</a></div>
+<h3><span data-en="OpenRouter example">OpenRouter 请求示例</span></h3><pre tabindex="0" role="region" aria-label="OpenRouter 请求示例" data-label="OpenRouter request example"><code>export OPENROUTER_API_KEY="<span data-en="YOUR_API_KEY">你的密钥</span>"
 curl https://openrouter.ai/api/v1/chat/completions \
   -H "Authorization: Bearer $OPENROUTER_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"YOUR_CURRENT_FREE_MODEL_ID",
-       "messages":[{"role":"user","content":"你好"}]}'</code></pre>
-<p class="note">更多开源 AI 网关、云服务与数据 API 请看 <a href="ecosystem.html" style="color:#376cf6;font-weight:700">扩展生态目录 →</a>。第三方项目不等于官方免费权益。</p><p class="note">将 YOUR_CURRENT_FREE_MODEL_ID 替换为模型目录中实际带 :free 后缀的 ID；示例没有嵌入有效密钥。</p>
-</section>
-<section class="section wrap"><div class="section-head"><div><h2>常见问题</h2><p>避免对「免费」的常见误解。</p></div></div>
-<div class="faq">
-<details><summary>免费 ChatGPT 和免费 OpenAI API 是一回事吗？</summary><p>不是。网页版免费使用权通常不等于 API 调用额度；OpenAI API 应在独立的 Platform Billing 页面确认。</p></details>
-<details><summary>有免费 Key 就可以无限调用吗？</summary><p>不能。通常还有 RPM、TPM、RPD、按月体验金或模型并发限制，且随账户与模型变化。</p></details>
-<details><summary>为什么旧教程说注册送 500 万 Token？</summary><p>有些数字只针对历史活动或指定账号。没有现行官方来源的数字已经改为「待核验」，避免误导。</p></details>
-<details><summary>如何避免密钥泄露？</summary><p>密钥只放服务端环境变量，禁止写入前端 JS、GitHub 公共仓库、截图或聊天记录。泄露后立即撤销并轮换。</p></details>
-</div></section>
-<section class="section wrap"><div class="cta"><div><div class="eyebrow" style="color:#a9c1ff">ABOUT · AI 酋长 ANDY</div><h2>会找 API，也要会把 AI 用出结果。</h2><p>免费资源持续整理。AI 产品、求职咨询和 AI 应用落地可从官网了解。微信：<strong>AIPMAndy</strong>（备注 FreeToken）。</p></div><div><a class="btn" href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">访问 Andy 官网 ↗</a><button class="btn" id="copy-wechat" type="button" style="margin-left:8px;background:transparent;color:white;border:1px solid #68718b">复制微信号</button></div></div></section>
-</main>
-<footer><div class="wrap"><span>© 2026 FreeToken · Maintained by AI酋长Andy · <a href="https://github.com/AIPMAndy/FreeToken/blob/main/LICENSE">MIT License</a></span><span><a href="https://github.com/AIPMAndy/FreeToken/issues">纠错 / 提交资源 ↗</a> · <a href="https://metaver.vip/">官网</a> · 新增限时活动核验：2026-11-18（历史条目请看各卡片日期）</span></div></footer>
+       "messages":[{"role":"user","content":"<span data-en="Hello">你好</span>"}]}'</code></pre>
+<p><span data-en="Substitute a current model ID ending in :free. This site collects no keys.">换成当前带 :free 后缀的模型 ID。本站不收集密钥。</span></p>
+<h3><span data-en="FAQ">常见问题</span></h3>
+<details><summary><span data-en="Does free ChatGPT include API usage?">ChatGPT 免费版含 API 吗？</span></summary><span data-en="Check credits separately in Platform Billing.">请在开发者平台单独确认计费和赠金。</span></details>
+<details><summary><span data-en="Are free keys unlimited?">免费密钥可以无限用吗？</span></summary><span data-en="Limits depend on the model and account.">按账号和模型限制请求、并发或用量。</span></details>
+<details><summary><span data-en="Are old signup bonuses still valid?">旧教程中的注册赠金还在吗？</span></summary><span data-en="Check your balance for any remaining offers.">历史活动可能已结束，请核对账号余额。</span></details>
+<details><summary><span data-en="How do I protect my key?">如何保护密钥？</span></summary><span data-en="Keep keys out of front-end code, public repositories and screenshots. Revoke and rotate leaked keys.">避免写入前端、公开仓库或截图。泄露后立即撤销并更换。</span></details></section></main>
+<footer class="wrap">FreeToken · <a href="https://github.com/AIPMAndy/FreeToken/blob/main/LICENSE">MIT</a> · <a href="https://github.com/AIPMAndy/FreeToken/issues"><span data-en="Suggest a resource or correction">提交资源或纠错</span> ↗</a><div class="connect">
+  <div class="idline"><span data-en="WeChat">微信</span> <code id="wechat-id" dir="ltr">AIPMAndy</code> <button data-copy="wechat" type="button" id="copy-wechat"><span data-en="Copy WeChat ID">复制微信号</span></button></div>
+  <div class="out"><a href="https://x.com/AIPMAndy">X · @AIPMAndy ↗</a><a href="https://metaver.vip/"><span data-en="Andy’s website">Andy 个人官网</span> ↗</a><a href="https://www.a6no1.cn/"><span data-en="Company website">星觉科技 · 公司官网</span> ↗</a><a href="https://github.com/AIPMAndy/FreeToken">GitHub ↗</a></div>
+</div></footer>
+<div id="copy-status" role="status" aria-live="polite"></div>
 <script>
-(function(){
-const search=document.getElementById('search'),region=document.getElementById('region'),status=document.getElementById('status'),cards=[...document.querySelectorAll('.resource')],count=document.getElementById('result-count'),empty=document.getElementById('empty');
-function update(){const q=search.value.trim().toLocaleLowerCase(),r=region.value,s=status.value;let n=0;cards.forEach(c=>{const ok=(!q||c.dataset.keywords.includes(q))&&(r==='all'||c.dataset.region===r)&&(s==='all'||c.dataset.kind===s);c.hidden=!ok;if(ok)n++});count.textContent='显示 '+n+' / '+cards.length+' 项';empty.hidden=n!==0;document.querySelectorAll('[data-fast]').forEach(b=>{let f=b.dataset.fast;let active=f==='all'?r==='all'&&s==='all':f==='国内'?r==='国内':s===f&&r==='all';b.setAttribute('aria-pressed',active?'true':'false')})}
-search.addEventListener('input',update);region.addEventListener('change',update);status.addEventListener('change',update);
-document.querySelectorAll('[data-fast]').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.fast;region.value=f==='国内'?'国内':'all';status.value=f==='free'||f==='check'||f==='paid'?f:'all';update();search.focus()}));
-const copy=document.getElementById('copy-wechat');copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('AIPMAndy');copy.textContent='已复制 AIPMAndy'}catch(_){copy.textContent='微信：AIPMAndy'}});
-update();
+const locale = (() => {
+  const key = "FreeToken.language";
+  let en = !/^zh/i.test(navigator.languages?.[0] || navigator.language || 'zh');
+  try {
+    const stored = localStorage.getItem(key);
+    if (stored === 'zh' || stored === 'en') en = stored === 'en';
+  } catch {}
+  const switcher = document.getElementById('language');
+  const choose = (zh, english) => en ? english : zh;
+  const originals = new WeakMap();
+  // Index both languages before rendering so shared queries work in either locale.
+  document.querySelectorAll('.resource').forEach(card => {
+    const translations = [...card.querySelectorAll('[data-en]')].map(node=>node.dataset.en);
+    card.dataset.searchText = [card.id,card.dataset.keywords,card.textContent,...translations].join(' ').toLowerCase();
+  });
+  const hints = new Map(Array.from(document.querySelectorAll('[data-placeholder]'), node => [node,node.placeholder]));
+  function paint() {
+    document.documentElement.lang = choose('zh-CN','en');
+    switcher.textContent = choose('EN','中文');
+    switcher.lang = choose('en','zh-CN');
+    switcher.setAttribute('aria-label', choose('EN · Switch to English','中文 · 切换到中文'));
+    hints.forEach((hint,node)=>node.placeholder=choose(hint,node.dataset.placeholder));
+    document.querySelectorAll('[data-en], [data-label]').forEach(node => {
+      const attr = node.hasAttribute('data-en') ? 'textContent' :
+        'aria-label';
+      if (!originals.has(node)) originals.set(node, attr === 'textContent' ? node.textContent : node.getAttribute(attr));
+      const next = choose(originals.get(node), node.dataset.en ?? node.dataset.label);
+      if (attr === 'textContent') node.textContent = next;
+      else node.setAttribute(attr, next);
+    });
+    document.dispatchEvent(new Event('site-language'));
+  }
+  switcher.addEventListener('click', () => {
+    en = !en;
+    try { localStorage.setItem(key, choose('zh','en')); } catch {}
+    document.getElementById('copy-status').replaceChildren();
+    paint();
+  });
+  paint();
+  let timeout;
+  document.addEventListener('click', async event => {
+    const button = event.target.closest('[data-copy]');
+    if (!button) return;
+    const id = button.dataset.copy === 'wechat';
+    const text = id ? document.getElementById('wechat-id').textContent : location.href;
+    const status = document.getElementById('copy-status');
+    clearTimeout(timeout);
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = id ? choose('已复制微信号','WeChat ID copied') : choose('链接已复制','Link copied');
+      timeout = setTimeout(() => status.replaceChildren(), 2400);
+    } catch {
+      status.textContent = choose('复制失败，请手动复制','Select and copy manually');
+      const field = document.createElement('input');
+      field.readOnly = true;
+      field.value = text;
+      field.setAttribute('aria-label',status.textContent);
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.textContent = choose('关闭','Close');
+      close.onclick = () => { status.replaceChildren(); button.focus(); };
+      field.onkeydown = close.onkeydown = e => {
+        if (e.key === 'Escape') { e.preventDefault(); close.click(); }
+      };
+      status.append(field, close);
+      field.focus({preventScroll:true});
+      field.select();
+    }
+  });
+  return choose;
 })();
 </script>
-</body></html>
+<script>
+
+const get = id => document.getElementById(id);
+const items = [...document.querySelectorAll('.resource')];
+const search = get('search'), region = get('region'), statusSelect = get('status');
+const fast = [...document.querySelectorAll('[data-fast]')];
+const controls = {q:search,region,status:statusSelect};
+const initial = new URL(location.href);
+const today = new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+items.forEach(card=>{
+  if (card.dataset.until && today > card.dataset.until) {
+    card.classList.add('expired');
+    const badge=card.querySelector('.tags b');
+    if(!badge.textContent.includes('已结束') && !badge.textContent.includes('Ended')) {
+      const ended=document.createElement('span');
+      ended.textContent=' · '+locale('报名已结束','Closed');
+      badge.append(ended);
+      document.addEventListener('site-language',()=>ended.textContent=' · '+locale('报名已结束','Closed'));
+    }
+  }
+});
+for(const [key,input] of Object.entries(controls)) {
+  if (initial.searchParams.has(key)) input.value=initial.searchParams.get(key);
+  if (input!==search && !input.value) input.value='all';
+  input.addEventListener(input===search?'input':'change',()=>update(true));
+}
+function update(sync=false) {
+  let number=0;
+  const terms=search.value.trim().toLowerCase().split(/\s+/);
+  for(const item of items){
+    const haystack=item.dataset.searchText;
+    item.hidden=!terms.every(t=>haystack.includes(t)) ||
+      (region.value!=='all' && region.value!==item.dataset.region) ||
+      (statusSelect.value!=='all' && statusSelect.value!==item.dataset.kind);
+    if(!item.hidden)number++;
+  }
+  get('result-count').textContent=number+' / '+items.length;
+  get('empty').hidden=number!==0;
+  fast.forEach(b=>{
+    const key=b.dataset.fast;
+    const active=key==='国内' ? region.value===key && statusSelect.value==='all' : region.value==='all' && statusSelect.value===key;
+    b.setAttribute('aria-pressed',String(active));
+  });
+  if(sync){
+    const url=new URL(location.href);
+    for (const [key,input] of Object.entries(controls)) {
+      if(input.value && (input===search || input.value!=='all'))url.searchParams.set(key,input.value);
+      else url.searchParams.delete(key);
+    }
+    if(!items.some(item=>'#'+item.id===url.hash && !item.hidden)) url.hash='';
+    history.replaceState(null,'',url);
+  }
+}
+function preset(key){
+  region.value=key==='国内'?key:'all';
+  statusSelect.value=key==='国内'?'all':key;
+  if(key==='all')search.value='';
+  update(true);
+}
+fast.forEach(b=>b.onclick=()=>preset(b.dataset.fast));
+get('clear').onclick=()=>{preset('all');search.focus();};
+document.addEventListener('keydown',e=>{
+  if(e.key==='/' && !e.altKey && !e.ctrlKey && !e.metaKey && !e.target.closest('input,select,textarea')){
+    e.preventDefault();search.focus();
+  }
+});
+function jump(){
+  const target=items.find(item=>'#'+item.id===location.hash);
+  if(target?.hidden){preset('all');target.scrollIntoView();}
+}
+window.addEventListener('hashchange',jump);
+document.addEventListener('site-language',()=>update());
+update();jump();
+
+</script>
+</body>
+</html>
