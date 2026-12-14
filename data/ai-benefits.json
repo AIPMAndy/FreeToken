@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "policy": "公开查阅不等于账户实测；证据分级；会员附赠、产品积分、云端资源与 API 免费层不混算。",
   "entries": [
     {
@@ -365,7 +365,7 @@
       "source": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
       "portal": "https://github.com/settings/copilot",
       "evidence": "官方公开文档",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-12-14"
     },
     {
       "id": "github-copilot-edu",
@@ -431,6 +431,19 @@
       "portal": "https://github.com/",
       "evidence": "官方公开文档",
       "reviewed": "2026-11-28"
+    },
+    {
+      "id": "kiro-free",
+      "platform": "Kiro",
+      "type": "免费层",
+      "name": "Kiro Free 编程积分",
+      "quota": "每月 50 Credits，可限量使用开放权重模型和 Claude Sonnet 4.5。",
+      "steps": "打开 Kiro 官网下载安装 → 登录本人账号 → 选择 Free → 查看当月剩余积分。",
+      "limits": "仅限 Kiro 产品内使用，不是通用 Claude API Token；升级或付费加量前确认价格和额度。",
+      "source": "https://kiro.dev/pricing/",
+      "portal": "https://kiro.dev/",
+      "evidence": "官方公开文档",
+      "reviewed": "2026-12-14"
     }
   ]
 }

@@ -13,7 +13,7 @@
 
 - [2026年11月限时权益](https://aipmandy.github.io/FreeToken/guides/november-2026-free-offers.html): 七牛云每天1亿Token、微信小程序成长计划10亿Token及非API产品福利的适用边界
 
-- [AI 免费额度与会员福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html): 六个平台 33 项权益，区分免费、订阅附赠、限时、资格专享、待核和停服。
+- [AI 免费额度与会员福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html): 七个平台 34 项权益，区分免费、订阅附赠、限时、资格专享、待核和停服。
 - [AI 权益数据](https://aipmandy.github.io/FreeToken/data/ai-benefits.json): 结构化来源、条件、查阅日期及领取步骤。
 
 - [AI 视频生成免费额度大全](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html): 免费 API、网页 Credits、每月免费成片、限量试跑与申请制赠金，标注地区和限制
@@ -28,3 +28,5 @@
 - [Repository](https://github.com/AIPMAndy/FreeToken)
 - [LICENSE](https://github.com/AIPMAndy/FreeToken/blob/main/LICENSE)
 - [Author on GitHub](https://github.com/AIPMAndy)
+
+- [官方 API 台账](https://aipmandy.github.io/FreeToken/data/providers.json): 21 项资源；新增 AMD Token Factory、LiveKit Inference、EdgeOne Makers。逐条标记额度、限制与官方核验日期。

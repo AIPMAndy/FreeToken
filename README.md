@@ -93,6 +93,8 @@
 | GitHub | 资格专享 | [Student Developer Pack](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-student) | 认证学生可查看 Copilot、云服务、Notion教育AI 等合作福利。 | 官方公开文档 |
 | GitHub | 已失效 | [GitHub Models API](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-models-retired) | 2026-07-30 已全面停用，包括模型目录、推理接口、Playground及BYOK。 | 官方公开文档 |
 
+| Kiro | 免费层 | [Kiro Free 编程积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#kiro-free) | 每月 50 Credits，可限量使用开放权重模型和 Claude Sonnet 4.5。 | 官方公开文档 |
+
 ## 2026-11-29 新增｜AI 视频生成免费额度
 
 [打开视频生成免费额度专题](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html) · [结构化数据](data/video-generation.json)
@@ -115,6 +117,10 @@
 
 > [完整额度、领取步骤、地区限制、低价备选和官方来源](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html)。Credits 不是统一计价单位，不能跨平台直接比较。
 
+## 2026-12-15 增量核验｜官方免费资源
+
+新增 AMD Token Factory、LiveKit Inference、EdgeOne Makers 三个 API 资源及 Kiro Free 产品权益；重新核对 OpenRouter 免费模型和 Copilot Free。EdgeOne 内置模型与 AMD 免费接口只作技术验证，不用于生产。官方文档核验日期按 UTC 记为 2026-12-14，不代表实际领取或接口压测。信息由各厂商官方公开页面独立核实，不转载第三方聚合目录、共享密钥或账号交易内容。
+
 ## 免费 AI API 资源总表
 
 <!-- FREETOKEN_TABLE_START -->
@@ -123,7 +129,7 @@
 | [七牛云 Conatus 限时免费 API](https://www.qiniu.com/ai/model/qiniu/conatus-free) | 试用 / 限时权益 | 实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。 | [官方来源](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-11-18 公开文档已核对 |
 | [微信小程序成长计划 / CloudBase](https://mp.weixin.qq.com/) | 试用 / 限时权益 | 符合报名条件的小程序可申领 10 亿 Token + 10 万张生图资源包，领取后 6 个月有效；二期报名截至 2026-12-31。 | [官方来源](https://docs.cloudbase.net/ai/ai-inspire-plan) | 2026-11-18 公开文档已核对 |
 | [Google Gemini API](https://aistudio.google.com/) | 官方免费层 | Gemini 2.5 Flash / Flash-Lite 等部分模型有免费输入输出 Token；实时 RPM/TPM/RPD 按项目和模型显示。 | [官方来源](https://ai.google.dev/gemini-api/docs/pricing) | 2026-10-22 公开文档已核对 |
-| [OpenRouter 免费模型](https://openrouter.ai/models?max_price=0) | 官方免费层 | 免费模型 20 RPM、50 请求/日；账户累计购买至少 $10 额度后上限可至 1,000 请求/日。 | [官方来源](https://openrouter.ai/pricing) | 2026-10-22 公开文档已核对 |
+| [OpenRouter 免费模型](https://openrouter.ai/models?max_price=0) | 官方免费层 | :free 模型 20 RPM、50 请求/日；累计购买至少 $10 额度后日上限可提高至 1,000 次。 | [官方来源](https://openrouter.ai/collections/free-models/) | 2026-12-14 公开文档已核对 |
 | [GroqCloud 免费计划](https://console.groq.com/) | 官方免费层 | openai/gpt-oss-20b：30 RPM、1,000 RPD、8,000 TPM（官方 Free Plan 示例）。 | [官方来源](https://console.groq.com/docs/rate-limits) | 2026-10-22 公开文档已核对 |
 | [Cloudflare Workers AI](https://dash.cloudflare.com/) | 官方免费层 | 每天免费 10,000 Neurons；不是每天 10,000 次请求。 | [官方来源](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 2026-10-22 公开文档已核对 |
 | [硅基流动 SiliconFlow](https://cloud.siliconflow.cn/) | 部分模型免费 | 公开价格页：tencent/Hunyuan-MT-7B、BAAI/bge-m3 等指定模型标记“免费”。 | [官方来源](https://siliconflow.cn/pricing) | 2026-10-22 公开文档已核对 |
@@ -138,6 +144,9 @@
 | [Mistral API](https://console.mistral.ai/) | 待核验 | 官方有按模型的公开定价；免费试用资格请以当前账号 Console 为准。 | [官方来源](https://docs.mistral.ai/inference/pricing) | 账号权益待核实 |
 | [Kimi / Moonshot API](https://platform.kimi.com/) | 待核验 | 官方价格随模型更新；旧“注册送 15 元”尚未找到可长期适用的公开说明。 | [官方来源](https://platform.kimi.com/) | 账号权益待核实 |
 | [xAI Grok API](https://console.x.ai/) | 待核验 | 账户赠金和活动资格需以当前官方 Console 为准。 | [官方来源](https://docs.x.ai/) | 账号权益待核实 |
+| [AMD Token Factory](https://developer.amd.com.cn/radeon/tokenfactory) | 官方免费层 | 中国站免费托管模型 API；具体模型和用量限制以账号控制台为准。 | [官方来源](https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/terms/) | 2026-12-14 公开文档已核对 |
+| [LiveKit Inference](https://livekit.com/pricing/inference) | 官方免费层 | Build 免费档每月 $2.50 推理额度，支持的 LLM、语音识别和合成等模型共享额度。 | [官方来源](https://docs.livekit.io/deploy/admin/quotas-and-limits/) | 2026-12-14 公开文档已核对 |
+| [EdgeOne Makers](https://pages.edgeone.ai/use-cases/free-llm-api) | 试用 / 限时权益 | 免费版内置模型每月 50 万 Token（限时扶持政策）；同账号项目共享。 | [官方来源](https://pages.edgeone.ai/document/limits-and-quotas) | 2026-12-14 公开文档已核对 |
 <!-- FREETOKEN_TABLE_END -->
 
 > 数据解释：**官方免费层**＝官方公布的指定 API / 模型免费层；**试用**＝限额体验金或测试密钥；**按模型区分**＝有免费模型也有付费模型；**待复核**＝不能在缺乏现行公开证据时声称免费。详细的领取步骤、限制和搜索过滤请打开 [FreeToken 网站](https://aipmandy.github.io/FreeToken/)。

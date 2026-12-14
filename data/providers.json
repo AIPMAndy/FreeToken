@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-12-14",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -59,14 +59,14 @@
       "name": "OpenRouter 免费模型",
       "kind": "free",
       "region": "聚合",
-      "quota": "免费模型 20 RPM、50 请求/日；账户累计购买至少 $10 额度后上限可至 1,000 请求/日。",
-      "summary": "统一 API 接口，筛选带 :free 的模型；失败请求也可能计入日限额。",
+      "quota": ":free 模型 20 RPM、50 请求/日；累计购买至少 $10 额度后日上限可提高至 1,000 次。",
+      "summary": "统一 API 接口；:free 模型无需充值，其他 $0 模型可能要求账户有余额。失败请求也计入日限额。",
       "steps": "注册并创建 Key → 在模型目录选 :free 型号 → 用当前模型 ID 发请求。",
-      "limits": "免费模型供应与稳定性变化；负余额可能导致免费模型无法访问。",
-      "source": "https://openrouter.ai/pricing",
+      "limits": "免费模型供应、可用性和速率随平台调整；不要自动回退至付费模型。",
+      "source": "https://openrouter.ai/collections/free-models/",
       "portal": "https://openrouter.ai/models?max_price=0",
       "verified": true,
-      "checked": "2026-10-22",
+      "checked": "2026-12-14",
       "tags": "OpenRouter 免费 free LLM API OpenAI compatible",
       "model": ""
     },
@@ -293,6 +293,62 @@
       "checked": null,
       "tags": "Grok xAI 免费 API credits",
       "model": ""
+    },
+    {
+      "id": "amd-token-factory",
+      "name": "AMD Token Factory",
+      "kind": "free",
+      "region": "国内",
+      "quota": "中国站免费托管模型 API；具体模型和用量限制以账号控制台为准。",
+      "summary": "AMD 开发者社区提供的开放模型试用与原型开发服务，兼容 OpenAI 接口。",
+      "steps": "登录 Radeon Cloud 中国站 → Token Factory → 创建本人 API Key → 查看模型及限额 → 按官方文档测试。",
+      "limits": "仅适用于评估、学习、演示与开发，不得用于生产负载；没有 SLA，模型及限额可能变更。",
+      "source": "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/terms/",
+      "portal": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "verified": true,
+      "checked": "2026-12-14",
+      "tags": "AMD Radeon Cloud Token Factory free LLM API",
+      "model": "",
+      "scope": "官方开发测试 API"
+    },
+    {
+      "id": "livekit-inference",
+      "name": "LiveKit Inference",
+      "kind": "free",
+      "region": "海外",
+      "quota": "Build 免费档每月 $2.50 推理额度，支持的 LLM、语音识别和合成等模型共享额度。",
+      "summary": "适合实时语音助手与多模态 Agent 的官方模型推理服务。",
+      "steps": "注册 LiveKit Cloud → 创建项目 → 查看 Usage and limits → 按官方 Inference 文档创建凭据并测试。",
+      "limits": "未使用的额度不结转；不同模型按各自单位计费，检查并发、项目资格和其他云服务用量；不要把美元额度等同固定 Token 数。",
+      "source": "https://docs.livekit.io/deploy/admin/quotas-and-limits/",
+      "portal": "https://livekit.com/pricing/inference",
+      "verified": true,
+      "checked": "2026-12-14",
+      "tags": "LiveKit voice agent STT TTS LLM free credits",
+      "model": "",
+      "scope": "官方免费推理额度"
+    },
+    {
+      "id": "edgeone-makers",
+      "name": "EdgeOne Makers",
+      "kind": "trial",
+      "region": "云服务",
+      "quota": "免费版内置模型每月 50 万 Token（限时扶持政策）；同账号项目共享。",
+      "summary": "腾讯 EdgeOne Makers 的 Models 网关提供限量内置模型调用，适合原型验证。",
+      "steps": "进入 Makers → 查看免费版配额 → 创建自有 API Key → 选内置模型并设置用量限制。",
+      "limits": "按官方内置模型说明，仅用于技术验证等扶持场景，不用于生产；自带厂商 Key 的模型另按厂商计费，活动可能调整。",
+      "source": "https://pages.edgeone.ai/document/limits-and-quotas",
+      "portal": "https://pages.edgeone.ai/use-cases/free-llm-api",
+      "verified": true,
+      "checked": "2026-12-14",
+      "tags": "Tencent EdgeOne Makers gateway built-in model free token",
+      "model": "",
+      "scope": "限量技术验证 API",
+      "sources": [
+        "https://pages.edgeone.ai/document/limits-and-quotas",
+        "https://pages.edgeone.ai/zh/document/models-vendors-overview",
+        "https://pages.edgeone.ai/use-cases/free-llm-api"
+      ]
     }
   ]
 }
