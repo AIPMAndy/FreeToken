@@ -79,6 +79,12 @@
 
 - 线索窗口约 2026-12-13 至 2026-12-16。X 全量归档检索因接口权限未完成，补充检索使用公开网页。每条以官方页面为准，未登录领取，未做接口压测。
 - API 主表新增 openKylin Token 中心、Vercel AI Gateway Fish Audio（至 2026-12-31）、Stability AI 25 credits、deAPI 绑卡后 $5。硅基流动按当天价格页重写免费型号，Xing4.1-Preview 标为付费。
-- 权益目录新增 WorkBuddy 国际版签到、TRAE 中国版积分与会员 Agent Team、华为云码道签到/新用户/学生、Qoder Bot、摩尔线程 Coding Plan、Freebuff。Hy4 flash 改为已失效。DeepSeek V4.1 Flash 1214 的「免费到 12 月 31 日」标为待核验。
+- 权益目录新增 WorkBuddy 国际版签到、TRAE 中国版积分与会员 Agent Team、华为云码道签到/新用户/学生、Qoder Bot、摩尔线程 Coding Plan、Freebuff。Hy4 flash 改为已失效。DeepSeek V4.1 Flash 1214 的「免费到 12 月 31 日」当时标为待核验；同日稍后按 @WorkBuddy_AI 官方帖改为可领，见下节。
+
+## 2026-12-16｜WorkBuddy 国际版 DeepSeek 限免改为可领
+
+- @WorkBuddy_AI 于 2026-12-14 宣布 DeepSeek-V4.1-Flash-1214 已上线并免费到 12 月底，附图收据为 PAID $0、FREE TILL DEC 31：https://x.com/WorkBuddy_AI/status/2132550219271479469
+- 2026-12-15 再次宣布 DeepSeek V4.1 Flash 免费到 12 月 31 日：https://x.com/WorkBuddy_AI/status/2132724791874637946
+- workbuddy-ds-flash 改为限时活动，入口 https://www.workbuddy.ai/ ，截止 2026-12-31，调用不扣积分。国内版 workbuddy.cn 不套用这条。订阅与定价文档仍按积分消耗描述，但不把这条限免继续标成待核验。混元 Hy4 Flash 仍为已结束。
 - 未收录：TokenRouter（中转站）、阿里云 Token Plan 新客五折和未经官方证实的 7000 万 Token、需私信申请的 Codex 兑换码。
 - 目录现为 25 个 API 资源、12 个平台的 42 项权益。
