@@ -86,5 +86,6 @@
 - @WorkBuddy_AI 于 2026-12-14 宣布 DeepSeek-V4.1-Flash-1214 已上线并免费到 12 月底，附图收据为 PAID $0、FREE TILL DEC 31：https://x.com/WorkBuddy_AI/status/2132550219271479469
 - 2026-12-15 再次宣布 DeepSeek V4.1 Flash 免费到 12 月 31 日：https://x.com/WorkBuddy_AI/status/2132724791874637946
 - workbuddy-ds-flash 改为限时活动，入口 https://www.workbuddy.ai/ ，截止 2026-12-31，调用不扣积分。国内版 workbuddy.cn 不套用这条。订阅与定价文档仍按积分消耗描述，但不把这条限免继续标成待核验。混元 Hy4 Flash 仍为已结束。
+- 同日将 workbuddy-ds-flash 置顶到权益目录第一位、权益页「优先检查」、首页会员权益区和 README/llms.txt；文案写明只限 workbuddy.ai、别下错 workbuddy.cn。
 - 未收录：TokenRouter（中转站）、阿里云 Token Plan 新客五折和未经官方证实的 7000 万 Token、需私信申请的 Codex 兑换码。
 - 目录现为 25 个 API 资源、12 个平台的 42 项权益。

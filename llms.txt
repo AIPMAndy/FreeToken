@@ -13,7 +13,7 @@
 
 - [2026年11月限时权益](https://aipmandy.github.io/FreeToken/guides/november-2026-free-offers.html): 七牛云每天1亿Token、微信小程序成长计划10亿Token及非API产品福利的适用边界
 
-- [AI 免费额度与会员福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html): 12 个平台 42 项权益，区分免费、订阅附赠、限时、资格专享、待核和停服。2026-12-16 增补签到、限时试用，并把没有官方延期原文的 Hy4 flash 标为已结束。
+- [AI 免费额度与会员福利](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html): 12 个平台 42 项权益，区分免费、订阅附赠、限时、资格专享、待核和停服。置顶：腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash 已切到 1214 版，限免延长至 2026-12-31，调用不扣积分；只限 workbuddy.ai 国际版客户端，别下错 workbuddy.cn。
 - [AI 权益数据](https://aipmandy.github.io/FreeToken/data/ai-benefits.json): 结构化来源、条件、查阅日期及领取步骤。
 
 - [AI 视频生成免费额度大全](https://aipmandy.github.io/FreeToken/guides/video-generation-free.html): 免费 API、网页 Credits、每月免费成片、限量试跑与申请制赠金，标注地区和限制
