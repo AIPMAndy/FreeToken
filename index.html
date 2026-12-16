@@ -59,7 +59,7 @@ header,.brand,.controls,.controls label,.fast,.line,.tags{display:flex;gap:18px;
 header{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;gap:30px}
 .brand{font-size:23px;font-weight:800;gap:10px;margin-right:auto;letter-spacing:-.8px}
 .brand i{font:900 24px var(--mono);background:var(--mint);border-radius:9px;width:34px;display:grid;place-items:center;transform:skew(-9deg);color:var(--bg)}
-.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:52px 0 28px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:28px 0 28px}
 h1{font-size:clamp(38px,4.35vw,64px);letter-spacing:-.045em;margin-bottom:12px}
 em{font-style:normal;color:var(--mint)}
 .hero p,.meter,.tags,small,#result-count,footer,.fast a{color:var(--muted)}
@@ -100,7 +100,7 @@ html:lang(en) .terms p[lang=zh-CN]{display:none}
 #empty{padding:30px 0}main section:not(#resources){border-top:1px solid var(--line);padding:40px 0}
 main section:not(#resources) p{margin:15px 0;color:var(--muted)}
 .guides{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 24px}
-.feature{background:var(--panel);border:1px solid #425667;border-left:4px solid var(--mint);border-radius:10px;padding:14px 16px;color:var(--ink)!important;font-size:15px}
+.feature{background:var(--panel);border:1px solid #425667;border-left:4px solid var(--mint);border-radius:10px;padding:14px 16px;color:var(--ink)!important;font-size:15px;margin:20px 0 0}
 .feature a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .guides a{background:var(--panel);padding:16px;border-radius:10px}
 pre{overflow:auto;line-height:1.85;padding:16px;background:#070e16;border-radius:10px;color:var(--mint)}
@@ -147,6 +147,7 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
 <a href="#resources" class="skip"><span data-en="Skip to filters">跳转到筛选</span></a>
 <header class="wrap"><a class="brand" href="#top"><i aria-hidden="true">/</i> FreeToken</a><a href="#ai-benefits"><span data-en="Benefits">会员权益</span></a><a href="#video-generation"><span data-en="Video">视频额度</span></a><a href="#start"><span data-en="Guides">上手指南</span></a><a href="ecosystem.html"><span data-en="Ecosystem (ZH)">生态目录</span></a><button type="button" class="language" id="language" aria-label="EN · Switch to English" lang="en">EN</button></header>
 <main class="wrap" id="top">
+<p class="feature" lang="zh-CN"><strong data-en="Featured free offer:">置顶限免：</strong> <a href="guides/ai-benefits.html#workbuddy-ds-flash"><span data-en="Tencent WorkBuddy International · DeepSeek V4.1 Flash 1214">腾讯 WorkBuddy 国际版 · DeepSeek V4.1 Flash 1214</span></a> <span data-en="is free through 31 Dec 2026; calls do not deduct credits. Use the international client at">限免延长至 2026-12-31，调用不扣积分；只限</span> <a href="https://www.workbuddy.ai/" target="_blank" rel="noopener noreferrer">workbuddy.ai</a> <span data-en="(not workbuddy.cn).">国际版客户端，别下错 workbuddy.cn。</span></p>
 <section id="resources"><div class="hero">
 <div><h1><span data-en="AI API">免费 AI API</span> <em><span data-en="free tiers">额度查询</span></em></h1>
 <p><span data-en="Check limits by model and region. Eligibility depends on your account.">按模型和地区查额度。公开政策不代表你的账号已获批。</span></p></div>
@@ -367,8 +368,7 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
 <!-- FREETOKEN_CARDS_END -->
 </div><p id="empty" role="status" hidden><span data-en="No matches. Reset filters and try a model name.">没有匹配项。重置筛选后，试试只输入模型名。</span></p>
 </section>
-<section id="ai-benefits"><h2><span data-en="Membership benefits">AI 会员权益</span></h2>
-<p class="feature" lang="zh-CN"><strong data-en="Featured free offer:">置顶限免：</strong> <a href="guides/ai-benefits.html#workbuddy-ds-flash"><span data-en="Tencent WorkBuddy International · DeepSeek V4.1 Flash 1214">腾讯 WorkBuddy 国际版 · DeepSeek V4.1 Flash 1214</span></a> <span data-en="is free through 31 Dec 2026; calls do not deduct credits. Use the international client at">限免延长至 2026-12-31，调用不扣积分；只限</span> <a href="https://www.workbuddy.ai/" target="_blank" rel="noopener noreferrer">workbuddy.ai</a> <span data-en="(not workbuddy.cn).">国际版客户端，别下错 workbuddy.cn。</span></p><p><span data-en="42 notes across 12 platforms, including API credits, GPUs, virtual desktops, check-in points and limited trials. A paid discount is not a free allowance.">12 个平台的 42 条权益与核查记录，含 API 赠金、GPU、云电脑、签到积分和限时试用。会员附赠和付费折扣都不是无门槛免费。</span></p>
+<section id="ai-benefits"><h2><span data-en="Membership benefits">AI 会员权益</span></h2><p><span data-en="42 notes across 12 platforms, including API credits, GPUs, virtual desktops, check-in points and limited trials. A paid discount is not a free allowance.">12 个平台的 42 条权益与核查记录，含 API 赠金、GPU、云电脑、签到积分和限时试用。会员附赠和付费折扣都不是无门槛免费。</span></p>
 <a href="guides/ai-benefits.html"><span data-en="Search benefits (Chinese records)">搜索权益</span> →</a> · <a href="data/ai-benefits.json">JSON<span data-en=" (Chinese)"></span></a></section>
 <section id="video-generation"><h2><span data-en="Video generation credits">AI 视频生成免费额度</span></h2>
 <p><span data-en="Reviewed 29 Nov 2026. These guides are in Chinese. Video seconds, daily points and developer credits vary by platform.">2026-11-29 核对，按平台区分视频时长、每日积分和开发者赠金。</span></p>
