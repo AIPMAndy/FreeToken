@@ -52,7 +52,7 @@
 
 - **七牛云 Conatus**：官方活动 https://www.qiniu.com/ai/free-models/conatus-2026；实名认证每日 1 亿 Token；充值单笔大于 100 元才能提升至每日 10 亿（不当作免费无门槛）；仅 `qiniu/conatus-free`；活动至 2026-11-30 23:59 北京时间、额度不结转、无生产 SLA。
 - **微信小程序成长计划**：官方规则 https://docs.cloudbase.net/ai/ai-inspire-plan；小程序 10 亿 Token / 10 万生图，报名截至 2026-12-31，申领后有效 6 个月。仅小程序和云开发支持场景可抵扣，非通用开放 API 额度。
-- **华为 CodeArts Agent**：官方计费 https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html；体验版 0 元/月、每月 500 套餐积分、符合条件新用户 4,000 积分。属于编程产品积分，未计入 API 主表。
+- **华为 CodeArts Agent**：2026-11-18 初记为体验版每月 500、新用户 4,000。2026-12-16 按现行计费页更正：体验版月套餐积分为 0，新用户 300，4000 只给学生认证；每日签到见活动页。属于编程产品积分，未计入 API 主表。
 - **Fireworks Muse Glimmer 30B**：官方公告 https://fireworks.ai/blog/train-muse-glimmer-for-free；仅 2026-11-30 前指定模型 SFT/DPO/RL 训练免费，推理与评估仍计费；未计入 API 主表。
 - 本轮从 https://x.com/aiwarts/status/2123044832000036934 获得研究线索，但 **X 原帖正文无法独立读取**，不能推断其内容，也不将二手消息当成上述政策的证明。全部新增事实由服务商官方页面支撑。
 - 新增条目独立记录 2026-11-18 核验日；未复查的旧条目仍保留 2026-10-22。未执行账号登录、KYC、API 实调及真实额度领取；截止时间与模型支持可能变化。
@@ -73,3 +73,12 @@
 - 专题明确标注地区限制、额度重置、积分过期、免费次数上限、水印、输出分辨率、商用许可和申请审核；Runware $1,000 为最高申请额度，不保证获批全额。
 - 新增首页入口、README、llms.txt、sitemap 与自动核验；公开政策核对不代表个人账号已领取或真实生成测试。
 - Runware API 低价示例单独标记为付费参考价，不冒充免费额度。
+
+
+## 2026-12-16｜近期免费额度复核
+
+- 线索窗口约 2026-12-13 至 2026-12-16。X 全量归档检索因接口权限未完成，补充检索使用公开网页。每条以官方页面为准，未登录领取，未做接口压测。
+- API 主表新增 openKylin Token 中心、Vercel AI Gateway Fish Audio（至 2026-12-31）、Stability AI 25 credits、deAPI 绑卡后 $5。硅基流动按当天价格页重写免费型号，Xing4.1-Preview 标为付费。
+- 权益目录新增 WorkBuddy 国际版签到、TRAE 中国版积分与会员 Agent Team、华为云码道签到/新用户/学生、Qoder Bot、摩尔线程 Coding Plan、Freebuff。Hy4 flash 改为已失效。DeepSeek V4.1 Flash 1214 的「免费到 12 月 31 日」标为待核验。
+- 未收录：TokenRouter（中转站）、阿里云 Token Plan 新客五折和未经官方证实的 7000 万 Token、需私信申请的 Codex 兑换码。
+- 目录现为 25 个 API 资源、12 个平台的 42 项权益。

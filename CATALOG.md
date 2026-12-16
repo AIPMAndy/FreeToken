@@ -4,7 +4,7 @@
 
 ## AI 免费额度与会员福利
 
-[六大平台权益目录](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html)：33 项 AI 开发者、会员附赠与免费产品资源，单独区分付费条件、账号待核、限时和失效项。
+[权益目录](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html)：12 个平台、42 项 AI 开发者、会员附赠与免费产品资源，单独区分付费条件、账号待核、限时和失效项。2026-12-16 增补 TRAE、华为云码道、Qoder、摩尔线程、Freebuff 与 WorkBuddy 国际版签到。
 
 ## 开源免费 LLM API 资源列表与工具
 

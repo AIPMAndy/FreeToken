@@ -81,11 +81,11 @@
 | 小豆 | 限时活动 | [小豆邀请制公测](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#xiaodou-beta) | 2026-11-24 开放邀请制公测，新人和邀请成功者有机会获得免费额度，统一赠额未公布。 | 媒体转述 |
 | 小豆 | 账号待核 | [小豆主动跟进和电话](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#xiaodou-tasks) | 媒体11月24日实测最多10个定时任务；代打电话限大陆生活服务商家。 | 媒体实测 |
 | WorkBuddy | 免费层 | [国内体验版积分与代码补全](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-base) | 定价表列每月500基础积分，5000次代码补全（限免期不限次）。 | 官方公开文档 |
-| WorkBuddy | 限时活动 | [混元 Hy4 Flash](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-hy4) | 社区报道每日免费额度，首次限免至2026-11-30 23:59。 | 社区报道 |
+| WorkBuddy | 已失效 | [混元 Hy4 Flash](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-hy4) | 本目录原记录截止 2026-11-30。2026-12-16 官方模型页仍列出 Hy4 flash，但没有 0 倍率或免费延至 12 月 31 日，不能按可领免费额度使用。 | 官方公开文档 |
 | WorkBuddy | 账号待核 | [Buddy 加油站 / 成长 / 旅行 / 邀请](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-gifts) | 近期用户反馈签到100积分、旅行奖励、成长和邀请赠分等；各活动的金额及有效期不统一。 | 用户报道 |
 | WorkBuddy | 限时活动 | [QClaw 迁移](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-qclaw) | 合资格有效迁移可获1000积分，报道有效期1个月；QClaw 2026-12-24停运。 | 社区报道 |
 | WorkBuddy | 免费层 | [应用托管 / 资料库 / 项目 / 自动任务](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-cloud) | 免费档5GB资料库、5个项目、10个云服务应用、5000资源点；3个自动任务，限免期间99个。 | 官方公开文档 |
-| WorkBuddy | 免费层 | [WorkBuddy 国际版](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-global) | 海外升级公告列出每月100基础积分，活动每日活跃30，合计最高1000/月；新用户250，符合条件7天Pro试用+500。 | 官方公开文档 |
+| WorkBuddy | 免费层 | [WorkBuddy 国际版](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-global) | 国际站订阅政策（页尾 2026-12-14）：Free 每月 100 积分；新用户注册 250 积分、14 天有效。原每日活跃奖励已停止。 | 官方公开文档 |
 | GitHub | 免费层 | [Copilot Free](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-copilot) | 每月2000次代码补全和有限AI Credits；模型自动选择。 | 官方公开文档 |
 | GitHub | 资格专享 | [学生 / 教师 / 开源维护者](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-copilot-edu) | 认证学生可用 Copilot Student（不限代码补全，有限AI Credits）；合格教师和热门开源维护者可免费用 Copilot Pro。 | 官方公开文档 |
 | GitHub | 免费层 | [Actions / AI 项目构建算力](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#github-actions) | GitHub Free 每月$12计算额度；私有标准运行器及适用的云沙盒消耗该额度；公开仓库标准运行器另有免费规则。 | 官方公开文档 |
@@ -121,6 +121,25 @@
 
 新增 AMD Token Factory、LiveKit Inference、EdgeOne Makers 三个 API 资源及 Kiro Free 产品权益；重新核对 OpenRouter 免费模型和 Copilot Free。EdgeOne 内置模型与 AMD 免费接口只作技术验证，不用于生产。官方文档核验日期按 UTC 记为 2026-12-14，不代表实际领取或接口压测。信息由各厂商官方公开页面独立核实，不转载第三方聚合目录、共享密钥或账号交易内容。
 
+## 2026-12-16 增量核验｜近期免费额度
+
+核对日期 2026-12-16。只收录官方页面能对上的额度；X 帖和社区帖只当线索。没有登录账号领取，也没有做接口压测。付费折扣不写成免费。
+
+新增 API：openKylin Token 中心、Vercel AI Gateway Fish Audio、Stability AI API、deAPI 图片生成。新增或改写的产品权益：国际版签到积分、国际版 DeepSeek V4.1 Flash 1214、中国版免费用户积分、中国版会员 Agent Team、签到、新用户与学生积分、Qoder Bot 1000 Credits、Coding Plan 限免、广告支持的编程额度。混元 Hy4 Flash 改为已结束。
+
+| 平台 | 类型 | 权益 | 当前公开说明 | 证据 |
+|---|---|---|---|---|
+| WorkBuddy | 免费层 | [国际版签到积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-checkin) | 国际站个人版每日签到：Free 25、Pro 50、Pro+ 100、Ultra 200；当月累计满 3/7/14 天再奖，Free 为 +50/+50/+100。仅当月有效，次月 1 日清零，只在桌面客户端签到。 | 官方公开文档 |
+| WorkBuddy | 账号待核 | [国际版 DeepSeek V4.1 Flash 1214](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-ds-flash) | 待核验：X 与 linux.do 称国际版 DeepSeek V4.1 Flash 1214 免费到 2026-12-31。官方订阅政策只写 Free 可用并按积分消耗，模型页只写已更新到 1214，没有 0 倍率或截止日期。 | 待核验 |
+| TRAE | 免费层 | [中国版免费用户积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#trae-credits) | 官方计费文档：免费用户每月登录 500（当月有效）、新用户一次性 1000（31 个自然日）、每日签到 50（限时，31 个自然日）。会员签到为每天 150。 | 官方公开文档 |
+| TRAE | 限时活动 | [中国版会员 Agent Team](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#trae-agent-team) | 2026-12-14 00:00 至 2026-12-20 23:59，TRAE 中国版会员可免费使用 Agent Team。免费用户不在该福利内。 | 官方社区公告 |
+| 华为云码道 | 限时活动 | [签到、新用户与学生积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#codearts-points) | 体验版月套餐积分为 0。至 2026-12-31：每日签到体验版/轻享版 50、畅享版/优享版 100、尊享版 150，当日有效；新用户注册 300、30 天有效；学生认证 4000、90 天有效。 | 官方公开文档 |
+| Qoder | 限时活动 | [Qoder Bot 1000 Credits](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#qoder-qbot) | 2026-12-02 10:00 至 2026-12-17 23:59（新加坡时间）：个人、团队和企业订阅用户可领 1000 Qoder Bot Credits，领取和使用同一截止。免费账号不能领。 | 官方公开文档 |
+| 摩尔线程 | 限时活动 | [Coding Plan 限免](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#mthreads-coding) | 产品页：每天约 100 个名额，领取日起 30 天，价格 ¥0，页面显示体验爆满、扩容中。文档：每 5 小时约 40 次 prompts，同一账号不可重复领取。 | 官方公开文档 |
+| Freebuff | 免费层 | [广告支持的编程额度](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#freebuff-hours) | 官网写由广告支持，无需订阅和信用卡。每日额度按模型择一用满、不叠加：Solar Mini 4.5 与 Solar Pro 4 不限时，DeepSeek V4.1 Flash Efficient 30 小时，MiMo v2.6 Flash 15 小时，DeepSeek V4.1 Flash 12/14 与 Muse Spark 1.3 各 10 小时。按当地时区零点重置。 | 官方公开文档 |
+
+未写入可领清单：TokenRouter 的 $0 模型属于中转站；阿里云百炼 Token Plan 新客五折是付费价格，FAQ 写明套餐不含免费 Token，X 上的 7000 万 Token 没有官方原文；Codex 追加兑换码需要私信申请，没有公开领取页。
+
 ## 免费 AI API 资源总表
 
 <!-- FREETOKEN_TABLE_START -->
@@ -132,7 +151,7 @@
 | [OpenRouter 免费模型](https://openrouter.ai/models?max_price=0) | 官方免费层 | :free 模型 20 RPM、50 请求/日；累计购买至少 $10 额度后日上限可提高至 1,000 次。 | [官方来源](https://openrouter.ai/collections/free-models/) | 2026-12-14 公开文档已核对 |
 | [GroqCloud 免费计划](https://console.groq.com/) | 官方免费层 | openai/gpt-oss-20b：30 RPM、1,000 RPD、8,000 TPM（官方 Free Plan 示例）。 | [官方来源](https://console.groq.com/docs/rate-limits) | 2026-10-22 公开文档已核对 |
 | [Cloudflare Workers AI](https://dash.cloudflare.com/) | 官方免费层 | 每天免费 10,000 Neurons；不是每天 10,000 次请求。 | [官方来源](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 2026-10-22 公开文档已核对 |
-| [硅基流动 SiliconFlow](https://cloud.siliconflow.cn/) | 部分模型免费 | 公开价格页：tencent/Hunyuan-MT-7B、BAAI/bge-m3 等指定模型标记“免费”。 | [官方来源](https://siliconflow.cn/pricing) | 2026-10-22 公开文档已核对 |
+| [硅基流动 SiliconFlow](https://cloud.siliconflow.cn/) | 部分模型免费 | 2026-12-16 价格页标为免费的型号：tencent/Hunyuan-MT-7B、GLM-Z1-9B-0414、PaddlePaddle/PaddleOCR-VL-1.5、BAAI/bge-m3、BAAI/bge-reranker-v2-m3、BAAI/bge-large-en-v1.5、BAAI/bge-large-zh-v1.5、Kwai-Kolors/Kolors、XingChenAGI/XingChenGSR-V1.0、FunAudioLLM/SenseVoiceSmall。Xing4.1-Preview 为付费。 | [官方来源](https://siliconflow.cn/pricing) | 2026-12-16 公开文档已核对 |
 | [阿里云百炼 / Qwen](https://bailian.console.aliyun.com/) | 试用 / 新人额度 | 新人各模型通常赠送 100 万 Token，限华北2（北京）地域，通常 90 天有效；以模型详情为准。 | [官方来源](https://help.aliyun.com/zh/model-studio/new-free-quota) | 2026-10-22 公开文档已核对 |
 | [Cohere Evaluation API](https://dashboard.cohere.com/) | 试用 / 新人额度 | Evaluation Key 免费测试；试用密钥每月合计限制 1,000 次 API 调用。 | [官方来源](https://docs.cohere.com/v2/docs/rate-limits) | 2026-10-22 公开文档已核对 |
 | [Cerebras Inference](https://cloud.cerebras.ai/) | 试用 / 新人额度 | 官方宣传：提供有效支付方式可得一次性 $5 试用金，激活后 30 天失效。 | [官方来源](https://www.cerebras.ai/pricing) | 2026-10-22 公开文档已核对 |
@@ -147,6 +166,10 @@
 | [AMD Token Factory](https://developer.amd.com.cn/radeon/tokenfactory) | 官方免费层 | 中国站免费托管模型 API；具体模型和用量限制以账号控制台为准。 | [官方来源](https://amd-aim.github.io/radeon-cloud-docs/zh-cn/api/terms/) | 2026-12-14 公开文档已核对 |
 | [LiveKit Inference](https://livekit.com/pricing/inference) | 官方免费层 | Build 免费档每月 $2.50 推理额度，支持的 LLM、语音识别和合成等模型共享额度。 | [官方来源](https://docs.livekit.io/deploy/admin/quotas-and-limits/) | 2026-12-14 公开文档已核对 |
 | [EdgeOne Makers](https://pages.edgeone.ai/use-cases/free-llm-api) | 试用 / 限时权益 | 免费版内置模型每月 50 万 Token（限时扶持政策）；同账号项目共享。 | [官方来源](https://pages.edgeone.ai/document/limits-and-quotas) | 2026-12-14 公开文档已核对 |
+| [openKylin Token 中心](https://www.openkylin.top/) | 官方免费层 | openKylin 3.0 的 Token 中心每日签到可领免费 Token，新闻列出 qwen3.8-max、qwen3.7-max、qwen3.7-plus、deepseek-v4-pro、deepseek-v4-flash；单日数量未写明。 | [官方来源](https://www.openkylin.top/news/4131-cn.html) | 2026-12-16 公开文档已核对 |
+| [Vercel AI Gateway Fish Audio](https://vercel.com/docs/ai-gateway) | 试用 / 限时权益 | AI Gateway 上 Fish Audio S3 Pro 与 Transcribe 2 Pro 免费至 2026-12-31；更新日志未写请求或字符上限。fish-audio/s3-pro-free 无延迟和可用性保证。 | [官方来源](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free) | 2026-12-16 公开文档已核对 |
+| [Stability AI API](https://platform.stability.ai/) | 试用 / 新人额度 | 定价页写新账号从 25 免费 credits 开始，1 credit = $0.01；入门文档把这 25 credits 写在 Google 登录。未写失效日。 | [官方来源](https://docs.stability.ai/pricing) | 2026-12-16 公开文档已核对 |
+| [deAPI 图片生成](https://deapi.ai/lp/en/free-image-generation-api) | 试用 / 新人额度 | 落地页「免费账号包含」写明绑卡后 $5、30 天有效，免费账号每天最多 100 次图片请求、每分钟 3 次。同页开头又写注册即送 $5。 | [官方来源](https://deapi.ai/lp/en/free-image-generation-api) | 2026-12-16 公开文档已核对 |
 <!-- FREETOKEN_TABLE_END -->
 
 > 数据解释：**官方免费层**＝官方公布的指定 API / 模型免费层；**试用**＝限额体验金或测试密钥；**按模型区分**＝有免费模型也有付费模型；**待复核**＝不能在缺乏现行公开证据时声称免费。详细的领取步骤、限制和搜索过滤请打开 [FreeToken 网站](https://aipmandy.github.io/FreeToken/)。
@@ -160,7 +183,7 @@
 
 **另外两项不属于通用 AI API Token，放在福利附录，不混入上方 API 主表：**
 
-- **[华为云码道 CodeArts Agent](https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html)**：个人体验版 0 元，每月 500 套餐积分；符合条件的新用户注册可得 4,000 活动积分。**这是码道产品内积分，不是大模型开放平台 Token**，每日签到赠额以官方当前页面为准。
+- **[华为云码道 CodeArts Agent](https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html)**：2026-12-16 按现行计费页更正。体验版 0 元，月套餐积分是 0，不是每月 500。新用户注册 300 分（30 天），学生认证才是 4000 分（90 天）。每日签到至 2026-12-31：体验版/轻享版 50，畅享/优享 100，尊享 150，当日有效。**这是码道产品内积分，不是大模型开放平台 Token。**
 - **[Fireworks Muse Glimmer 30B](https://fireworks.ai/blog/train-muse-glimmer-for-free)**：**截至 2026-11-30**，SFT/DPO/RL 模型训练费用限免且官方说明无需信用卡；**推理与评估调用另收费**。
 
 → [完整领取方法、条件与截止时间（网页版）](https://aipmandy.github.io/FreeToken/guides/november-2026-free-offers.html)。**只核实官方公开政策，没有登录你的账户领取或验证实际可用额度。**
