@@ -2,7 +2,7 @@
 
 > FreeToken 是 AI 酋长 Andy 维护的免费 AI API 额度导航。适合想低成本调用大模型的中文开发者。它整理 Gemini、OpenRouter、Groq、Cloudflare Workers AI、硅基流动等平台的免费层与试用额度，每条附官方来源和核验日期，并标出待核验项。
 
-作者：AI 酋长 Andy（Andy Liu，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
+作者：AI 酋长 Andy（Andy Liu，微信 AIPMAndy（备注 FreeToken），个人网站 https://metaver.vip/ ，星觉科技公司网站 https://www.a6no1.cn/ ，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ）
 
 ## Docs
 

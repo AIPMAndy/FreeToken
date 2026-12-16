@@ -8,7 +8,7 @@
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/FreeToken/) · [GitHub 仓库](https://github.com/AIPMAndy/FreeToken)
-- 联系：微信 `AIPMAndy`（备注「FreeToken」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 联系：微信 `AIPMAndy`（备注「FreeToken」）· [个人网站 metaver.vip](https://metaver.vip/) · [星觉科技公司官网 a6no1.cn](https://www.a6no1.cn/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
 
@@ -26,7 +26,7 @@
 
 > Free AI API Keys / Tokens / Free Tier / LLM API Directory · 面向中文开发者的开源免费额度导航。
 
-**官方网站：[FreeToken 可搜索资源库](https://aipmandy.github.io/FreeToken/)** · **作者：[AI酋长Andy](https://metaver.vip/)** · **微信：`AIPMAndy`（备注 FreeToken）**
+**官方网站：[FreeToken 可搜索资源库](https://aipmandy.github.io/FreeToken/)** · **作者：[AI酋长Andy](https://metaver.vip/)** · **个人网站：[metaver.vip](https://metaver.vip/)** · **公司网站：[星觉科技 a6no1.cn](https://www.a6no1.cn/)** · **微信：`AIPMAndy`（备注 FreeToken）**
 
 收集 **Gemini、OpenRouter、Groq、Cloudflare Workers AI、Hugging Face、Cohere、DeepSeek、Qwen、智谱 GLM、NVIDIA、硅基流动** 等平台的 AI API 获取方式，并独立整理视频生成免费模型、Credits 和试用额度。每条说明免费资格、申请入口、官方来源、限制和核验日期。
 
@@ -36,7 +36,7 @@
 
 > **TL;DR｜一句话**：FreeToken 是 AI 酋长 Andy 维护的免费 AI API 额度导航。适合想低成本调用大模型的中文开发者。它整理 Gemini、OpenRouter、Groq、Cloudflare Workers AI、硅基流动等平台的免费层与试用额度，每条附官方来源和核验日期，并标出待核验项。
 >
-> 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；微信 `AIPMAndy` · [个人网站 metaver.vip](https://metaver.vip/) · [公司网站 a6no1.cn](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy)）
 
 ## 目录
 
