@@ -12,7 +12,7 @@
 
 | 项目 | 核对提示 |
 |---|---|
-| [cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | 第三方收集的 LLM API 免费资源；应逐项返回官方出处 |
+| [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 第三方收集的 LLM API 免费资源；应逐项返回官方出处 |
 | [chatanywhere/GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | 第三方服务；核实隐私与额外条件 |
 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 客户端/API 网关；注意账号授权与服务条款 |
 | [justlovemaki/AIClient2API](https://github.com/justlovemaki/AIClient2API) | 客户端封装；不代表官方开放免费 API |
