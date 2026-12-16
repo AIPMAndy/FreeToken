@@ -40,6 +40,13 @@ svg,img{max-width:100%}
 .wrap{width:min(var(--max,1140px),90%);margin-inline:auto}
 .skip{position:fixed;top:-120px;left:8px;z-index:10;padding:12px;background:var(--ink);color:var(--bg)}
 .skip:focus{top:10px}
+.top-contact{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;padding:14px 0 0;font-size:13px;color:var(--muted)}
+.top-contact strong{color:var(--ink);font-weight:650}
+.top-contact .top-wechat{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.top-contact code{font:700 13px var(--mono);color:var(--ink);user-select:all;-webkit-user-select:all}
+.top-contact button{min-height:28px;padding:2px 8px;font-size:12px;border-radius:7px}
+.top-contact a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.top-contact a:hover{color:var(--ink)}
 .language{min-width:46px;font:600 14px/1.2 var(--mono);padding:7px 10px;border-radius:100px}
 .language:hover,.share:hover,.idline button:hover{background:var(--ink);color:var(--bg)}
 .connect,.idline,.out{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -144,6 +151,7 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
 <body>
 <a href="#resources" class="skip"><span data-en="Skip to filters">跳转到筛选</span></a>
 <header class="wrap"><a class="brand" href="#top"><i aria-hidden="true">/</i> FreeToken</a><a href="#ai-benefits"><span data-en="Benefits">会员权益</span></a><a href="#video-generation"><span data-en="Video">视频额度</span></a><a href="#start"><span data-en="Guides">上手指南</span></a><a href="ecosystem.html"><span data-en="Ecosystem (ZH)">生态目录</span></a><button type="button" class="language" id="language" aria-label="EN · Switch to English" lang="en">EN</button></header>
+<div class="top-contact wrap" aria-label="联系作者"><strong><span data-en="Author">作者</span></strong> <span class="top-wechat"><span data-en="WeChat">微信</span> <code>AIPMAndy</code> <button type="button" data-copy="wechat"><span data-en="Copy WeChat ID">复制微信号</span></button></span> <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer"><span data-en="Personal site">个人官网</span> metaver.vip ↗</a> <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer"><span data-en="Company site">公司官网</span> a6no1.cn ↗</a></div>
 <main class="wrap" id="top">
 <section id="resources"><div class="hero">
 <div><h1><span data-en="AI API">免费 AI API</span> <em><span data-en="free tiers">额度查询</span></em></h1>
