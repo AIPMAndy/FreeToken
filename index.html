@@ -59,7 +59,14 @@ header,.brand,.controls,.controls label,.fast,.line,.tags{display:flex;gap:18px;
 header{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;gap:30px}
 .brand{font-size:23px;font-weight:800;gap:10px;margin-right:auto;letter-spacing:-.8px}
 .brand i{font:900 24px var(--mono);background:var(--mint);border-radius:9px;width:34px;display:grid;place-items:center;transform:skew(-9deg);color:var(--bg)}
-.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:52px 0 28px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:52px 0 22px}
+.front-offer{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0 0 26px;padding:16px 18px;border:1px solid #3d6f5c;border-radius:14px;background:linear-gradient(90deg,#13261f,#131e29 42%);text-decoration:none}
+.front-offer:hover{border-color:var(--mint);text-decoration:none}
+.front-offer b{display:inline-block;margin-bottom:8px;color:var(--bg);background:var(--mint);border-radius:50px;padding:3px 10px;font-size:12px;letter-spacing:.04em}
+.front-offer strong{display:block;font-size:20px;letter-spacing:-.03em}
+.front-offer p{color:var(--muted);font-size:14px;margin-top:4px}
+.front-offer .more{color:var(--mint);font-weight:750;white-space:nowrap}
+@media(max-width:700px){.front-offer{align-items:flex-start;flex-direction:column}.front-offer .more{white-space:normal}}
 h1{font-size:clamp(38px,4.35vw,64px);letter-spacing:-.045em;margin-bottom:12px}
 em{font-style:normal;color:var(--mint)}
 .hero p,.meter,.tags,small,#result-count,footer,.fast a{color:var(--muted)}
@@ -150,6 +157,14 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
 <p><span data-en="Check limits by model and region. Eligibility depends on your account.">按模型和地区查额度。公开政策不代表你的账号已获批。</span></p></div>
 <div class="meter"><div aria-hidden="true"><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:95%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i><i style="height:35%"></i></div>
 <span data-en="18 policies reviewed · 7 to check">18 项已核对公开政策 · 7 项待核验</span></div></div>
+<a class="front-offer" href="guides/ai-benefits.html#workbuddy-ds-flash">
+  <div>
+    <b><span data-en="Limited offer · through 31 Dec">限时 · 至 12 月 31 日</span></b>
+    <strong><span data-en="WorkBuddy international · DeepSeek V4.1 Flash 1214">国际版 DeepSeek V4.1 Flash 1214</span></strong>
+    <p><span data-en="Already on the 1214 build. Free through 31 Dec 2026, and calls do not use credits. International edition only.">已切到 1214，免费至 2026-12-31，调用不扣积分。仅限 workbuddy.ai 国际版。</span></p>
+  </div>
+  <span class="more" data-en="Open this listing →">查看这条权益 →</span>
+</a>
 <div class="controls"><label><svg aria-hidden="true" width="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg>
 <input id="search" type="search" aria-label="搜索模型或平台" data-label="Find a model or provider" placeholder="模型或平台，如 Gemini" data-placeholder="Model or provider…"><kbd>/</kbd></label>
 <select id="region" aria-label="地区" data-label="Region"><option value="all" data-en="All regions">全部地区</option><option value="国内" data-en="China">国内</option><option value="海外" data-en="International">海外</option><option value="聚合" data-en="Aggregator">聚合</option><option value="云服务" data-en="Cloud">云服务</option></select>

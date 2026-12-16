@@ -3,6 +3,20 @@
   "policy": "公开查阅不等于账户实测；证据分级；会员附赠、产品积分、云端资源与 API 免费层不混算。",
   "entries": [
     {
+      "id": "workbuddy-ds-flash",
+      "platform": "WorkBuddy",
+      "type": "限时活动",
+      "name": "国际版 DeepSeek V4.1 Flash 1214",
+      "quota": "国际版 DeepSeek V4.1 Flash 已切到 1214，限时免费至 2026-12-31，调用不扣积分。",
+      "steps": "更新 workbuddy.ai 国际版客户端 → 模型列表选择 DeepSeek-V4.1-Flash → 发送前确认界面显示免费。",
+      "limits": "只限国际版 https://www.workbuddy.ai/ 。国内版 workbuddy.cn 规则分开，不要下错客户端。订阅与定价文档仍按积分消耗描述；免费窗口由国际版官方账号 @WorkBuddy_AI 公布：2026-12-14 称 1214 已上线并免费到 12 月底（https://x.com/WorkBuddy_AI/status/2132550219271479469），2026-12-15 称免费到 12 月 31 日（https://x.com/WorkBuddy_AI/status/2132724791874637946），附图收据为 PAID $0、FREE TILL DEC 31。发送前仍以客户端的免费标记为准。",
+      "source": "https://x.com/WorkBuddy_AI/status/2132724791874637946",
+      "portal": "https://www.workbuddy.ai/",
+      "evidence": "官方账号公告",
+      "reviewed": "2026-12-16",
+      "expires": "2026-12-31"
+    },
+    {
       "id": "openai-api-benefit",
       "platform": "ChatGPT",
       "type": "会员附赠",
@@ -457,20 +471,6 @@
       "portal": "https://www.workbuddy.ai/pricing/",
       "evidence": "官方公开文档",
       "reviewed": "2026-12-16"
-    },
-    {
-      "id": "workbuddy-ds-flash",
-      "platform": "WorkBuddy",
-      "type": "限时活动",
-      "name": "国际版 DeepSeek V4.1 Flash 1214",
-      "quota": "国际版 DeepSeek V4.1 Flash 已切到 1214，限时免费至 2026-12-31，调用不扣积分。",
-      "steps": "更新 workbuddy.ai 国际版客户端 → 模型列表选择 DeepSeek-V4.1-Flash → 发送前确认界面显示免费。",
-      "limits": "只限国际版 https://www.workbuddy.ai/ 。国内版 workbuddy.cn 规则分开，不要下错客户端。订阅与定价文档仍按积分消耗描述；免费窗口由国际版官方账号 @WorkBuddy_AI 公布：2026-12-14 称 1214 已上线并免费到 12 月底（https://x.com/WorkBuddy_AI/status/2132550219271479469），2026-12-15 称免费到 12 月 31 日（https://x.com/WorkBuddy_AI/status/2132724791874637946），附图收据为 PAID $0、FREE TILL DEC 31。发送前仍以客户端的免费标记为准。",
-      "source": "https://x.com/WorkBuddy_AI/status/2132724791874637946",
-      "portal": "https://www.workbuddy.ai/",
-      "evidence": "官方账号公告",
-      "reviewed": "2026-12-16",
-      "expires": "2026-12-31"
     },
     {
       "id": "trae-credits",
