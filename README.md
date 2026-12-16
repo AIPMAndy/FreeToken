@@ -59,6 +59,7 @@
 
 | 平台 | 类型 | 权益 / 操作指南 | 当前公开说明 | 证据级别 |
 |---|---|---|---|---|
+| WorkBuddy | 限时活动 | [国际版 DeepSeek V4.1 Flash 1214](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-ds-flash) | 国际版 DeepSeek V4.1 Flash 已切到 1214，限时免费至 2026-12-31，调用不扣积分。 | 官方账号公告 |
 | ChatGPT | 会员附赠 | [Pro / Business API 赠金](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#openai-api-benefit) | 符合资格的 Pro $100/$200/$500 档每账单周期分别 $100/$200/$500；Business 按席位池化且月上限 $500。 | 官方公开文档 |
 | ChatGPT | 会员附赠 | [Work / Codex 与云端任务](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#openai-codex) | Pro 包含高级模型和 Codex；Work、Codex 等部分 Agent 功能共享用量。 | 官方公开文档 |
 | ChatGPT | 限时活动 | [Codex 免费 Reset](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#openai-reset) | 合资格活动或邀请可获得可保存的重置次数，数量及有效期因账号而异。 | 官方公开文档 |
@@ -130,7 +131,6 @@
 | 平台 | 类型 | 权益 | 当前公开说明 | 证据 |
 |---|---|---|---|---|
 | WorkBuddy | 免费层 | [国际版签到积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-checkin) | 国际站个人版每日签到：Free 25、Pro 50、Pro+ 100、Ultra 200；当月累计满 3/7/14 天再奖，Free 为 +50/+50/+100。仅当月有效，次月 1 日清零，只在桌面客户端签到。 | 官方公开文档 |
-| WorkBuddy | 限时活动 | [国际版 DeepSeek V4.1 Flash 1214](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#workbuddy-ds-flash) | 国际版 DeepSeek V4.1 Flash 已切到 1214，限时免费至 2026-12-31，调用不扣积分。 | 官方账号公告 |
 | TRAE | 免费层 | [中国版免费用户积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#trae-credits) | 官方计费文档：免费用户每月登录 500（当月有效）、新用户一次性 1000（31 个自然日）、每日签到 50（限时，31 个自然日）。会员签到为每天 150。 | 官方公开文档 |
 | TRAE | 限时活动 | [中国版会员 Agent Team](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#trae-agent-team) | 2026-12-14 00:00 至 2026-12-20 23:59，TRAE 中国版会员可免费使用 Agent Team。免费用户不在该福利内。 | 官方社区公告 |
 | 华为云码道 | 限时活动 | [签到、新用户与学生积分](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html#codearts-points) | 体验版月套餐积分为 0。至 2026-12-31：每日签到体验版/轻享版 50、畅享版/优享版 100、尊享版 150，当日有效；新用户注册 300、30 天有效；学生认证 4000、90 天有效。 | 官方公开文档 |
