@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -418,6 +418,28 @@
       "tags": "deAPI image generation $5 credits card FLUX",
       "model": "Flux_2_Klein_4B_BF16",
       "scope": "绑卡后试用金"
+    },
+    {
+      "id": "origincoder",
+      "name": "OriginCoder",
+      "kind": "mixed",
+      "region": "聚合",
+      "quota": "创业者免费计划提供 deepseek-v4.1-flash $0/$0 共享容量免费调用（面向个人/学生/早期创业者，免绑卡免预充，非全站免费，其余模型按量付费）；未公开固定 RPM/RPD 上限。",
+      "summary": "OpenAI 兼容 API 聚合网关；仅 deepseek-v4.1-flash 免费渠道为 $0/$0，其余模型按量付费。",
+      "steps": "在国际站（https://origincoder.com）或国内入口（https://cn.origincoder.com/）注册 → 在模型广场核对 deepseek-v4.1-flash 免费渠道 → 控制台创建 API Key → 将 Base URL 设为 https://origincoder.com/v1 后先小量测试。",
+      "limits": "由运营方自荐，免费范围以当前模型广场与官方说明页为准，不构成无期限 SLA 保证；共享容量下企业接入存在并发限制，请勿刷量或高频自动调用；除 deepseek-v4.1-flash 免费渠道外，其余模型按量计费。",
+      "source": "https://origincoder.com/guides/deepseek-api-gateway",
+      "portal": "https://origincoder.com/model-plaza",
+      "verified": true,
+      "checked": "2026-12-18",
+      "tags": "OriginCoder DeepSeek V4.1 Flash deepseek-v4.1-flash 免费 API OpenAI 兼容 聚合 创业者免费计划",
+      "model": "deepseek-v4.1-flash",
+      "scope": "部分模型免费（共享容量）",
+      "sources": [
+        "https://origincoder.com/guides/deepseek-api-gateway",
+        "https://origincoder.com/model-plaza",
+        "https://github.com/origincoder-org/.github/issues/1"
+      ]
     }
   ]
 }
