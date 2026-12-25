@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-26",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -418,6 +418,23 @@
       "tags": "deAPI image generation $5 credits card FLUX",
       "model": "Flux_2_Klein_4B_BF16",
       "scope": "绑卡后试用金"
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken API",
+      "kind": "mixed",
+      "region": "国际/东南亚",
+      "quota": "定价页列出免费模型 st/deepseek-v4.1-flash-free 与 st/MiniMaxAI/MiniMax-M2.7:FREE（非全站免费），具体可用状态与速率限制以官网价格页实时标注为准。",
+      "summary": "兼容 OpenAI 与 Anthropic 双协议的多模型 API 聚合中转平台，含部分免费模型通道，付费模型支持 USDT TRC20 与 IDR 预付按量计费。",
+      "steps": "打开 https://std.ai.id 注册账号 → 在控制台创建 API Key → 将 Base URL 设为 https://std.ai.id/v1 → 调用前在定价页核对免费模型 ID 与当前状态。",
+      "limits": "独立第三方中转平台，非模型原厂服务。仅标明免费的模型不扣余额，其余 50+ 模型按量预付计费；无官方永久免费 SLA 承诺，限流与可用性以 https://std.ai.id/pricing 实时显示为准。",
+      "source": "https://std.ai.id/pricing",
+      "portal": "https://std.ai.id",
+      "verified": false,
+      "checked": "2026-12-26",
+      "tags": "SuperToken OpenAI Anthropic DeepSeek MiniMax 免费模型 USDT",
+      "model": "st/deepseek-v4.1-flash-free, st/MiniMaxAI/MiniMax-M2.7:FREE",
+      "scope": "部分免费模型（待复核实时限额）"
     }
   ]
 }
