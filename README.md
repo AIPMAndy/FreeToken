@@ -126,6 +126,7 @@
 核对日期 2026-12-16。只收录官方页面能对上的额度；X 帖和社区帖只当线索。没有登录账号领取，也没有做接口压测。付费折扣不写成免费。
 
 新增 API：openKylin Token 中心、Vercel AI Gateway Fish Audio、Stability AI API、deAPI 图片生成。新增或改写的产品权益：国际版签到积分、国际版 DeepSeek V4.1 Flash 1214、中国版免费用户积分、中国版会员 Agent Team、签到、新用户与学生积分、Qoder Bot 1000 Credits、Coding Plan 限免、广告支持的编程额度。混元 Hy4 Flash 改为已结束。
+| [SuperToken API](https://std.ai.id) | 部分免费（mixed） | 官网价格页列出免费模型 `st/deepseek-v4.1-flash-free` 与 `st/MiniMaxAI/MiniMax-M2.7:FREE`（非全站免费，不保证永久免费 SLA）；支持 OpenAI 与 Anthropic 双协议（Base URL: `https://std.ai.id/v1`），付费模型支持 USDT TRC20 / IDR 预付按量计费。 | [官方定价](https://std.ai.id/pricing) | 2026-12-26 运营方自荐待复核 |
 
 **置顶限免：** 腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash 已切到 1214 版，限免延长至 2026-12-31，调用不扣积分；只限国际版 workbuddy.ai，别下错 workbuddy.cn。
 
