@@ -34,7 +34,7 @@
 
 **本次深度复核：2026-10-22。** “官方文档已核对”表示核验了公开说明，**不代表已登录不同地区账号实测额度**。本次未能证实的赠额已降级为待核验，历史活动不继续宣传。
 
-> **TL;DR｜一句话**：FreeToken 是 AI 酋长 Andy 维护的免费 AI API 额度导航。适合想低成本调用大模型的中文开发者。它整理 Gemini、OpenRouter、Groq、Cloudflare Workers AI、硅基流动等平台的免费层与试用额度，每条附官方来源和核验日期，并标出待核验项。
+> **TL;DR｜一句话**：FreeToken 是 AI酋长Andy 维护的免费 AI API 额度导航。适合想低成本调用大模型的中文开发者。它整理 Gemini、OpenRouter、Groq、Cloudflare Workers AI、硅基流动等平台的免费层与试用额度，每条附官方来源和核验日期，并标出待核验项。
 >
 > 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；微信 `AIPMAndy` · [个人网站 metaver.vip](https://metaver.vip/) · [公司网站 a6no1.cn](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy)）
 
@@ -288,7 +288,7 @@ curl https://openrouter.ai/api/v1/chat/completions \
 
 ## 作者与联系
 
-**AI 酋长 Andy** · AI 产品、AI 应用落地和咨询陪跑。
+**AI酋长Andy** · AI 产品、AI 应用落地和咨询陪跑。
 
 - 官网：[metaver.vip](https://metaver.vip/)
 - 微信：**`AIPMAndy`**（添加时备注 FreeToken）
