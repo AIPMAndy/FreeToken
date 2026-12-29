@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-29",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -7,17 +7,17 @@
       "name": "七牛云 Conatus 限时免费 API",
       "kind": "trial",
       "region": "国内",
-      "quota": "实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。",
-      "summary": "官方限时 API 福利；0 元实名即可参与基础档，只支持 qiniu/conatus-free 模型。",
+      "quota": "基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2026-12-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。",
+      "summary": "基础档无需充值，须通过实名与风控要求。仅适用 qiniu/conatus-free 模型。",
       "steps": "打开七牛云官方活动页 → 登录并完成实名认证 → 在控制台创建 API Key → 选择 qiniu/conatus-free → 检查每日免费额度。",
-      "limits": "基础档不需要充值；免费额度每天北京时间 00:00 重置、不结转；用尽直接拒绝调用，不自动扣余额；不提供生产 SLA。充值升级额度属于付费条件，不是无门槛免费。",
+      "limits": "同一账号的所有密钥共享额度。每日北京时间 00:00 重置，不结转。额度用尽即停，不自动转付费。多笔充值不累计，购买资源包或订阅不算充值。",
       "source": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "portal": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
       "verified": true,
-      "checked": "2026-11-18",
-      "tags": "七牛云 Qiniu Conatus 1亿 token 免费API 限时 2026 11月 1M",
+      "checked": "2026-12-29",
+      "tags": "七牛云 Qiniu Conatus 1亿 token 免费API 限时 2026 12月 1M",
       "model": "qiniu/conatus-free",
-      "expires": "2026-11-30",
+      "expires": "2026-12-31",
       "scope": "官方限时 API"
     },
     {

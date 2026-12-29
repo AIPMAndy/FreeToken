@@ -50,7 +50,7 @@
 
 ## 2026-11-18 新增限时福利验证
 
-- **七牛云 Conatus**：官方活动 https://www.qiniu.com/ai/free-models/conatus-2026；实名认证每日 1 亿 Token；充值单笔大于 100 元才能提升至每日 10 亿（不当作免费无门槛）；仅 `qiniu/conatus-free`；活动至 2026-11-30 23:59 北京时间、额度不结转、无生产 SLA。
+- **七牛云 Conatus**：官方活动 https://www.qiniu.com/ai/free-models/conatus-2026；实名认证每日 1 亿 Token；充值单笔大于 100 元才能提升至每日 10 亿（不当作免费无门槛）；仅 `qiniu/conatus-free`；当时公布的活动截止时间为北京时间 2026-11-30 23:59，后续变更见 2026-12-29 记录、额度不结转、无生产 SLA。
 - **微信小程序成长计划**：官方规则 https://docs.cloudbase.net/ai/ai-inspire-plan；小程序 10 亿 Token / 10 万生图，报名截至 2026-12-31，申领后有效 6 个月。仅小程序和云开发支持场景可抵扣，非通用开放 API 额度。
 - **华为 CodeArts Agent**：2026-11-18 初记为体验版每月 500、新用户 4,000。2026-12-16 按现行计费页更正：体验版月套餐积分为 0，新用户 300，4000 只给学生认证；每日签到见活动页。属于编程产品积分，未计入 API 主表。
 - **Fireworks Muse Glimmer 30B**：官方公告 https://fireworks.ai/blog/train-muse-glimmer-for-free；仅 2026-11-30 前指定模型 SFT/DPO/RL 训练免费，推理与评估仍计费；未计入 API 主表。
@@ -89,3 +89,7 @@
 - 同日调整：撤下首页顶部独立置顶条；按用户确认微信小程序成长计划已下架，将其从首页卡片、providers 主台账和 README 主表移除，原首屏第一张卡片位替换为 WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 限免卡（workbuddy.ai 国际版，别下错 workbuddy.cn）。权益目录第一位、权益页「优先检查」和 README/llms.txt 的 WorkBuddy 说明保留。
 - 未收录：TokenRouter（中转站）、阿里云 Token Plan 新客五折和未经官方证实的 7000 万 Token、需私信申请的 Codex 兑换码。
 - 目录现为 25 个 API 资源、12 个平台的 42 项权益。
+
+## 2026-12-29 七牛云活动复核
+
+[活动页](https://www.qiniu.com/ai/free-models/conatus-2026) 将结束时间列为北京时间 2026-12-31 23:59。基础档要求实名且符合风控要求，每个账户每天共享 1 亿 Token，额度用尽即停。单笔到账充值超过 100 元才可升级，多笔不累计。只核对公开规则，未验证个人资格。其余条目保留各自核对日期。

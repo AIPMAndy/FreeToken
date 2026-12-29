@@ -55,7 +55,7 @@
 
 [查看可搜索权益目录](https://aipmandy.github.io/FreeToken/guides/ai-benefits.html) · [结构化数据](data/ai-benefits.json)
 
-新增 33 项权益及核查提示，覆盖 ChatGPT、Google AI、豆包工作、小豆、WorkBuddy、GitHub。**会员附赠不是无门槛免费；App 积分、GPU/CPU 算力、云服务和 API 赠金不可直接加总。** 活动与账号专享规则须再次核对，媒体来源和官方说明分别标注，未验证领取状态。
+目录收录 42 项权益及核查提示，涉及 ChatGPT、Google AI、豆包工作、小豆、WorkBuddy、GitHub 等 12 个产品系列。**会员附赠不是无门槛免费；App 积分、GPU/CPU 算力、云服务和 API 赠金不可直接加总。** 活动与账号专享规则须再次核对，媒体来源和官方说明分别标注，未验证领取状态。
 
 | 平台 | 类型 | 权益 / 操作指南 | 当前公开说明 | 证据级别 |
 |---|---|---|---|---|
@@ -147,7 +147,7 @@
 <!-- FREETOKEN_TABLE_START -->
 | 平台 | 类型 | 当前公开政策 / 注意 | 来源 | 审核状态 |
 |---|---|---|---|---|
-| [七牛云 Conatus 限时免费 API](https://www.qiniu.com/ai/model/qiniu/conatus-free) | 试用 / 限时权益 | 实名认证用户每天免费 1 亿 Token，2026-11-30 23:59（北京时间）结束；单笔充值超过 100 元后上限为每天 10 亿 Token。 | [官方来源](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-11-18 公开文档已核对 |
+| [七牛云 Conatus 限时免费 API](https://www.qiniu.com/ai/model/qiniu/conatus-free) | 试用 / 限时权益 | 基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2026-12-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。 | [官方来源](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-12-29 公开文档已核对 |
 | [腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash](https://www.workbuddy.ai/) | 试用 / 限时权益 | 腾讯 WorkBuddy 国际版 DeepSeek V4.1 Flash 已切到 1214 版，限免延长至 2026-12-31，调用不扣积分。 | [官方来源](https://x.com/WorkBuddy_AI/status/2132724791874637946) | 2026-12-16 官方账号公告已核对 |
 | [Google Gemini API](https://aistudio.google.com/) | 官方免费层 | Gemini 2.5 Flash / Flash-Lite 等部分模型有免费输入输出 Token；实时 RPM/TPM/RPD 按项目和模型显示。 | [官方来源](https://ai.google.dev/gemini-api/docs/pricing) | 2026-10-22 公开文档已核对 |
 | [OpenRouter 免费模型](https://openrouter.ai/models?max_price=0) | 官方免费层 | :free 模型 20 RPM、50 请求/日；累计购买至少 $10 额度后日上限可提高至 1,000 次。 | [官方来源](https://openrouter.ai/collections/free-models/) | 2026-12-14 公开文档已核对 |
@@ -180,7 +180,7 @@
 
 **优先领取：**
 
-- **[七牛云 Conatus](https://www.qiniu.com/ai/free-models/conatus-2026)**：实名即有 **每天 1 亿 Token** 的限时免费 API 额度（`qiniu/conatus-free`），**北京时间 2026-11-30 23:59 截止**；每天 00:00 重置。付费充值超 100 元才能升级到每日 10 亿，不是零成本条件。
+- **[七牛云 Conatus](https://www.qiniu.com/ai/free-models/conatus-2026)**：实名且符合风控要求的账户共享 **每天 1 亿 Token** 的限时免费 API 额度（`qiniu/conatus-free`），**北京时间 2026-12-31 23:59 截止**；每天 00:00 重置。付费充值超 100 元才能升级到每日 10 亿，不是零成本条件。
 - **微信小程序成长计划 / CloudBase**：已于 2026-12-16 确认下架，从首页卡片与主表移除（此前规则：符合条件的小程序可申请 10 亿 Token 和 10 万张生图，二期报名原截至 2026-12-31）。
 
 **另外两项不属于通用 AI API Token，放在福利附录，不混入上方 API 主表：**

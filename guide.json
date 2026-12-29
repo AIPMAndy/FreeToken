@@ -1,0 +1,89 @@
+{
+  "question": "七牛 Conatus 的每天 1 亿 Token 需要充值吗？",
+  "answer": "基础档无需充值。按 2026-12-29 核对的七牛云活动页，完成实名且符合风控要求的账户每天共享 1 亿 Token，仅限 qiniu/conatus-free。额度用尽即停，活动截止北京时间 2026-12-31 23:59。",
+  "english": {
+    "question": "Does the 100M daily Conatus allocation require a top-up?",
+    "answer": "No top-up for the base tier. On 29 Dec 2026 Qiniu listed 100M tokens per eligible, identity-verified account per day for qiniu/conatus-free. Calls stop at the cap. The offer ends on 31 Dec 2026 at 23:59 Beijing time."
+  },
+  "sources": [
+    {
+      "title": "七牛云活动条款",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026"
+    },
+    {
+      "title": "平台数据",
+      "url": "https://aipmandy.github.io/FreeToken/data/providers.json"
+    },
+    {
+      "title": "单项条件",
+      "url": "https://aipmandy.github.io/FreeToken/#qiniu-conatus"
+    }
+  ],
+  "inputs": {
+    "q": "条目 id、平台名或模型关键词，多词同时匹配",
+    "region": [
+      "all",
+      "国内",
+      "海外",
+      "聚合",
+      "云服务"
+    ],
+    "status": [
+      "all",
+      "free",
+      "trial",
+      "mixed",
+      "paid",
+      "check"
+    ]
+  },
+  "outputs": [
+    "name",
+    "model",
+    "kind",
+    "region",
+    "quota",
+    "limits",
+    "source",
+    "verified",
+    "checked",
+    "expires（可选）"
+  ],
+  "example": {
+    "input": {
+      "q": "qiniu-conatus",
+      "status": "trial"
+    },
+    "path": "?q=qiniu-conatus&status=trial#qiniu-conatus",
+    "file": "data/providers.json",
+    "selector": "providers[].id == qiniu-conatus",
+    "expected": {
+      "id": "qiniu-conatus",
+      "kind": "trial",
+      "model": "qiniu/conatus-free",
+      "checked": "2026-12-29",
+      "expires": "2026-12-31"
+    },
+    "fileUrl": "https://aipmandy.github.io/FreeToken/data/providers.json"
+  },
+  "errors": {
+    "empty": "清除地区和类型限制，再用条目 id 查找。",
+    "unverified": "verified 为 false 或 checked 为空时，仅作线索。",
+    "expired": "超过 expires 后只作历史记录，不能依据页面缓存判断当前额度。"
+  },
+  "next": "逐项核对日期、地区与账号要求。每日额度按账户共享，不按密钥叠加。网页会员、产品试用和 API 额度分开判断。无需申请或调用接口。",
+  "origin": "checked 是政策核对日期。集体更新日不能替代单项日期。未核验任何账户的权益。",
+  "product": "FreeToken",
+  "home": "https://aipmandy.github.io/FreeToken/",
+  "help": "https://aipmandy.github.io/FreeToken/llms.txt",
+  "exampleUrl": "https://aipmandy.github.io/FreeToken/?q=qiniu-conatus&status=trial#qiniu-conatus",
+  "access": {
+    "method": "GET",
+    "type": "public static files",
+    "login": false,
+    "writes": false,
+    "language": "zh-CN",
+    "scope": "仅查询公开信息，不获取账号权益或操作外部服务。"
+  },
+  "checkedOn": "2026-12-29"
+}
