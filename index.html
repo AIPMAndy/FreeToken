@@ -393,6 +393,7 @@ h1{font-size:clamp(27px,7.6vw,42px);margin-bottom:8px}
 <section id="start"><h2><span data-en="Your first request">首次调用</span></h2>
 <p><span data-en="Check pricing, region, billing and model rate limits before creating a key. Set a budget, use environment variables and respect Retry-After on a 429 response.">先查官方价格、地区和账单要求，再创建密钥。核对模型的 RPM、TPM 和每日上限。用环境变量传入密钥，限制预算，遇到 429 请按 Retry-After 等待。</span></p>
 <div class="guides"><a href="guides/qwen-free-api.html"><span data-en="Qwen setup (Chinese)">百炼新人指南</span> ↗</a><a href="guides/openrouter-free-api.html">OpenRouter :free <span data-en="(Chinese) "></span>↗</a><a href="guides/huggingface-pricing.html">Hugging Face <span data-en="(Chinese) "></span>↗</a><a href="ecosystem.html"><span data-en="31 ecosystem resources (Chinese)">31 个扩展资源</span> ↗</a></div>
+<p><span data-en="Looking for product trials?">想试用 AI 产品？</span> <a href="https://invite.a6no1.cn/grok-bot"><span data-en="Grok bot trial">Grok bot 试用</span></a> · <a href="https://invite.a6no1.cn/muse"><span data-en="Muse referral">Muse 推荐码</span></a> · <a href="https://invite.a6no1.cn/codex-reset"><span data-en="Codex reset alerts">Codex 重置提醒</span></a></p>
 <h3><span data-en="OpenRouter example">OpenRouter 请求示例</span></h3><pre tabindex="0" role="region" aria-label="OpenRouter 请求示例" data-label="OpenRouter request example"><code>export OPENROUTER_API_KEY="<span data-en="YOUR_API_KEY">你的密钥</span>"
 curl https://openrouter.ai/api/v1/chat/completions \
   -H "Authorization: Bearer $OPENROUTER_API_KEY" \
