@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "policy": "公开官方政策核验 ≠ 账号亲测；checked 为逐条核验日期，旧条目不因目录新增而自动刷新",
   "providers": [
     {
@@ -7,18 +7,78 @@
       "name": "七牛云 Conatus 限时免费 API",
       "kind": "trial",
       "region": "国内",
-      "quota": "基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2026-12-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。",
+      "quota": "基础档实名且符合风控要求的账户每天共享 1 亿 Token，活动截止北京时间 2027-01-31 23:59。单笔到账充值超过 100 元后可升至每天 10 亿 Token。",
       "summary": "基础档无需充值，须通过实名与风控要求。仅适用 qiniu/conatus-free 模型。",
       "steps": "打开七牛云官方活动页 → 登录并完成实名认证 → 在控制台创建 API Key → 选择 qiniu/conatus-free → 检查每日免费额度。",
-      "limits": "同一账号的所有密钥共享额度。每日北京时间 00:00 重置，不结转。额度用尽即停，不自动转付费。多笔充值不累计，购买资源包或订阅不算充值。",
+      "limits": "同一账号的所有密钥共享额度。每日北京时间 00:00 重置，不结转。额度用尽即停，不自动转付费。多笔充值不累计，购买资源包或订阅不算充值。模型页横幅仍标 2026 年底，按活动细则与 FAQ 至 2027 年 1 月底，资格以控制台为准。",
       "source": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "portal": "https://www.qiniu.com/ai/model/qiniu/conatus-free",
       "verified": true,
-      "checked": "2026-12-29",
-      "tags": "七牛云 Qiniu Conatus 1亿 token 免费API 限时 2026 12月 1M",
+      "checked": "2026-12-31",
+      "tags": "七牛云 Qiniu Conatus 1亿 Token 1M",
       "model": "qiniu/conatus-free",
-      "expires": "2026-12-31",
+      "expires": "2027-01-31",
       "scope": "官方限时 API"
+    },
+    {
+      "id": "amd-developer-cloud",
+      "name": "AMD 开发者会员",
+      "kind": "trial",
+      "region": "海外",
+      "quota": "$100 云算力或 $50 Fireworks 额度，二选一，一次性。",
+      "summary": "Instinct GPU / Fireworks AI",
+      "model": "Instinct GPU / Fireworks AI",
+      "steps": "免费申请开发者会员 → 在 Member Perks 选择一项 → 审核后查收邮件。",
+      "limits": "云额度通过邮件链接登录激活，默认 30 天有效。Fireworks 兑换码默认 90 天内兑换，兑换后用完为止。地区及绑卡看服务商，超额前停机。",
+      "source": "https://developer.amd.com/resources/",
+      "portal": "https://developer.amd.com/resources/",
+      "verified": true,
+      "checked": "2026-12-31",
+      "tags": "AMD 开发者会员 Instinct GPU / Fireworks AI",
+      "english": [
+        "Choose $100 in GPU compute or $50 in Fireworks credits once.",
+        "Apply for free membership and select one perk. After approval activate by email. Cloud credits normally last 30 days from activation. Redeem Fireworks within 90 days, then use until depleted. Check region, card and billing before launch."
+      ]
+    },
+    {
+      "id": "amd-startup",
+      "name": "AMD AI Startup Program",
+      "kind": "trial",
+      "region": "海外",
+      "quota": "$10,000 Developer Cloud 基础赠额，须申请获批。",
+      "summary": "GPU / AI 训练与测试 / CI",
+      "model": "GPU / AI 训练与测试 / CI",
+      "steps": "商业 AI 初创公司或合格开源项目在计划页申请，说明工作负载。",
+      "limits": "非个人普惠。未承诺周期刷新，期限、地区、绑卡及超额计费按批准函及云账户确认。",
+      "source": "https://www.amd.com/en/developer/programs/ai-start-up-program.html",
+      "portal": "https://www.amd.com/en/developer/programs/ai-start-up-program.html",
+      "verified": true,
+      "checked": "2026-12-31",
+      "tags": "AMD AI Startup Program GPU / AI 训练与测试 / CI",
+      "english": [
+        "$10,000 base allocation in Developer Cloud credits.",
+        "Eligible commercial AI startups and open-source projects can apply for GPU development and testing. Check approval terms for expiry, geography, payment and overage. No guaranteed renewal."
+      ]
+    },
+    {
+      "id": "scaleway-serverless",
+      "name": "Scaleway Serverless",
+      "kind": "trial",
+      "region": "海外",
+      "quota": "新客最高 100 万合格 Token 和 60 分钟转写，超额自动计费。",
+      "summary": "Generative APIs / 语音转写",
+      "model": "Generative APIs / 语音转写",
+      "steps": "先核对账户资格、支付方式与身份验证要求，再进入 Generative APIs 选择 Serverless。",
+      "limits": "按模型及 Token 类型收超额费，最低计费单位 1000 Token。未承诺月度刷新，期限与地区看控制台。请预备有效支付方式，不能假设免绑卡。",
+      "source": "https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work",
+      "portal": "https://www.scaleway.com/en/docs/generative-apis/faq/#how-does-the-free-tier-work",
+      "verified": true,
+      "checked": "2026-12-31",
+      "tags": "Scaleway Serverless Generative APIs / 语音转写",
+      "english": [
+        "Up to 1M eligible tokens and 60 audio minutes for new users. Overage is billed.",
+        "Check payment, identity and region before using Serverless. Excess usage billed by model and token type in minimum units of 1,000 tokens. No monthly reset assumed."
+      ]
     },
     {
       "id": "workbuddy-ds-flash",
@@ -419,5 +479,6 @@
       "model": "Flux_2_Klein_4B_BF16",
       "scope": "绑卡后试用金"
     }
-  ]
+  ],
+  "contributions": []
 }

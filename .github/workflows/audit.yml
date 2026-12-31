@@ -13,3 +13,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate resource evidence, SEO and safety
         run: python3 scripts/verify.py
+      - run: python3 scripts/test_refresh.py
+      - run: python3 scripts/test_review.py

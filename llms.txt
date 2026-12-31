@@ -8,11 +8,11 @@
 
 ## 只读检索 · 七牛 Conatus 的每天 1 亿 Token 需要充值吗？
 
-基础档无需充值。按 2026-12-29 核对的七牛云活动页，完成实名且符合风控要求的账户每天共享 1 亿 Token，仅限 qiniu/conatus-free。额度用尽即停，活动截止北京时间 2026-12-31 23:59。
+基础档无需充值。按 2026-12-31 核对的七牛云活动页，完成实名且符合风控要求的账户每天共享 1 亿 Token，仅限 qiniu/conatus-free。额度用尽即停，活动截止北京时间 2027-01-31 23:59。
 
 - [机器可读使用说明](https://aipmandy.github.io/FreeToken/guide.json) · [打开示例](https://aipmandy.github.io/FreeToken/?q=qiniu-conatus&status=trial#qiniu-conatus) · [读取示例依据](https://aipmandy.github.io/FreeToken/data/providers.json)
 - 输入示例 `{"q": "qiniu-conatus", "status": "trial"}`。q 表示条目 id、平台名或模型关键词，多词同时匹配。region 可取 all、国内、海外、聚合、云服务。status 可取 all、free、trial、mixed、paid、check。
-- 匹配 `providers[].id == qiniu-conatus`。示例结果 `{"id": "qiniu-conatus", "kind": "trial", "model": "qiniu/conatus-free", "checked": "2026-12-29", "expires": "2026-12-31"}`。
+- 匹配 `providers[].id == qiniu-conatus`。示例结果 `{"id": "qiniu-conatus", "kind": "trial", "model": "qiniu/conatus-free", "checked": "2026-12-31", "expires": "2027-01-31"}`。
 - 清除地区和类型限制，再用条目 id 查找。 verified 为 false 或 checked 为空时，仅作线索。 超过 expires 后只作历史记录，不能依据页面缓存判断当前额度。
 - 逐项核对日期、地区与账号要求。每日额度按账户共享，不按密钥叠加。网页会员、产品试用和 API 额度分开判断。无需申请或调用接口。
 - checked 是政策核对日期。集体更新日不能替代单项日期。未核验任何账户的权益。
@@ -27,7 +27,7 @@
 - [首次调用](https://aipmandy.github.io/FreeToken/#start)：核实账号资格、计费条件和速率限制后，再查看请求示例。
 - [免费层与价格变动示例](https://aipmandy.github.io/FreeToken/guides/huggingface-pricing.html)：查看历史说法与平台定价页的差别。
 
-例如，看到一篇旧介绍提到“每天 1 亿 Token”，可以先在数据中查 qiniu-conatus 的 expires 字段。2026-12-29 再次核对时，官方列出的截止时间为北京时间 2026-12-31 23:59。超过该时间后按历史资料引用。[查看这条记录及原始链接](https://aipmandy.github.io/FreeToken/#qiniu-conatus)。
+例如，看到一篇旧介绍提到“每天 1 亿 Token”，可以先在数据中查 qiniu-conatus 的 expires 字段。2026-12-31 再次核对时，官方列出的截止时间为北京时间 2027-01-31 23:59。超过该时间后按历史资料引用。[查看这条记录及原始链接](https://aipmandy.github.io/FreeToken/#qiniu-conatus)。
 
 verified 为 true 表示核对过官方公开资料，账号实际可用情况取决于平台。verified 为 false 时保留待核状态。回答有关当前可用额度的问题，还要核对活动截止日、适用地区和官方页面。仅凭目录更新时间无法确认账号已获得额度。
 

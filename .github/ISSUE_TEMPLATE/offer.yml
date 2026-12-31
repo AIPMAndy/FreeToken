@@ -1,0 +1,50 @@
+name: 免费算力线索 · FreeToken
+description: 提交可公开核验的免费额度或活动
+title: "[待核验] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **公开投稿**。GitHub 用户名、标题、正文和讨论将公开。不要提交密码、API Key、Cookie、个人资料、私有链接或邀请返佣链接。仅收官方公开政策。维护者人工核验并收录后，每项独立新福利记 1 贡献分，重复、过期、虚假、灌水均不计分。无现金价值，不承诺兑换。
+  - type: input
+    id: provider
+    attributes:
+      label: 平台与适用模型
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方来源
+      placeholder: https://example.org/pricing
+      description: 仅填公开 HTTPS 链接，不含查询参数、账号或令牌
+    validations:
+      required: true
+  - type: textarea
+    id: quota
+    attributes:
+      label: 额度与单位
+      description: 写明免费数值、单位、重置周期和超额计费
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: 领取条件
+      description: 地区、实名、绑卡、会员或充值门槛、官方申请步骤
+    validations:
+      required: true
+  - type: input
+    id: expiry
+    attributes:
+      label: 有效期
+      description: YYYY-MM-DD 或 官方未注明
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 公开确认
+      options:
+        - label: 我确认内容可公开且不含任何密钥、密码或隐私信息
+          required: true

@@ -1,0 +1,70 @@
+{
+  "run": "2026-12-31T16:12:30+08:00",
+  "errors": [],
+  "sources": [
+    "https://openrouter.ai/api/v1/models",
+    "https://www.qiniu.com/ai/free-models/conatus-2026",
+    "https://www.qiniu.com/ai/model/qiniu/conatus-free"
+  ],
+  "candidates": [
+    "google/gemma-4-26b-a4b-it:free",
+    "google/gemma-4-31b-it:free",
+    "liquid/lfm-3-1.7b:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "particle-ai/particle-1:free",
+    "prime-intellect/intellect-4:free",
+    "recursive/flint-v1.1:free",
+    "scaledown/toolcall:free",
+    "z-ai/glm-5.3:free"
+  ],
+  "candidatesAt": "2026-12-31T16:12:30+08:00",
+  "qiniu": {
+    "terms": "2027-01-31",
+    "banner": "2026-12-31",
+    "conflict": true
+  },
+  "qiniuAt": "2026-12-31T16:12:30+08:00",
+  "expired": [],
+  "expiredAt": "2026-12-31T16:12:30+08:00",
+  "reviewRequired": false,
+  "history": [
+    {
+      "at": "2026-12-31T16:12:30+08:00",
+      "changes": {
+        "candidates": {
+          "added": [
+            "google/gemma-4-26b-a4b-it:free",
+            "google/gemma-4-31b-it:free",
+            "liquid/lfm-3-1.7b:free",
+            "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+            "nvidia/nemotron-3-ultra-550b-a55b:free",
+            "nvidia/nemotron-3.5-lightning:free",
+            "nvidia/nemotron-3.5-super-vl:free",
+            "particle-ai/particle-1:free",
+            "prime-intellect/intellect-4:free",
+            "recursive/flint-v1.1:free",
+            "scaledown/toolcall:free",
+            "z-ai/glm-5.3:free"
+          ],
+          "removed": []
+        },
+        "qiniu": {
+          "before": null,
+          "after": {
+            "terms": "2027-01-31",
+            "banner": "2026-12-31",
+            "conflict": true
+          }
+        },
+        "expired": {
+          "added": [],
+          "removed": []
+        }
+      },
+      "errors": []
+    }
+  ]
+}

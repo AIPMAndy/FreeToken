@@ -1,6 +1,6 @@
 {
   "question": "七牛 Conatus 的每天 1 亿 Token 需要充值吗？",
-  "answer": "基础档无需充值。按 2026-12-29 核对的七牛云活动页，完成实名且符合风控要求的账户每天共享 1 亿 Token，仅限 qiniu/conatus-free。额度用尽即停，活动截止北京时间 2026-12-31 23:59。",
+  "answer": "基础档无需充值。按 2026-12-31 核对的七牛云活动页，完成实名且符合风控要求的账户每天共享 1 亿 Token，仅限 qiniu/conatus-free。额度用尽即停，活动截止北京时间 2027-01-31 23:59。",
   "english": {
     "question": "Does the 100M daily Conatus allocation require a top-up?",
     "answer": "No top-up for the base tier. On 29 Dec 2026 Qiniu listed 100M tokens per eligible, identity-verified account per day for qiniu/conatus-free. Calls stop at the cap. The offer ends on 31 Dec 2026 at 23:59 Beijing time."
@@ -61,8 +61,8 @@
       "id": "qiniu-conatus",
       "kind": "trial",
       "model": "qiniu/conatus-free",
-      "checked": "2026-12-29",
-      "expires": "2026-12-31"
+      "checked": "2026-12-31",
+      "expires": "2027-01-31"
     },
     "fileUrl": "https://aipmandy.github.io/FreeToken/data/providers.json"
   },
@@ -85,5 +85,5 @@
     "language": "zh-CN",
     "scope": "仅查询公开信息，不获取账号权益或操作外部服务。"
   },
-  "checkedOn": "2026-12-29"
+  "checkedOn": "2026-12-31"
 }

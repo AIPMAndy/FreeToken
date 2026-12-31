@@ -31,3 +31,18 @@
 - [ ] 假设我是维护者：是否能用官方链接快速重新核验并修正？
 
 问题反馈：https://github.com/AIPMAndy/FreeToken/issues
+
+## 公开投稿与人工记账
+
+[新建公开 Issue](https://github.com/AIPMAndy/FreeToken/issues/new?template=offer.yml)。标题以 [待核验] 开头。公开内容包括 GitHub 用户名、投稿和讨论。不要提交任何隐私、凭据或个人链接。每项新福利核实并收录记 1 分，仅作非现金贡献记录，不承诺兑换。浏览永久免费，无会员或积分门槛。
+
+维护者先同步 origin/main。检查来源归属和发布日期、完整资格及费用，按平台、活动和模型与三个目录及历史投稿比对，拒绝虚构、拆分灌水和推广链接。确认官方证据后，在工作区补齐新卡、README 和 providers.json，再运行以下命令，编号取自真实 Issue。通过时使用本次新增的稳定 ID。
+
+```sh
+python3 scripts/review.py ISSUE_NUMBER 通过 OFFER_ID
+python3 scripts/review.py ISSUE_NUMBER 重复
+python3 scripts/review.py ISSUE_NUMBER 过期
+python3 scripts/review.py ISSUE_NUMBER 驳回
+```
+
+每件只执行对应的一条。脚本只读 GitHub 身份和正文，写入工作区 data/providers.json 的 contributions，拒绝同号或同福利重复记分。维护者检查差异与日期，运行审核测试后合并发布。对照网站公开记录，更新 Issue 标题状态并注明理由后关闭。不得公开敏感正文。记录争议可在原 Issue 提出。无自动发放、付款或账户余额。
