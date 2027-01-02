@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://token.a6no1.cn/">
+<title>FreeToken</title>
+<script>
+  const target = new URL("https://token.a6no1.cn/");
+  const path = location.pathname.replace(/^\/FreeToken\/?/i, "");
+  if (/^(?:ecosystem|guides\/[a-z0-9-]+)\.html$/.test(path)) {
+    target.pathname = "/" + path;
+  }
+  target.search = location.search;
+  target.hash = location.hash;
+  location.replace(target.href);
+</script>
+<meta http-equiv="refresh" content="0; url=https://token.a6no1.cn/">
+<a href="https://token.a6no1.cn/">前往 FreeToken · Go to FreeToken</a>
+</html>
